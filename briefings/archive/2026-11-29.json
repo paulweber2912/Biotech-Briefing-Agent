@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-29",
+  "items": [
+    {
+      "id": "1",
+      "headline": "Plant Compounds Target Blood Cancers Preclinically but Face Formidable Clinical Barriers",
+      "preview": "A review highlights the potential of plant-derived compounds in treating blood cancers but notes significant clinical hurdles.",
+      "article": "A comprehensive review evaluates the therapeutic potential of plant-derived phytochemicals in hematological malignancies, revealing that most findings are confined to laboratory settings. Despite promising preclinical results, the translation to human therapies remains challenging due to issues like drug resistance and toxicity.\n\nWhy this matters: The review underscores the need for caution in interpreting preclinical efficacy as clinical success, emphasizing that many plant compounds, while showing promise in vitro, have not yet demonstrated safety or efficacy in human trials. The study calls for more rigorous clinical evaluations to validate these natural products as viable cancer treatments.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/plant-compounds-target-blood-cancers-preclinically-but-face-formidable-clinical-barriers/",
+          "type": "news",
+          "verified_date": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "headline": "Parkinson\u2019s Study Uncovers Sex-Specific Alterations in Biofluid Lipids and GPNMB",
+      "preview": "Research reveals significant differences in lipid profiles and GPNMB levels in Parkinson's patients based on sex.",
+      "article": "An analysis of biofluid samples from Parkinson\u2019s disease patients shows distinct alterations in glycosphingolipid levels and GPNMB protein concentrations, influenced by biological sex. Female patients exhibited higher baseline levels of certain lipids compared to males, who showed elevated GPNMB in cerebrospinal fluid.\n\nWhy this matters: These findings highlight the importance of considering sex differences in biomarker evaluations for Parkinson\u2019s disease, which could lead to more tailored and effective therapeutic strategies.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/parkinsons-study-uncovers-sex-specific-alterations-in-biofluid-lipids-and-gpnmb/",
+          "type": "news",
+          "verified_date": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "headline": "Newly discovered barrier could explain why nucleic acid medicines remain trapped inside cells",
+      "preview": "Researchers identify a new barrier in endolysosomes that hinders the effectiveness of nucleic acid medicines.",
+      "article": "A study reveals that damaged endolysosomes form dense protein condensates that trap nucleic acid medicines, preventing their release into the cytosol. This discovery suggests that simply damaging the endolysosomal membrane is insufficient for drug delivery, as the internal environment can immobilize therapeutic agents.\n\nWhy this matters: Understanding this barrier could lead to improved strategies for delivering nucleic acid medicines, enhancing their therapeutic potential and effectiveness in treating various diseases.",
+      "sources": [
+        {
+          "name": "Biotechnology News - Biology News",
+          "url": "https://phys.org/news/2026-11-newly-barrier-nucleic-acid-medicines.html",
+          "type": "news",
+          "verified_date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "headline": "Raman spectroscopy meets the sugar shack",
+      "preview": "Innovative use of Raman spectroscopy aims to streamline maple syrup grading processes.",
+      "article": "Researchers have developed a Raman spectroscopy method to assess maple syrup quality, potentially reducing the need for extensive human tasting. This technique analyzes the syrup's molecular 'fingerprint' to determine its color, taste, and sugar content efficiently.\n\nWhy this matters: By integrating AI with Raman spectroscopy, the maple syrup industry could enhance grading efficiency and maintain quality standards, addressing the growing production demands without overburdening human inspectors.",
+      "sources": [
+        {
+          "name": "Biotechnology News - Biology News",
+          "url": "https://phys.org/news/2026-11-raman-spectroscopy-sugar-shack.html",
+          "type": "news",
+          "verified_date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "headline": "STAT+: FDA extends assessment of experimental Vertex kidney drug",
+      "preview": "The FDA has extended its review period for Vertex's investigational kidney drug amid safety concerns.",
+      "article": "The FDA is prolonging its evaluation of Vertex's kidney drug due to unresolved safety questions. This extension highlights the regulatory scrutiny that accompanies new drug applications, particularly in sensitive therapeutic areas.\n\nWhy this matters: The decision reflects the FDA's commitment to ensuring patient safety and efficacy before approving new treatments, which can impact the timeline for drug availability in the market.",
+      "sources": [
+        {
+          "name": "STAT Biotech news: Market-moving coverage of drug development",
+          "url": "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter/?utm_campaign=rss",
+          "type": "news",
+          "verified_date": "2026-11-27"
+        }
+      ]
+    }
+  ]
+}
