@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-30",
+  "items": [
+    {
+      "id": "1",
+      "headline": "Elevated Inosine Monophosphate Drives Neutrophil Production Through mTOR Activation in Diabetes",
+      "preview": "A study reveals that inosine monophosphate influences neutrophil differentiation in diabetes.",
+      "article": "Inosine monophosphate (IMP) acts as a metabolic driver for neutrophil differentiation from bone marrow progenitor cells in diabetes, as shown in a recent study published in Experimental & Molecular Medicine. Researchers found that patients with type 2 diabetes had significantly higher levels of circulating IMP compared to healthy controls, leading to increased granulocyte-monocyte progenitors and accelerated neutrophil maturation.\n\nWhy this matters: Understanding the role of IMP in neutrophil production could provide insights into the inflammatory processes associated with diabetes and potential therapeutic targets to mitigate vascular complications. The study highlights a novel metabolic mechanism linking diabetes to sustained inflammatory cell production in the bone marrow.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/elevated-inosine-monophosphate-drives-neutrophil-production-through-mtor-activation-in-diabetes/",
+          "type": "news",
+          "verified_date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "headline": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
+      "preview": "A mother expresses her disappointment over the FDA's rejection of a promising Duchenne therapy.",
+      "article": "Catherine Jayasuriya shares her personal story of advocating for deramiocel, a cell therapy for Duchenne muscular dystrophy, which the FDA recently rejected. Despite promising clinical trial results, the FDA's decision contradicts its Rare Disease Framework Initiative, leaving families without viable treatment options for a progressive and fatal disease.\n\nWhy this matters: The rejection of deramiocel raises concerns about the FDA's commitment to facilitating drug development for rare diseases, highlighting the need for patient-centered approaches in regulatory processes. Families affected by Duchenne muscular dystrophy are left without hope as they face the relentless progression of the disease.",
+      "sources": [
+        {
+          "name": "STAT Biotech news: Market-moving coverage of drug development",
+          "url": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/?utm_campaign=rss",
+          "type": "news",
+          "verified_date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "headline": "Maternal Vitamin D Deficiency Linked to Increased Gestational Diabetes Risk in China",
+      "preview": "A study finds a correlation between low vitamin D levels and gestational diabetes in pregnant women.",
+      "article": "Research conducted in Southwest China indicates that lower maternal serum vitamin D levels during early pregnancy are associated with a higher risk of gestational diabetes mellitus. The study, which involved 3,024 pregnant women, found that those diagnosed with gestational diabetes had significantly lower vitamin D concentrations compared to their normoglycemic counterparts.\n\nWhy this matters: This study underscores the potential role of vitamin D in metabolic health during pregnancy and suggests that monitoring and addressing vitamin D deficiency could be important in preventing gestational diabetes and its associated risks.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/maternal-vitamin-d-deficiency-linked-to-increased-gestational-diabetes-risk-in-china/",
+          "type": "news",
+          "verified_date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "headline": "STAT+: The U.S. wants faster clinical trials. But first, it needs more willing patients",
+      "preview": "Experts discuss the importance of patient trust in accelerating clinical trial participation.",
+      "article": "As the U.S. seeks to expedite clinical trials, the need for patient trust in the healthcare system is paramount. Stacey Kennedy-Conner, a lupus patient advocate, emphasizes the importance of peer support in encouraging participation in clinical research. Despite efforts to enhance clinical trial infrastructure, skepticism remains among potential participants regarding their safety and the integrity of the process.\n\nWhy this matters: Building trust and understanding among patients is crucial for increasing enrollment in clinical trials, which can ultimately lead to faster drug development and improved health outcomes.",
+      "sources": [
+        {
+          "name": "STAT Biotech news: Market-moving coverage of drug development",
+          "url": "https://www.statnews.com/2026/11/30/faster-clinical-trials-act-operation-trialblazer-increase-patient-trust/?utm_campaign=rss",
+          "type": "news",
+          "verified_date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "headline": "Space: Biotech\u2019s new laboratory",
+      "preview": "Microgravity is emerging as a novel environment for biotechnological research and drug development.",
+      "article": "The exploration of microgravity as a laboratory for biotechnology is gaining traction, with studies showing that it can enhance protein crystallization and tissue development. Research conducted aboard the International Space Station has demonstrated that microgravity can lead to more uniform protein crystals, which is beneficial for drug formulation. Additionally, advancements in 3D tissue engineering in space could revolutionize drug discovery and regenerative medicine.\n\nWhy this matters: Utilizing microgravity for biotechnological research could lead to significant breakthroughs in drug development and personalized medicine, offering new avenues for treating diseases on Earth.",
+      "sources": [
+        {
+          "name": "European Biotechnology Magazine",
+          "url": "https://european-biotechnology.com/background/space-biotechs-new-laboratory/",
+          "type": "news",
+          "verified_date": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}
