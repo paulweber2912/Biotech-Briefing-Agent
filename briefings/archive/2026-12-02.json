@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-02",
+  "items": [
+    {
+      "id": "1",
+      "headline": "Overcoming barriers to CAR T cell therapy in solid tumors through cytokine engineering",
+      "preview": "This review discusses challenges in CAR T cell therapy for solid tumors and potential solutions through cytokine engineering.",
+      "article": "The use of chimeric antigen receptor (CAR) T cells to treat solid tumors presents substantial challenges, including antigen heterogeneity and an immunosuppressive tumor microenvironment. Next-generation CAR T cells are being designed to incorporate specific cytokine signals to enhance their effectiveness.\n\nWhy this matters: By integrating cytokine production with CAR T cell design, researchers aim to improve T cell persistence and activation at tumor sites, potentially overcoming the limitations faced in treating solid tumors. This review evaluates various strategies for cytokine engineering and their implications for future CAR T therapies.",
+      "sources": [
+        {
+          "name": "PLOS Biology",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004121",
+          "type": "paper",
+          "verified_date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "headline": "Desentum\u2019s allergy therapy meets Phase 2 goal; \u00a320M Cambridge organoid hub opens; BioArctic plans Phase 2b trials",
+      "preview": "Desentum reports successful Phase 2 results for its allergy therapy, while BioArctic prepares for larger trials.",
+      "article": "Desentum's DM-101PX therapy has shown lasting relief from allergy symptoms after a 10-week treatment course, meeting its Phase 2 endpoint. Meanwhile, a new \u00a320 million organoid research hub has opened in Cambridge to enhance drug testing methods.\n\nBioArctic is set to initiate two Phase 2b trials for its Parkinson's antibody, exidavnemab, following a successful safety study. This week also highlights funding for Neumirna's epilepsy program and early results from BioVersys' tuberculosis treatment.",
+      "sources": [
+        {
+          "name": "European Biotechnology Magazine",
+          "url": "https://european-biotechnology.com/latest-news/desentums-allergy-therapy-meets-phase-2-goal-20m-cambridge-organoid-hub-opens-bioarctic-plans-phase-2b-trials/",
+          "type": "news",
+          "verified_date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "headline": "AAV6, AAV6.2, and AAV2.7m8 broadly transduce human iPSC neurons in vitro",
+      "preview": "A study identifies AAV6, AAV6.2, and AAV2.7m8 as effective vectors for gene delivery in human neurons.",
+      "article": "In a systematic evaluation of adeno-associated virus (AAV) serotypes, AAV6, AAV6.2, and AAV2.7m8 demonstrated broad transduction efficiency in human iPSC-derived neurons. The study highlights the limitations of traditional CNS-targeting AAVs in human models.\n\nWhy this matters: These findings provide critical insights into selecting AAV serotypes for gene therapy applications in human neuronal contexts, potentially improving the efficacy of future treatments.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/aav6-aav6-2-and-aav2-7m8-broadly-transduce-human-ipsc-neurons-in-vitro/",
+          "type": "news",
+          "verified_date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "headline": "Ivonescimab\u2019s latest lung cancer trial answers one FDA concern",
+      "preview": "Summit Therapeutics reports positive Phase III results for ivonescimab in lung cancer treatment.",
+      "article": "The Phase III HARMONi-3 study of ivonescimab in squamous non-small cell lung cancer has met its progression-free survival endpoint, showing a four-month gain over Keytruda. This data may support future FDA approval, although overall survival results are still pending.\n\nWhy this matters: The trial's success could pave the way for ivonescimab as a viable treatment option in lung cancer, addressing previous concerns raised by the FDA.",
+      "sources": [
+        {
+          "name": "BioCentury",
+          "url": "https://www.biocentury.com/article/661773/ivonescimab-s-latest-lung-cancer-trial-answers-one-fda-concern?utm_source=bc_rss&utm_medium=rss",
+          "type": "news",
+          "verified_date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "headline": "Regulation of FGF/MAPK signaling at the primary cilium base controls the proliferation-neurogenesis balance in human cerebellar organoids",
+      "preview": "This study explores how ciliary dysfunction affects neurogenesis in human cerebellar organoids.",
+      "article": "Research on human cerebellar organoids reveals that mutations in the RPGRIP1L gene disrupt FGF/MAPK signaling, leading to impaired neurogenesis and increased progenitor proliferation. This study provides insights into the developmental origins of cerebellar malformations associated with Joubert syndrome.\n\nWhy this matters: Understanding the role of primary cilia in cerebellar development could inform therapeutic strategies for neurodevelopmental disorders linked to ciliary dysfunction.",
+      "sources": [
+        {
+          "name": "PLOS Biology",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004133",
+          "type": "paper",
+          "verified_date": "2026-12-01"
+        }
+      ]
+    }
+  ]
+}
