@@ -1,25 +1,39 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "items": [
     {
       "id": "1",
-      "headline": "Overcoming barriers to CAR T cell therapy in solid tumors through cytokine engineering",
-      "preview": "This review discusses challenges in CAR T cell therapy for solid tumors and potential solutions through cytokine engineering.",
-      "article": "The use of chimeric antigen receptor (CAR) T cells to treat solid tumors presents substantial challenges, including antigen heterogeneity and an immunosuppressive tumor microenvironment. Next-generation CAR T cells are being designed to incorporate specific cytokine signals to enhance their effectiveness.\n\nWhy this matters: By integrating cytokine production with CAR T cell design, researchers aim to improve T cell persistence and activation at tumor sites, potentially overcoming the limitations faced in treating solid tumors. This review evaluates various strategies for cytokine engineering and their implications for future CAR T therapies.",
+      "headline": "Review finds most breast cancer multi-omics platforms remain investigational tools",
+      "preview": "A recent review highlights that multi-omics platforms for breast cancer are largely investigational.",
+      "article": "A review published in Clinical Cancer Bulletin concludes that while multi-omics research has substantially refined the molecular classification of breast cancer, most comprehensive multi-omics platforms and derived treatment-selection strategies remain investigational rather than established clinical tools.\n\nWhy this matters: The review emphasizes that analytical validity and clinical association do not establish clinical utility unless testing guides management decisions that improve patient-relevant outcomes. The authors advocate for prospective strategy trials against standard care with patient-relevant endpoints to bridge discovery and care.",
       "sources": [
         {
-          "name": "PLOS Biology",
-          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004121",
-          "type": "paper",
-          "verified_date": "2026-11-30"
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/review-finds-most-breast-cancer-multi-omics-platforms-remain-investigational-tools/",
+          "type": "news",
+          "verified_date": "2026-12-03"
         }
       ]
     },
     {
       "id": "2",
+      "headline": "Simulated Diabetes Impairs Mitochondria and Survival in Human Epicardial Stem Cells",
+      "preview": "A study reveals that simulated diabetes negatively affects stem cells from human epicardial tissue.",
+      "article": "Acute exposure to a simulated diabetic environment impairs mitochondrial energy production, elevates cellular oxidative stress, and increases cell death in stem cells isolated from human epicardial adipose tissue, according to an in vitro study published in Cardiovascular Diabetology.\n\nWhy this matters: Understanding how diabetes-associated metabolic stressors alter cardiac adipose stem cells could inform future preconditioning strategies and therapeutic performance after transplantation.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/simulated-diabetes-impairs-mitochondria-and-survival-in-human-epicardial-stem-cells/",
+          "type": "news",
+          "verified_date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "3",
       "headline": "Desentum\u2019s allergy therapy meets Phase 2 goal; \u00a320M Cambridge organoid hub opens; BioArctic plans Phase 2b trials",
-      "preview": "Desentum reports successful Phase 2 results for its allergy therapy, while BioArctic prepares for larger trials.",
-      "article": "Desentum's DM-101PX therapy has shown lasting relief from allergy symptoms after a 10-week treatment course, meeting its Phase 2 endpoint. Meanwhile, a new \u00a320 million organoid research hub has opened in Cambridge to enhance drug testing methods.\n\nBioArctic is set to initiate two Phase 2b trials for its Parkinson's antibody, exidavnemab, following a successful safety study. This week also highlights funding for Neumirna's epilepsy program and early results from BioVersys' tuberculosis treatment.",
+      "preview": "Desentum reports positive Phase 2 results for its allergy therapy, while BioArctic prepares for larger trials.",
+      "article": "Desentum reports allergy relief lasting months after a 10-week treatment course, while BioArctic prepares larger trials of its Parkinson\u2019s antibody. This week\u2019s roundup also covers Cambridge\u2019s new organoid research hub, funding for Neumirna, and BioVersys\u2019 tuberculosis results.\n\nWhy this matters: These developments highlight significant advancements in allergy treatment, organoid research, and Parkinson's disease therapies, showcasing the ongoing innovation in biotechnology.",
       "sources": [
         {
           "name": "European Biotechnology Magazine",
@@ -30,44 +44,30 @@
       ]
     },
     {
-      "id": "3",
-      "headline": "AAV6, AAV6.2, and AAV2.7m8 broadly transduce human iPSC neurons in vitro",
-      "preview": "A study identifies AAV6, AAV6.2, and AAV2.7m8 as effective vectors for gene delivery in human neurons.",
-      "article": "In a systematic evaluation of adeno-associated virus (AAV) serotypes, AAV6, AAV6.2, and AAV2.7m8 demonstrated broad transduction efficiency in human iPSC-derived neurons. The study highlights the limitations of traditional CNS-targeting AAVs in human models.\n\nWhy this matters: These findings provide critical insights into selecting AAV serotypes for gene therapy applications in human neuronal contexts, potentially improving the efficacy of future treatments.",
+      "id": "4",
+      "headline": "DNA-damaging bacteriocins from human gut Escherichia coli trigger prophage induction and promote lysogeny",
+      "preview": "Research uncovers how bacteriocins from gut E. coli can induce prophage induction and lysogeny.",
+      "article": "This study investigates the role of bacteriocins in prophage induction among E. coli in the human gut microbiota. It reveals that DNA-damaging bacteriocins can trigger prophage induction, enhancing bacterial competition and lysogeny.\n\nWhy this matters: Understanding the interactions between bacteriocins and prophages can provide insights into bacterial dynamics in the gut microbiome, potentially influencing therapeutic strategies against pathogenic bacteria.",
       "sources": [
         {
-          "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/aav6-aav6-2-and-aav2-7m8-broadly-transduce-human-ipsc-neurons-in-vitro/",
-          "type": "news",
+          "name": "PLOS Biology",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003844",
+          "type": "paper",
           "verified_date": "2026-12-02"
         }
       ]
     },
     {
-      "id": "4",
-      "headline": "Ivonescimab\u2019s latest lung cancer trial answers one FDA concern",
-      "preview": "Summit Therapeutics reports positive Phase III results for ivonescimab in lung cancer treatment.",
-      "article": "The Phase III HARMONi-3 study of ivonescimab in squamous non-small cell lung cancer has met its progression-free survival endpoint, showing a four-month gain over Keytruda. This data may support future FDA approval, although overall survival results are still pending.\n\nWhy this matters: The trial's success could pave the way for ivonescimab as a viable treatment option in lung cancer, addressing previous concerns raised by the FDA.",
-      "sources": [
-        {
-          "name": "BioCentury",
-          "url": "https://www.biocentury.com/article/661773/ivonescimab-s-latest-lung-cancer-trial-answers-one-fda-concern?utm_source=bc_rss&utm_medium=rss",
-          "type": "news",
-          "verified_date": "2026-12-01"
-        }
-      ]
-    },
-    {
       "id": "5",
-      "headline": "Regulation of FGF/MAPK signaling at the primary cilium base controls the proliferation-neurogenesis balance in human cerebellar organoids",
-      "preview": "This study explores how ciliary dysfunction affects neurogenesis in human cerebellar organoids.",
-      "article": "Research on human cerebellar organoids reveals that mutations in the RPGRIP1L gene disrupt FGF/MAPK signaling, leading to impaired neurogenesis and increased progenitor proliferation. This study provides insights into the developmental origins of cerebellar malformations associated with Joubert syndrome.\n\nWhy this matters: Understanding the role of primary cilia in cerebellar development could inform therapeutic strategies for neurodevelopmental disorders linked to ciliary dysfunction.",
+      "headline": "CatalYm raises \u20ac140.8M Series E to test a new way to get immune cells into tumors",
+      "preview": "CatalYm secures funding to advance its GDF-15-neutralizing antibody for cancer treatment.",
+      "article": "CatalYm has raised \u20ac140.8 million in a Series E financing round to advance the clinical development of visugromab, a GDF-15-neutralizing antibody. The funding will support multiple Phase 2b programs targeting various cancers and cancer-related cachexia.\n\nWhy this matters: This funding enables CatalYm to explore innovative approaches to enhance immune cell infiltration in tumors, potentially improving cancer treatment outcomes.",
       "sources": [
         {
-          "name": "PLOS Biology",
-          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004133",
-          "type": "paper",
-          "verified_date": "2026-12-01"
+          "name": "European Biotechnology Magazine",
+          "url": "https://european-biotechnology.com/latest-news/catalym-raises-e140-8m-series-e-to-test-a-new-way-to-get-immune-cells-into-tumors/",
+          "type": "news",
+          "verified_date": "2026-12-02"
         }
       ]
     }
