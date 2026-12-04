@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "items": [
     {
       "id": "1",
-      "headline": "Review finds most breast cancer multi-omics platforms remain investigational tools",
-      "preview": "A recent review highlights that multi-omics platforms for breast cancer are largely investigational.",
-      "article": "A review published in Clinical Cancer Bulletin concludes that while multi-omics research has substantially refined the molecular classification of breast cancer, most comprehensive multi-omics platforms and derived treatment-selection strategies remain investigational rather than established clinical tools.\n\nWhy this matters: The review emphasizes that analytical validity and clinical association do not establish clinical utility unless testing guides management decisions that improve patient-relevant outcomes. The authors advocate for prospective strategy trials against standard care with patient-relevant endpoints to bridge discovery and care.",
+      "headline": "Fred Hutch ASH Studies Report Microbiome, CAR-T, and Myeloma Trial Findings",
+      "preview": "Fred Hutch researchers present findings on microbiome therapy and CAR-T trials at ASH 2026.",
+      "article": "Restoring healthy gut microbes with oral fecal microbiota transplantation capsules after stem cell transplantation appeared protective against severe acute graft-versus-host disease in a phase II randomized, double-blind, placebo-controlled clinical trial. Why this matters: These findings suggest a potential new therapeutic approach to mitigate severe complications following stem cell transplants.\nIn myeloproliferative neoplasms, a phase 2 trial showed that a combination of decitabine and a JAK-inhibitor improved transplant rates and survival. Additionally, early results from CAR-T trials targeting specific leukemia antigens indicate promising efficacy without significant toxicity.\nThe studies presented at the 68th Annual Meeting of the American Society of Hematology highlight advancements in blood cancer treatment, emphasizing the importance of innovative therapies and supportive care strategies.",
       "sources": [
         {
           "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/review-finds-most-breast-cancer-multi-omics-platforms-remain-investigational-tools/",
+          "url": "https://bioengineer.org/fred-hutch-ash-studies-report-microbiome-car-t-and-myeloma-trial-findings/",
           "type": "news",
-          "verified_date": "2026-12-03"
+          "verified_date": "2026-12-04"
         }
       ]
     },
     {
       "id": "2",
-      "headline": "Simulated Diabetes Impairs Mitochondria and Survival in Human Epicardial Stem Cells",
-      "preview": "A study reveals that simulated diabetes negatively affects stem cells from human epicardial tissue.",
-      "article": "Acute exposure to a simulated diabetic environment impairs mitochondrial energy production, elevates cellular oxidative stress, and increases cell death in stem cells isolated from human epicardial adipose tissue, according to an in vitro study published in Cardiovascular Diabetology.\n\nWhy this matters: Understanding how diabetes-associated metabolic stressors alter cardiac adipose stem cells could inform future preconditioning strategies and therapeutic performance after transplantation.",
+      "headline": "New strategy enables scalable cryopreservation of therapeutic organoids",
+      "preview": "CRYSTL method enhances viability of organoids post-cryopreservation for clinical use.",
+      "article": "A newly developed cryopreservation strategy, CRYSTL, allows for the effective storage of large organoids in clinical-grade bags. This method achieved high viability rates of 86.9% for human liver organoids and 92.3% for pancreatic islets after thawing. Why this matters: This advancement could significantly improve the scalability and applicability of organoid therapies in regenerative medicine.\nThe research, led by teams from the Chinese Academy of Sciences and ShanghaiTech University, addresses challenges in cryopreservation, such as ice damage and thermal stress, making it suitable for clinical applications. The findings were published in Cell Stem Cell, showcasing the potential for organoid-based treatments in conditions like liver failure and diabetes.",
       "sources": [
         {
-          "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/simulated-diabetes-impairs-mitochondria-and-survival-in-human-epicardial-stem-cells/",
+          "name": "Biotechnology News - Latest Research | Phys.org",
+          "url": "https://phys.org/news/2026-12-strategy-enables-scalable-cryopreservation-therapeutic.html",
           "type": "news",
           "verified_date": "2026-12-03"
         }
@@ -31,42 +31,42 @@
     },
     {
       "id": "3",
-      "headline": "Desentum\u2019s allergy therapy meets Phase 2 goal; \u00a320M Cambridge organoid hub opens; BioArctic plans Phase 2b trials",
-      "preview": "Desentum reports positive Phase 2 results for its allergy therapy, while BioArctic prepares for larger trials.",
-      "article": "Desentum reports allergy relief lasting months after a 10-week treatment course, while BioArctic prepares larger trials of its Parkinson\u2019s antibody. This week\u2019s roundup also covers Cambridge\u2019s new organoid research hub, funding for Neumirna, and BioVersys\u2019 tuberculosis results.\n\nWhy this matters: These developments highlight significant advancements in allergy treatment, organoid research, and Parkinson's disease therapies, showcasing the ongoing innovation in biotechnology.",
+      "headline": "Structural basis of substrate recognition and transport in bacterial anion:cation symporter proteins",
+      "preview": "Study reveals substrate specificity of bacterial transporters, enhancing understanding of nutrient uptake.",
+      "article": "This research investigates the substrate specificity of five anion:cation symporter (ACS) transporters in Escherichia coli. Using various assays, the study identifies specific substrates for each transporter and provides structural insights into their function. Why this matters: Understanding these transport mechanisms can inform the development of antibiotics and metabolic engineering strategies.\nThe findings highlight the conserved structural features of these transporters and their roles in nutrient uptake, which are crucial for bacterial survival and adaptation. The study was published in PLOS Biology, contributing to the broader knowledge of membrane transport processes.",
       "sources": [
         {
-          "name": "European Biotechnology Magazine",
-          "url": "https://european-biotechnology.com/latest-news/desentums-allergy-therapy-meets-phase-2-goal-20m-cambridge-organoid-hub-opens-bioarctic-plans-phase-2b-trials/",
-          "type": "news",
-          "verified_date": "2026-12-01"
+          "name": "PLOS Biology",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004132",
+          "type": "paper",
+          "verified_date": "2026-12-03"
         }
       ]
     },
     {
       "id": "4",
-      "headline": "DNA-damaging bacteriocins from human gut Escherichia coli trigger prophage induction and promote lysogeny",
-      "preview": "Research uncovers how bacteriocins from gut E. coli can induce prophage induction and lysogeny.",
-      "article": "This study investigates the role of bacteriocins in prophage induction among E. coli in the human gut microbiota. It reveals that DNA-damaging bacteriocins can trigger prophage induction, enhancing bacterial competition and lysogeny.\n\nWhy this matters: Understanding the interactions between bacteriocins and prophages can provide insights into bacterial dynamics in the gut microbiome, potentially influencing therapeutic strategies against pathogenic bacteria.",
+      "headline": "Mini review links clozapine and olanzapine to cholesterol and mitochondrial disruption",
+      "preview": "Review highlights metabolic risks associated with antipsychotics clozapine and olanzapine.",
+      "article": "A mini review synthesizes evidence showing that clozapine and olanzapine disrupt cholesterol biosynthesis and mitochondrial function, contributing to metabolic syndrome in patients. Why this matters: Understanding these mechanisms can help mitigate the metabolic side effects of these commonly prescribed antipsychotics.\nThe review discusses the role of the mevalonate pathway and its connection to mitochondrial health, emphasizing the need for careful management of metabolic risks in patients treated with these medications. It suggests potential pharmacological interventions to address these side effects.",
       "sources": [
         {
-          "name": "PLOS Biology",
-          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003844",
-          "type": "paper",
-          "verified_date": "2026-12-02"
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/mini-review-links-clozapine-and-olanzapine-to-cholesterol-and-mitochondrial-disruption/",
+          "type": "news",
+          "verified_date": "2026-12-04"
         }
       ]
     },
     {
       "id": "5",
-      "headline": "CatalYm raises \u20ac140.8M Series E to test a new way to get immune cells into tumors",
-      "preview": "CatalYm secures funding to advance its GDF-15-neutralizing antibody for cancer treatment.",
-      "article": "CatalYm has raised \u20ac140.8 million in a Series E financing round to advance the clinical development of visugromab, a GDF-15-neutralizing antibody. The funding will support multiple Phase 2b programs targeting various cancers and cancer-related cachexia.\n\nWhy this matters: This funding enables CatalYm to explore innovative approaches to enhance immune cell infiltration in tumors, potentially improving cancer treatment outcomes.",
+      "headline": "DNA-damaging bacteriocins from human gut Escherichia coli trigger prophage induction and promote lysogeny",
+      "preview": "Study reveals how bacteriocins can induce prophage activity in gut bacteria.",
+      "article": "This research explores the role of bacteriocins in inducing prophage activity in Escherichia coli isolates from the human gut. It identifies that only DNA-damaging bacteriocins trigger prophage induction, which can lead to increased lysogeny. Why this matters: Understanding these interactions can provide insights into bacterial competition and the dynamics of gut microbiota.\nThe study demonstrates that bacteriocins not only kill competing bacteria but also promote the propagation of lysogenic bacteria, highlighting a complex interplay in the gut microbiome. The findings were published in PLOS Biology, contributing to the understanding of microbial ecology.",
       "sources": [
         {
-          "name": "European Biotechnology Magazine",
-          "url": "https://european-biotechnology.com/latest-news/catalym-raises-e140-8m-series-e-to-test-a-new-way-to-get-immune-cells-into-tumors/",
-          "type": "news",
+          "name": "PLOS Biology",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003844",
+          "type": "paper",
           "verified_date": "2026-12-02"
         }
       ]
