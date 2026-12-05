@@ -1,25 +1,39 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "items": [
     {
       "id": "1",
-      "headline": "Fred Hutch ASH Studies Report Microbiome, CAR-T, and Myeloma Trial Findings",
-      "preview": "Fred Hutch researchers present findings on microbiome therapy and CAR-T trials at ASH 2026.",
-      "article": "Restoring healthy gut microbes with oral fecal microbiota transplantation capsules after stem cell transplantation appeared protective against severe acute graft-versus-host disease in a phase II randomized, double-blind, placebo-controlled clinical trial. Why this matters: These findings suggest a potential new therapeutic approach to mitigate severe complications following stem cell transplants.\nIn myeloproliferative neoplasms, a phase 2 trial showed that a combination of decitabine and a JAK-inhibitor improved transplant rates and survival. Additionally, early results from CAR-T trials targeting specific leukemia antigens indicate promising efficacy without significant toxicity.\nThe studies presented at the 68th Annual Meeting of the American Society of Hematology highlight advancements in blood cancer treatment, emphasizing the importance of innovative therapies and supportive care strategies.",
+      "headline": "Isoquercitrin Reduces Renal Apoptosis and Tissue Injury in Preclinical Diabetic Models",
+      "preview": "Isoquercitrin shows promise in reducing kidney damage in diabetic models.",
+      "article": "In a preclinical study, isoquercitrin, a flavonoid, was found to reduce renal apoptosis and tissue injury in diabetic mice. The study highlights its potential as a complementary therapy for diabetic kidney disease, which remains a significant challenge despite existing treatments.\nWhy this matters: The findings suggest that isoquercitrin could play a role in protecting kidney function in diabetic patients, addressing a critical area of unmet medical need.\nThe research involved computational analyses, human kidney cell cultures, and diabetic mouse models, revealing that isoquercitrin mitigates high-glucose-induced damage and apoptosis through modulation of specific protein targets.",
       "sources": [
         {
           "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/fred-hutch-ash-studies-report-microbiome-car-t-and-myeloma-trial-findings/",
+          "url": "https://bioengineer.org/isoquercitrin-reduces-renal-apoptosis-and-tissue-injury-in-preclinical-diabetic-models/",
           "type": "news",
-          "verified_date": "2026-12-04"
+          "verified_date": "2026-12-05"
         }
       ]
     },
     {
       "id": "2",
+      "headline": "Pan-cancer study links PAQR3 to cancer-specific survival and gastric xenograft growth",
+      "preview": "PAQR3 expression is correlated with survival outcomes in various cancers.",
+      "article": "A comprehensive analysis of PAQR3 across 33 tumor types revealed its expression is linked to cancer-specific survival and immune features. The study found lower PAQR3 levels in many malignancies, including gastric cancer, and demonstrated that overexpression in gastric cancer cells reduced tumor growth in mice.\nWhy this matters: Understanding PAQR3's role could lead to new prognostic markers and therapeutic targets in cancer treatment, particularly in gastric cancer where PAQR3 is significantly downregulated.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/pan-cancer-study-links-paqr3-to-cancer-specific-survival-and-gastric-xenograft-growth/",
+          "type": "news",
+          "verified_date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "3",
       "headline": "New strategy enables scalable cryopreservation of therapeutic organoids",
-      "preview": "CRYSTL method enhances viability of organoids post-cryopreservation for clinical use.",
-      "article": "A newly developed cryopreservation strategy, CRYSTL, allows for the effective storage of large organoids in clinical-grade bags. This method achieved high viability rates of 86.9% for human liver organoids and 92.3% for pancreatic islets after thawing. Why this matters: This advancement could significantly improve the scalability and applicability of organoid therapies in regenerative medicine.\nThe research, led by teams from the Chinese Academy of Sciences and ShanghaiTech University, addresses challenges in cryopreservation, such as ice damage and thermal stress, making it suitable for clinical applications. The findings were published in Cell Stem Cell, showcasing the potential for organoid-based treatments in conditions like liver failure and diabetes.",
+      "preview": "CRYSTL method enhances organoid viability post-cryopreservation.",
+      "article": "The CRYSTL cryopreservation strategy allows for the successful storage of large organoids, achieving high viability rates post-thaw. This method demonstrated 86.9% viability for liver organoids and 92.3% for pancreatic islets, maintaining their therapeutic efficacy in animal models.\nWhy this matters: This advancement in cryopreservation could significantly enhance the clinical application of organoids in regenerative medicine, providing a reliable method for their storage and use in therapies.",
       "sources": [
         {
           "name": "Biotechnology News - Latest Research | Phys.org",
@@ -30,44 +44,30 @@
       ]
     },
     {
-      "id": "3",
-      "headline": "Structural basis of substrate recognition and transport in bacterial anion:cation symporter proteins",
-      "preview": "Study reveals substrate specificity of bacterial transporters, enhancing understanding of nutrient uptake.",
-      "article": "This research investigates the substrate specificity of five anion:cation symporter (ACS) transporters in Escherichia coli. Using various assays, the study identifies specific substrates for each transporter and provides structural insights into their function. Why this matters: Understanding these transport mechanisms can inform the development of antibiotics and metabolic engineering strategies.\nThe findings highlight the conserved structural features of these transporters and their roles in nutrient uptake, which are crucial for bacterial survival and adaptation. The study was published in PLOS Biology, contributing to the broader knowledge of membrane transport processes.",
-      "sources": [
-        {
-          "name": "PLOS Biology",
-          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004132",
-          "type": "paper",
-          "verified_date": "2026-12-03"
-        }
-      ]
-    },
-    {
       "id": "4",
-      "headline": "Mini review links clozapine and olanzapine to cholesterol and mitochondrial disruption",
-      "preview": "Review highlights metabolic risks associated with antipsychotics clozapine and olanzapine.",
-      "article": "A mini review synthesizes evidence showing that clozapine and olanzapine disrupt cholesterol biosynthesis and mitochondrial function, contributing to metabolic syndrome in patients. Why this matters: Understanding these mechanisms can help mitigate the metabolic side effects of these commonly prescribed antipsychotics.\nThe review discusses the role of the mevalonate pathway and its connection to mitochondrial health, emphasizing the need for careful management of metabolic risks in patients treated with these medications. It suggests potential pharmacological interventions to address these side effects.",
+      "headline": "Microbial community successfully engineered to convert biomass into platform chemicals",
+      "preview": "Engineered microbes convert plant biomass into valuable chemicals efficiently.",
+      "article": "A synthetic microbial community has been developed to convert 21% of plant biomass carbon into medium-chain fatty acids without the need for costly pretreatments. This innovative approach leverages the metabolic interactions between anaerobic fungi and bacteria to produce platform chemicals.\nWhy this matters: This research opens new avenues for sustainable biomanufacturing, potentially reducing costs and enhancing the efficiency of converting biomass into valuable products.",
       "sources": [
         {
-          "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/mini-review-links-clozapine-and-olanzapine-to-cholesterol-and-mitochondrial-disruption/",
+          "name": "Biotechnology News - Latest Research | Phys.org",
+          "url": "https://phys.org/news/2026-12-microbial-community-successfully-biomass-platform.html",
           "type": "news",
-          "verified_date": "2026-12-04"
+          "verified_date": "2026-12-05"
         }
       ]
     },
     {
       "id": "5",
-      "headline": "DNA-damaging bacteriocins from human gut Escherichia coli trigger prophage induction and promote lysogeny",
-      "preview": "Study reveals how bacteriocins can induce prophage activity in gut bacteria.",
-      "article": "This research explores the role of bacteriocins in inducing prophage activity in Escherichia coli isolates from the human gut. It identifies that only DNA-damaging bacteriocins trigger prophage induction, which can lead to increased lysogeny. Why this matters: Understanding these interactions can provide insights into bacterial competition and the dynamics of gut microbiota.\nThe study demonstrates that bacteriocins not only kill competing bacteria but also promote the propagation of lysogenic bacteria, highlighting a complex interplay in the gut microbiome. The findings were published in PLOS Biology, contributing to the understanding of microbial ecology.",
+      "headline": "Itaconate restrains microgliosis to limit neuropathology across multiple mouse models of brain injury and neurodegeneration",
+      "preview": "Itaconate shows potential in mitigating neuroinflammation and injury.",
+      "article": "Research indicates that itaconate, produced by the IRG1 enzyme, plays a crucial role in regulating microglial activation and proliferation in response to brain injuries. This study highlights its potential as a therapeutic target to improve outcomes in neurodegenerative diseases.\nWhy this matters: By identifying the mechanisms through which itaconate operates, this research could pave the way for new treatments aimed at reducing neuroinflammation and protecting neuronal health following brain injuries.",
       "sources": [
         {
           "name": "PLOS Biology",
-          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003844",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004139",
           "type": "paper",
-          "verified_date": "2026-12-02"
+          "verified_date": "2026-12-04"
         }
       ]
     }
