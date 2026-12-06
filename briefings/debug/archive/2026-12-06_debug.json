@@ -1,0 +1,579 @@
+{
+  "date": "2026-12-06",
+  "window_hours": 48,
+  "max_items": 5,
+  "max_per_source": 2,
+  "require_at_least_one_paper": true,
+  "rss_items_collected": 56,
+  "search_items_collected": 0,
+  "deduped_candidates": 55,
+  "fetched_ok": 24,
+  "fetched_dropped": 31,
+  "drop_reasons": {
+    "fetch_failed": 17,
+    "text_too_short_or_teaser": 14
+  },
+  "paper_guarantee_applied": false,
+  "rss_feeds_count": 43,
+  "rss_per_feed": [
+    {
+      "feed_url": "https://www.nature.com/subjects/biotechnology.rss",
+      "feed_title": "Biotechnology : nature.com subject feeds",
+      "items_total": 30,
+      "items_in_window": 11
+    },
+    {
+      "feed_url": "https://www.nature.com/subjects/gene-therapy.rss",
+      "feed_title": "Gene therapy : nature.com subject feeds",
+      "items_total": 30,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.nature.com/subjects/cell-therapies.rss",
+      "feed_title": "Cell therapies : nature.com subject feeds",
+      "items_total": 30,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.nature.com/subjects/cancer-therapy.rss",
+      "feed_title": "Cancer therapy : nature.com subject feeds",
+      "items_total": 30,
+      "items_in_window": 6
+    },
+    {
+      "feed_url": "https://www.nature.com/nm.rss.xml",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.science.org/rss/news_current.xml",
+      "feed_title": "Latest News from Science Magazine",
+      "items_total": 10,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.cell.com/cell/current.rss?code=cell-site",
+      "feed_title": "Cell",
+      "items_total": 22,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.cell.com/cell/inpress.rss?code=cell-site",
+      "feed_title": "Cell",
+      "items_total": 77,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.cell.com/immunity/current.rss?code=cell-site",
+      "feed_title": "Immunity",
+      "items_total": 21,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.cell.com/cancer-cell/current.rss?code=cell-site",
+      "feed_title": "Cancer Cell",
+      "items_total": 18,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.cell.com/rssfeed/molecular-therapy-family",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://rupress.org/rss/site_1000001.xml",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://journals.plos.org/plosbiology/feed/atom",
+      "feed_title": "PLOS Biology",
+      "items_total": 30,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.biorxiv.org/rss/latest.xml",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://connect.biorxiv.org/medrxiv/rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.tctjournal.org/current.rss?code=ybmt-site",
+      "feed_title": "Transplantation and Cellular Therapy, Official Publication of the American Society for Transplantation and Cellular Therapy",
+      "items_total": 298,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.stemcellsciencenews.com/feed/",
+      "feed_title": "Science News",
+      "items_total": 11,
+      "items_in_window": 11
+    },
+    {
+      "feed_url": "https://globalstemcelltherapy.com/blog/feed/",
+      "feed_title": "Blog \u2013 Global Stem Cell Therapy",
+      "items_total": 12,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.fiercebiotech.com/rss/biotech",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.biopharmadive.com/feeds/news/",
+      "feed_title": "BioPharma Dive - Latest News",
+      "items_total": 10,
+      "items_in_window": 1
+    },
+    {
+      "feed_url": "https://endpts.com/feed/",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.statnews.com/category/biotech/feed/",
+      "feed_title": "STAT Biotech news: Market-moving coverage of drug development",
+      "items_total": 20,
+      "items_in_window": 1
+    },
+    {
+      "feed_url": "https://feeds.feedburner.com/GenGengNews",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "http://rss.biospace.com/news.rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://bio.news/feed",
+      "feed_title": "Bio.News",
+      "items_total": 10,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://labiotech.eu/feed",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://european-biotechnology.com/feed",
+      "feed_title": "European Biotechnology Magazine",
+      "items_total": 10,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://bioengineer.org/feed",
+      "feed_title": "BIOENGINEER.ORG",
+      "items_total": 20,
+      "items_in_window": 20
+    },
+    {
+      "feed_url": "https://biotechexpressmag.com/feed",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://biotecnika.org/category/biotech/rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://lifescivc.com/feed",
+      "feed_title": "LifeSciVC",
+      "items_total": 20,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://decodingbio.substack.com/feed",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://sarahconstantin.substack.com/feed",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://biocentury.com/rss/BioCentury",
+      "feed_title": "BioCentury",
+      "items_total": 50,
+      "items_in_window": 4
+    },
+    {
+      "feed_url": "https://biotechniques.com/feed",
+      "feed_title": "BioTechniques",
+      "items_total": 10,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.ema.europa.eu/en/news-events/rss-feeds?feed=press-releases",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.fda.gov/about-fda/what-we-do/rss-feeds",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://clinicaltrials.gov/ct2/rss/news.xml",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.vfa.de/vfa.rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.bvmed.de/rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.sciencedaily.com/rss/feeds/biotechnology_and_bioengineering.xml",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://phys.org/rss-feed/biology-news/biotechnology/",
+      "feed_title": "Biotechnology News - Latest Research | Phys.org",
+      "items_total": 30,
+      "items_in_window": 2
+    },
+    {
+      "feed_url": "https://www.biologynews.net/rss.php",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    }
+  ],
+  "search_errors": [],
+  "selection_source_counts": {
+    "BIOENGINEER.ORG": 2,
+    "Biotechnology News - Latest Research | Phys.org": 2,
+    "BioCentury": 1
+  },
+  "selected_count": 5,
+  "scored_preview_top50": [
+    {
+      "headline": "Review Outlines Precision Framework for Targeting Regulatory T Cells in Cancer",
+      "url": "https://bioengineer.org/review-outlines-precision-framework-for-targeting-regulatory-t-cells-in-cancer/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 1.02,
+      "score": 20
+    },
+    {
+      "headline": "Three Pyroptosis-Related Genes Elevated in Severe COVID-19 Respiratory Viral Sepsis",
+      "url": "https://bioengineer.org/three-pyroptosis-related-genes-elevated-in-severe-covid-19-respiratory-viral-sepsis/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.23,
+      "score": 15
+    },
+    {
+      "headline": "Cisplatin induces apoptosis and alters cell-cycle genes in gastric cancer cells",
+      "url": "https://bioengineer.org/cisplatin-induces-apoptosis-and-alters-cell-cycle-genes-in-gastric-cancer-cells/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.31,
+      "score": 13
+    },
+    {
+      "headline": "Valgus Knee Phenotypes Linked to Constrained Condylar Liners in Primary Arthroplasty",
+      "url": "https://bioengineer.org/valgus-knee-phenotypes-linked-to-constrained-condylar-liners-in-primary-arthroplasty/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 1.5,
+      "score": 11
+    },
+    {
+      "headline": "Review reports sleep apnea in roughly one-third of epilepsy patients",
+      "url": "https://bioengineer.org/review-reports-sleep-apnea-in-roughly-one-third-of-epilepsy-patients/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 1.7,
+      "score": 11
+    },
+    {
+      "headline": "Theoretical study finds single-atom tungsten anchors holes in carbon nitride photocatalysts",
+      "url": "https://bioengineer.org/theoretical-study-finds-single-atom-tungsten-anchors-holes-in-carbon-nitride-photocatalysts/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 1.31,
+      "score": 10
+    },
+    {
+      "headline": "Unhealthful Plant-Based Diets Linked to Distress in Older Chinese Adults",
+      "url": "https://bioengineer.org/unhealthful-plant-based-diets-linked-to-distress-in-older-chinese-adults/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 1.33,
+      "score": 10
+    },
+    {
+      "headline": "Okolobiri Survey Finds 21.7% Hypertension Screening Prevalence and Wide Awareness Gaps",
+      "url": "https://bioengineer.org/okolobiri-survey-finds-21-7-hypertension-screening-prevalence-and-wide-awareness-gaps/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 1.43,
+      "score": 10
+    },
+    {
+      "headline": "Diverse RNA viruses trigger early TRIM25-dependent ribophagy in human cells",
+      "url": "https://bioengineer.org/diverse-rna-viruses-trigger-early-trim25-dependent-ribophagy-in-human-cells/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 1.62,
+      "score": 10
+    },
+    {
+      "headline": "West African gas station preheating averages 85% excess yet leaves overnight dips",
+      "url": "https://bioengineer.org/west-african-gas-station-preheating-averages-85-excess-yet-leaves-overnight-dips/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 1.63,
+      "score": 10
+    },
+    {
+      "headline": "Northern Spain multiple sclerosis cohort shows nearly triple expected mortality",
+      "url": "https://bioengineer.org/northern-spain-multiple-sclerosis-cohort-shows-nearly-triple-expected-mortality/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.71,
+      "score": 9
+    },
+    {
+      "headline": "Nomogram Integrates Microbiome, Inflammation, and Plaque to Predict Pediatric Periodontitis Progression",
+      "url": "https://bioengineer.org/nomogram-integrates-microbiome-inflammation-and-plaque-to-predict-pediatric-periodontitis-progression/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.76,
+      "score": 9
+    },
+    {
+      "headline": "Theoretical framework outlines how consequence and supervision shape physician judgment",
+      "url": "https://bioengineer.org/theoretical-framework-outlines-how-consequence-and-supervision-shape-physician-judgment/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.62,
+      "score": 8
+    },
+    {
+      "headline": "Microbial community successfully engineered to convert biomass into platform chemicals",
+      "url": "https://phys.org/news/2026-12-microbial-community-successfully-biomass-platform.html",
+      "source": "Biotechnology News - Latest Research | Phys.org",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 26.02,
+      "score": 8
+    },
+    {
+      "headline": "Models Show Filled Tanks Can Govern Wind Uplift on Steel Towers",
+      "url": "https://bioengineer.org/models-show-filled-tanks-can-govern-wind-uplift-on-steel-towers/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.65,
+      "score": 7
+    },
+    {
+      "headline": "Cord Blood Troponin T Linked to Newborn NICU Admission in Exploratory Study",
+      "url": "https://bioengineer.org/cord-blood-troponin-t-linked-to-newborn-nicu-admission-in-exploratory-study/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.74,
+      "score": 7
+    },
+    {
+      "headline": "Avocado Seed Meal Improves Broiler Meat Oxidative Stability Under Feed Restriction",
+      "url": "https://bioengineer.org/avocado-seed-meal-improves-broiler-meat-oxidative-stability-under-feed-restriction/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 1.11,
+      "score": 7
+    },
+    {
+      "headline": "Ensemble EEG Model Reaches 94.2% Accuracy in Benchmark Sleep Apnea Study",
+      "url": "https://bioengineer.org/ensemble-eeg-model-reaches-94-2-accuracy-in-benchmark-sleep-apnea-study/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 1.43,
+      "score": 6
+    },
+    {
+      "headline": "Layered blockchain cuts simulated V2X consensus latency to 56 milliseconds",
+      "url": "https://bioengineer.org/layered-blockchain-cuts-simulated-v2x-consensus-latency-to-56-milliseconds/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.73,
+      "score": 4
+    },
+    {
+      "headline": "Ningbo panel finds no clear link between crop-group diversity and yields",
+      "url": "https://bioengineer.org/ningbo-panel-finds-no-clear-link-between-crop-group-diversity-and-yields/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.87,
+      "score": 4
+    },
+    {
+      "headline": "First-in-human trials at the\u00a0inaugural BioCentury Forum",
+      "url": "https://www.biocentury.com/article/661835/first-in-human-trials-at-the-inaugural-biocentury-forum?utm_source=bc_rss&utm_medium=rss",
+      "source": "BioCentury",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 37.88,
+      "score": 4
+    },
+    {
+      "headline": "Cyborg insects selected for earthquake rescue field trials",
+      "url": "https://phys.org/news/2026-12-cyborg-insects-earthquake-field-trials.html",
+      "source": "Biotechnology News - Latest Research | Phys.org",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 35.68,
+      "score": 3
+    },
+    {
+      "headline": "STAT+: FDA approves first drug for CNS lymphoma",
+      "url": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/?utm_campaign=rss",
+      "source": "STAT Biotech news: Market-moving coverage of drug development",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 45.72,
+      "score": 2
+    },
+    {
+      "headline": "Traffic exposure rivals graph models in interstate fatal truck crash screening",
+      "url": "https://bioengineer.org/traffic-exposure-rivals-graph-models-in-interstate-fatal-truck-crash-screening/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": false,
+      "low_value_notice": false,
+      "age_hours": 1.31,
+      "score": 2
+    }
+  ],
+  "selected_items": [
+    {
+      "headline": "Review Outlines Precision Framework for Targeting Regulatory T Cells in Cancer",
+      "url": "https://bioengineer.org/review-outlines-precision-framework-for-targeting-regulatory-t-cells-in-cancer/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 1.02,
+      "score": 20
+    },
+    {
+      "headline": "Three Pyroptosis-Related Genes Elevated in Severe COVID-19 Respiratory Viral Sepsis",
+      "url": "https://bioengineer.org/three-pyroptosis-related-genes-elevated-in-severe-covid-19-respiratory-viral-sepsis/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.23,
+      "score": 15
+    },
+    {
+      "headline": "Microbial community successfully engineered to convert biomass into platform chemicals",
+      "url": "https://phys.org/news/2026-12-microbial-community-successfully-biomass-platform.html",
+      "source": "Biotechnology News - Latest Research | Phys.org",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 26.02,
+      "score": 8
+    },
+    {
+      "headline": "First-in-human trials at the\u00a0inaugural BioCentury Forum",
+      "url": "https://www.biocentury.com/article/661835/first-in-human-trials-at-the-inaugural-biocentury-forum?utm_source=bc_rss&utm_medium=rss",
+      "source": "BioCentury",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 37.88,
+      "score": 4
+    },
+    {
+      "headline": "Cyborg insects selected for earthquake rescue field trials",
+      "url": "https://phys.org/news/2026-12-cyborg-insects-earthquake-field-trials.html",
+      "source": "Biotechnology News - Latest Research | Phys.org",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 35.68,
+      "score": 3
+    }
+  ]
+}
