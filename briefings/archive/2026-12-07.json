@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "id": "1",
+      "headline": "Small molecule contracts CAG repeats, easing Huntington\u2019s disease deficits in mice",
+      "preview": "A small molecule infusion in mice with Huntington's disease showed promising results in reducing CAG repeat expansions and improving motor and cognitive functions.",
+      "article": "A six-week brain infusion of a small molecule targeting slipped-CAG DNA structures induced brain-wide contractions of expanded repeats in a mouse model of Huntington\u2019s disease, accompanied by improved motor and cognitive function, reduced neuroinflammation, and protection against striatal neuron loss. \nWhy this matters: This study suggests that pharmacological modification of CAG repeats after birth could potentially alter disease progression and severity in Huntington's disease, offering a new therapeutic avenue for treatment. \nThe team also tested whether blood repeat instability and neurodegeneration markers mirrored brain effects, addressing how future trials might track target engagement.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/small-molecule-contracts-cag-repeats-easing-huntingtons-disease-deficits-in-mice/",
+          "type": "news",
+          "verified_date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "headline": "Review finds MSC-EV lung signals remain unestablished for preterm infants",
+      "preview": "A recent review highlights the inconsistencies in the efficacy of MSC-derived extracellular vesicles for treating lung injury in preterm infants.",
+      "article": "Selected preparations of mesenchymal stromal cell-derived extracellular vesicles improve alveolar, inflammatory, and vascular outcomes in experimental neonatal lung injury, yet those effects are not uniform across cell sources, manufacturing processes, injury models, doses, or delivery routes, and clinical efficacy in preterm infants has not been established. \nWhy this matters: The review emphasizes the need for standardized investigational products and further research before MSC-EVs can be considered for clinical use in preterm infants suffering from bronchopulmonary dysplasia. \nThe authors outline specific therapeutic claims and the level of supporting preclinical evidence, indicating a cautious approach to future clinical trials.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/review-finds-msc-ev-lung-signals-remain-unestablished-for-preterm-infants/",
+          "type": "news",
+          "verified_date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "headline": "Genmab and AbbVie delay epcoritamab filing over Phase 3 data discrepancy",
+      "preview": "Genmab and AbbVie have postponed the regulatory filing for epcoritamab due to discrepancies in Phase 3 trial data.",
+      "article": "Danish biotech Genmab and U.S. partner AbbVie expect to delay a U.S. regulatory filing for their bispecific T-cell engager epcoritamab in newly diagnosed diffuse large B-cell lymphoma (DLBCL), after the FDA requested a new independent assessment of Phase 3 results. \nWhy this matters: The delay highlights the importance of accurate data assessment in clinical trials, as discrepancies could impact the perceived efficacy of new treatments. \nThe FDA's request for an independent review could lead to a recalculation of the primary endpoint, potentially affecting the timeline for bringing this promising therapy to market.",
+      "sources": [
+        {
+          "name": "European Biotechnology Magazine",
+          "url": "https://european-biotechnology.com/latest-news/genmab-and-abbvie-delay-epcoritamab-filing-over-phase-3-data-discrepancy/",
+          "type": "news",
+          "verified_date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "headline": "Europe\u2019s test: Turn science into global companies \u2014 now!",
+      "preview": "A new report emphasizes the urgent need for Europe to transform scientific research into globally competitive biotech companies.",
+      "article": "Europe is entering a new phase of competition in life sciences, facing challenges in scaling scientific discoveries into successful companies. \nWhy this matters: The report underscores the need for a cohesive strategy to bridge the gap between research and commercialization, as Europe risks falling behind the U.S. and China in the biotech sector. \nThe European Commission's initiatives aim to enhance funding and regulatory frameworks, but significant challenges remain in creating a supportive environment for biotech growth.",
+      "sources": [
+        {
+          "name": "European Biotechnology Magazine",
+          "url": "https://european-biotechnology.com/background/europes-test-turn-science-into-global-companies-now/",
+          "type": "news",
+          "verified_date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "headline": "Little loops show big promise for protein engineering",
+      "preview": "Research reveals how minor modifications in enzyme sequences can significantly alter their biological roles without losing catalytic activity.",
+      "article": "Three deletions and one substitution in SRC\u2019s activation loop preserved catalytic activity while narrowing its cellular targets to a subset enriched in RNA-processing and regulatory proteins. \nWhy this matters: This study provides insights into how small changes in protein structure can lead to significant shifts in function, opening new avenues for therapeutic development. \nThe findings suggest that engineering cellular pathways through targeted modifications could enhance our understanding of kinase signaling and its implications in diseases like cancer.",
+      "sources": [
+        {
+          "name": "Biotechnology News - Latest Research | Phys.org",
+          "url": "https://phys.org/news/2026-12-loops-big-protein.html",
+          "type": "news",
+          "verified_date": "2026-12-07"
+        }
+      ]
+    }
+  ]
+}
