@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-08",
+  "items": [
+    {
+      "id": "1",
+      "headline": "2026 Predictions Recap \u2013 What a Time to Be Alive",
+      "preview": "Aimee Raleigh reflects on the biotech industry's performance in 2026, highlighting key predictions.",
+      "article": "In 2026, biotech has seen impressive growth, with strong performances in public and private markets, significant financings, and abundant M&A activity. Aimee Raleigh shares her reflections on predictions made for the year, noting successes and areas for improvement.\n\nKey advancements include the efficacy of GLP1s in new indications and significant progress in precision kidney targeting therapies. Regulatory milestones were achieved, including the FDA's approval of a blood-brain barrier shuttle technology. The year also witnessed a surge in biotech IPOs, with 30 companies going public, indicating a robust market.\n\nWhy this matters: The insights from 2026 highlight the dynamic nature of the biotech industry, emphasizing the importance of innovation and strategic planning for future growth.",
+      "sources": [
+        {
+          "name": "LifeSciVC",
+          "url": "https://lifescivc.com/2026/12/2026-predictions-recap-what-a-time-to-be-alive/?utm_source=rss&utm_medium=rss&utm_campaign=2026-predictions-recap-what-a-time-to-be-alive",
+          "type": "news",
+          "verified_date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "headline": "Genmab and AbbVie delay epcoritamab filing over Phase 3 data discrepancy",
+      "preview": "Genmab and AbbVie postpone the regulatory filing for epcoritamab due to FDA concerns.",
+      "article": "Genmab and AbbVie have announced a delay in the U.S. regulatory filing for their bispecific T-cell engager, epcoritamab, due to a request from the FDA for an independent reassessment of Phase 3 trial data. This follows positive results from the EPCORE DLBCL-2 trial, which showed a significant reduction in disease progression compared to standard treatment.\n\nThe FDA's request stems from a discrepancy in the progression-free survival data evaluation. Analysts suggest this is more likely a data-handling issue rather than a question of the treatment's efficacy. The new assessment could take several months, potentially delaying the filing and first-line launch of epcoritamab.\n\nWhy this matters: The outcome of the reassessment could significantly impact the future of epcoritamab in the competitive DLBCL treatment landscape, where it aims to establish itself against existing therapies.",
+      "sources": [
+        {
+          "name": "European Biotechnology Magazine",
+          "url": "https://european-biotechnology.com/latest-news/genmab-and-abbvie-delay-epcoritamab-filing-over-phase-3-data-discrepancy/",
+          "type": "news",
+          "verified_date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "headline": "Human Ultrasensitive ELISA Best Measures Basal Insulin in Fasted Cats",
+      "preview": "A study finds the Mercodia ultrasensitive insulin ELISA most effective for measuring feline insulin.",
+      "article": "A recent study published in BMC Veterinary Research evaluated three insulin assays for measuring low basal insulin concentrations in fasted cats. The Mercodia ultrasensitive insulin ELISA outperformed the equine and feline-specific assays, successfully quantifying 75 out of 77 samples.\n\nThe study highlights the increasing prevalence of diabetes mellitus in cats and the need for reliable insulin assays in veterinary medicine. The findings suggest that the ultrasensitive ELISA could aid in assessing insulin production, particularly for cats treated with new SGLT-2 inhibitors.\n\nWhy this matters: The validation of a reliable insulin assay is crucial for managing feline diabetes and could enhance treatment strategies for affected cats.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/human-ultrasensitive-elisa-best-measures-basal-insulin-in-fasted-cats/",
+          "type": "news",
+          "verified_date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "headline": "Floating hologram feedback increased mu suppression during hand movement",
+      "preview": "A study shows that floating hologram feedback enhances brain activity related to movement.",
+      "article": "Research published in Biomedical Engineering Letters demonstrates that using floating hologram feedback during hand movements significantly increases mu rhythm suppression in the brain compared to traditional methods. The study involved thirty healthy adults and utilized electroencephalography to measure brain activity.\n\nThe findings suggest that this innovative feedback method may improve motor control and attention during movement tasks, potentially benefiting neurorehabilitation strategies. However, the study's limitations include its focus on healthy individuals, which may not generalize to clinical populations.\n\nWhy this matters: The use of floating holograms for visual feedback could represent a novel approach in rehabilitation therapies, enhancing engagement and effectiveness in motor recovery.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/floating-hologram-feedback-increased-mu-suppression-during-hand-movement/",
+          "type": "news",
+          "verified_date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "headline": "The European biotech IPO class of 2026: How they made it",
+      "preview": "Insights from European biotech companies on their successful IPO journeys in 2026.",
+      "article": "At BIO-Europe 2026, industry leaders discussed the successful IPOs of European biotech companies like Agomab and Hemab. Key factors for their success included thorough preparation, strong clinical data, and building relationships with investors well before going public.\n\nAgomab raised significant funds through private rounds while preparing for its IPO, ensuring it had the necessary support and clinical milestones to attract investors. Hemab also focused on securing U.S. investors early in its development.\n\nWhy this matters: The experiences shared by these companies provide valuable lessons for future biotech IPO candidates, emphasizing the importance of readiness and strategic planning in navigating the public market.",
+      "sources": [
+        {
+          "name": "European Biotechnology Magazine",
+          "url": "https://european-biotechnology.com/background/the-european-biotech-ipo-class-of-2026-how-they-made-it/",
+          "type": "news",
+          "verified_date": "2026-12-08"
+        }
+      ]
+    }
+  ]
+}
