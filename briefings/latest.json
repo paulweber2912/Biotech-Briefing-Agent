@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "items": [
     {
       "id": "1",
       "headline": "2026 Predictions Recap \u2013 What a Time to Be Alive",
-      "preview": "Aimee Raleigh reflects on the biotech industry's performance in 2026, highlighting key predictions.",
-      "article": "In 2026, biotech has seen impressive growth, with strong performances in public and private markets, significant financings, and abundant M&A activity. Aimee Raleigh shares her reflections on predictions made for the year, noting successes and areas for improvement.\n\nKey advancements include the efficacy of GLP1s in new indications and significant progress in precision kidney targeting therapies. Regulatory milestones were achieved, including the FDA's approval of a blood-brain barrier shuttle technology. The year also witnessed a surge in biotech IPOs, with 30 companies going public, indicating a robust market.\n\nWhy this matters: The insights from 2026 highlight the dynamic nature of the biotech industry, emphasizing the importance of innovation and strategic planning for future growth.",
+      "preview": "Aimee Raleigh reflects on the biotech industry's performance in 2026, noting successes and challenges.",
+      "article": "In 2026, the biotech sector experienced significant growth, with notable advancements in public and private markets, financing, and mergers and acquisitions. Predictions made at the beginning of the year yielded a mixed bag of outcomes, with some being accurate while others missed the mark.\n\nWhy this matters: The reflections on 2026 highlight the evolving landscape of biotech, particularly in areas like GLP-1 therapies and precision kidney targeting, which are poised for further development in the coming years. The year also marked a milestone with the FDA's approval of a blood-brain barrier shuttle technology, indicating progress in drug delivery systems.\n\nOverall, the year was characterized by optimism and a commitment to bringing innovative therapies to patients, setting a hopeful tone for future developments in the industry.",
       "sources": [
         {
           "name": "LifeSciVC",
@@ -17,27 +17,27 @@
     },
     {
       "id": "2",
-      "headline": "Genmab and AbbVie delay epcoritamab filing over Phase 3 data discrepancy",
-      "preview": "Genmab and AbbVie postpone the regulatory filing for epcoritamab due to FDA concerns.",
-      "article": "Genmab and AbbVie have announced a delay in the U.S. regulatory filing for their bispecific T-cell engager, epcoritamab, due to a request from the FDA for an independent reassessment of Phase 3 trial data. This follows positive results from the EPCORE DLBCL-2 trial, which showed a significant reduction in disease progression compared to standard treatment.\n\nThe FDA's request stems from a discrepancy in the progression-free survival data evaluation. Analysts suggest this is more likely a data-handling issue rather than a question of the treatment's efficacy. The new assessment could take several months, potentially delaying the filing and first-line launch of epcoritamab.\n\nWhy this matters: The outcome of the reassessment could significantly impact the future of epcoritamab in the competitive DLBCL treatment landscape, where it aims to establish itself against existing therapies.",
+      "headline": "Documented Prehospital ACS Care Varied by Physician Specialty Across Two German Regions",
+      "preview": "A study reveals differences in prehospital care for acute coronary syndrome based on physician specialty.",
+      "article": "A retrospective analysis of 2,563 emergency medical service missions in Germany found that physician specialty significantly influenced documented prehospital care processes for suspected acute coronary syndrome (ACS). The study compared various specialties, revealing that surgery and internal medicine had lower odds of documenting essential procedures like ECG acquisition compared to anaesthesiology.\n\nWhy this matters: Understanding these variations is crucial for improving prehospital care quality and ensuring timely treatment for ACS patients. The findings suggest that training and protocols may need to be standardized across specialties to enhance care delivery in emergency settings.",
       "sources": [
         {
-          "name": "European Biotechnology Magazine",
-          "url": "https://european-biotechnology.com/latest-news/genmab-and-abbvie-delay-epcoritamab-filing-over-phase-3-data-discrepancy/",
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/documented-prehospital-acs-care-varied-by-physician-specialty-across-two-german-regions/",
           "type": "news",
-          "verified_date": "2026-12-07"
+          "verified_date": "2026-12-09"
         }
       ]
     },
     {
       "id": "3",
-      "headline": "Human Ultrasensitive ELISA Best Measures Basal Insulin in Fasted Cats",
-      "preview": "A study finds the Mercodia ultrasensitive insulin ELISA most effective for measuring feline insulin.",
-      "article": "A recent study published in BMC Veterinary Research evaluated three insulin assays for measuring low basal insulin concentrations in fasted cats. The Mercodia ultrasensitive insulin ELISA outperformed the equine and feline-specific assays, successfully quantifying 75 out of 77 samples.\n\nThe study highlights the increasing prevalence of diabetes mellitus in cats and the need for reliable insulin assays in veterinary medicine. The findings suggest that the ultrasensitive ELISA could aid in assessing insulin production, particularly for cats treated with new SGLT-2 inhibitors.\n\nWhy this matters: The validation of a reliable insulin assay is crucial for managing feline diabetes and could enhance treatment strategies for affected cats.",
+      "headline": "Alltrna\u2019s first human tRNA data set up test of one-drug, many-disease strategy",
+      "preview": "Alltrna prepares for a Phase I study of its tRNA therapeutic targeting phenylketonuria.",
+      "article": "Alltrna is advancing towards a Phase I study of its engineered suppressor tRNA, AP003, aimed at treating phenylketonuria (PKU). This study will be the first test of efficacy in patients and is part of a broader strategy to explore the therapeutic potential of tRNA across various genetic diseases.\n\nWhy this matters: The success of AP003 could pave the way for a new class of therapies that target multiple diseases through a single drug mechanism, potentially transforming treatment approaches for genetic disorders.",
       "sources": [
         {
-          "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/human-ultrasensitive-elisa-best-measures-basal-insulin-in-fasted-cats/",
+          "name": "BioCentury",
+          "url": "https://www.biocentury.com/article/661870/alltrna-s-first-human-trna-data-set-up-test-of-one-drug-many-disease-strategy?utm_source=bc_rss&utm_medium=rss",
           "type": "news",
           "verified_date": "2026-12-08"
         }
@@ -45,28 +45,28 @@
     },
     {
       "id": "4",
-      "headline": "Floating hologram feedback increased mu suppression during hand movement",
-      "preview": "A study shows that floating hologram feedback enhances brain activity related to movement.",
-      "article": "Research published in Biomedical Engineering Letters demonstrates that using floating hologram feedback during hand movements significantly increases mu rhythm suppression in the brain compared to traditional methods. The study involved thirty healthy adults and utilized electroencephalography to measure brain activity.\n\nThe findings suggest that this innovative feedback method may improve motor control and attention during movement tasks, potentially benefiting neurorehabilitation strategies. However, the study's limitations include its focus on healthy individuals, which may not generalize to clinical populations.\n\nWhy this matters: The use of floating holograms for visual feedback could represent a novel approach in rehabilitation therapies, enhancing engagement and effectiveness in motor recovery.",
+      "headline": "Review maps design paths and unresolved challenges for zinc-air battery catalysts",
+      "preview": "A review discusses the potential of MOF-derived catalysts for improving zinc-air battery performance.",
+      "article": "A comprehensive review published in Discover Electrochemistry examines the challenges and design strategies for metal-organic framework (MOF)-derived carbon electrocatalysts in rechargeable zinc-air batteries. The review highlights the need for mechanistic clarity and standardized testing to translate laboratory successes into practical applications.\n\nWhy this matters: Addressing the challenges outlined in the review could lead to significant advancements in energy storage technologies, particularly as the demand for efficient and sustainable battery systems continues to grow.",
       "sources": [
         {
           "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/floating-hologram-feedback-increased-mu-suppression-during-hand-movement/",
+          "url": "https://bioengineer.org/review-maps-design-paths-and-unresolved-challenges-for-zinc-air-battery-catalysts/",
           "type": "news",
-          "verified_date": "2026-12-08"
+          "verified_date": "2026-12-09"
         }
       ]
     },
     {
       "id": "5",
-      "headline": "The European biotech IPO class of 2026: How they made it",
-      "preview": "Insights from European biotech companies on their successful IPO journeys in 2026.",
-      "article": "At BIO-Europe 2026, industry leaders discussed the successful IPOs of European biotech companies like Agomab and Hemab. Key factors for their success included thorough preparation, strong clinical data, and building relationships with investors well before going public.\n\nAgomab raised significant funds through private rounds while preparing for its IPO, ensuring it had the necessary support and clinical milestones to attract investors. Hemab also focused on securing U.S. investors early in its development.\n\nWhy this matters: The experiences shared by these companies provide valuable lessons for future biotech IPO candidates, emphasizing the importance of readiness and strategic planning in navigating the public market.",
+      "headline": "Efficacy testing in animals continues long after drugs have received regulatory approval across therapeutic areas",
+      "preview": "A systematic review reveals ongoing animal studies for drugs even after FDA approval.",
+      "article": "A systematic review of animal studies testing FDA-approved drugs from 2011 to 2014 found that 84% of studies were published after approval, with many focusing on efficacy testing and drug mechanisms. This raises questions about the necessity and rationale for continued animal testing once clinical efficacy has been established.\n\nWhy this matters: The findings highlight the ongoing role of animal studies in drug development and the need for clarity on their objectives post-approval, which could inform future regulatory and ethical considerations in biomedical research.",
       "sources": [
         {
-          "name": "European Biotechnology Magazine",
-          "url": "https://european-biotechnology.com/background/the-european-biotech-ipo-class-of-2026-how-they-made-it/",
-          "type": "news",
+          "name": "PLOS Biology",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004109",
+          "type": "paper",
           "verified_date": "2026-12-08"
         }
       ]
