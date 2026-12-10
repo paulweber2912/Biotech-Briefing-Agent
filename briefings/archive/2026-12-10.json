@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-10",
+  "items": [
+    {
+      "id": "1",
+      "headline": "Inventiva\u2019s Phase 3 MASH setback puts \u20ac171M in financing at risk",
+      "preview": "Inventiva has delayed results from its Phase 3 trial of lanifibranor due to unreliable biopsy readings.",
+      "article": "French biotech Inventiva has delayed the results of its pivotal Phase 3 trial of lanifibranor in metabolic dysfunction-associated steatohepatitis (MASH) after concluding that its liver biopsy readings cannot be reliably interpreted. The setback raises questions about the validity of the trial, the regulatory future of the drug and access to \u20ac171 million in additional financing.\nThe company will now consult with the U.S. Food and Drug Administration (FDA) on how to reassess the liver biopsies collected during the study. Inventiva stressed that the delay is not related to safety concerns, but it no longer expects to report results this year. Why this matters: The delay could jeopardize Inventiva's financial stability and future drug development efforts, as the company structured significant financing around the anticipated success of this trial.",
+      "sources": [
+        {
+          "name": "European Biotechnology Magazine",
+          "url": "https://european-biotechnology.com/latest-news/inventivas-phase-3-mash-setback-puts-e171m-in-financing-at-risk/",
+          "type": "news",
+          "verified_date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "headline": "Mapping intratumoral coverage of neural stem cell\u2013delivered anti-HER2 antibody in breast cancer brain metastasis",
+      "preview": "A study shows that neural stem cells can effectively deliver anti-HER2 antibodies in brain tumors.",
+      "article": "In a preclinical study, a single dose of human neural stem cells engineered to secrete an anti-HER2 antibody produced a mean section-level coverage of 60.6% across established HER2-positive breast cancer brain metastasis in mice. The study highlights the importance of measuring how much of the tumor is exposed to therapeutic payloads, as survival alone does not indicate treatment efficacy.\nThe findings suggest that while the neural stem cells can deliver the antibody effectively, the coverage is uneven, with the greatest deposition in the tumor core. Why this matters: This research could inform future strategies for improving therapeutic delivery in brain metastases, a significant challenge in treating HER2-positive breast cancer.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/mapping-intratumoral-coverage-of-neural-stem-cell-delivered-anti-her2-antibody-in-breast-cancer-brain-metastasis/",
+          "type": "news",
+          "verified_date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "headline": "Nerandomilast Slows Lung Function Decline in Fibrotic Lung Diseases, Review Finds",
+      "preview": "A review highlights nerandomilast as a new treatment option for idiopathic pulmonary fibrosis.",
+      "article": "A new structured narrative review examines nerandomilast (Jascayd; BI 1015550), an oral phosphodiesterase-4B inhibitor, as a promising therapy for idiopathic pulmonary fibrosis (IPF) and progressive pulmonary fibrosis (PPF). The review concludes that nerandomilast represents an additional treatment option, emphasizing the need for longer-term data and head-to-head trials to fully define its role.\nThe review discusses the drug's mechanism of action and clinical trial evidence, noting that it has shown efficacy in reducing lung function decline. Why this matters: As the first new therapy for IPF in a decade, nerandomilast could significantly impact treatment options for patients with these challenging conditions.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/nerandomilast-slows-lung-function-decline-in-fibrotic-lung-diseases-review-finds/",
+          "type": "news",
+          "verified_date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "headline": "Neural manifolds dynamically encode and transform visual category and attentional information",
+      "preview": "Research reveals how neural populations support goal-directed visual search through dynamic encoding.",
+      "article": "A study using single-neuron recordings from neurosurgical patients shows that both visual category and attentional information are embedded in neural manifolds within the medial temporal lobe (MTL) and medial frontal cortex (MFC). The findings indicate that these neural structures dynamically transform information to support efficient visual search behaviors.\nThe research highlights the functional dissociation between the MTL and MFC in encoding category and attention, suggesting that neural geometry plays a crucial role in cognitive processing. Why this matters: Understanding these neural mechanisms could enhance our knowledge of how attention and memory interact during visual tasks, potentially informing therapeutic strategies for cognitive impairments.",
+      "sources": [
+        {
+          "name": "PLOS Biology",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004097",
+          "type": "paper",
+          "verified_date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "headline": "Roche expands its multiple sclerosis pipeline with $1.45B Progentos acquisition",
+      "preview": "Roche acquires Progentos Therapeutics to enhance its multiple sclerosis treatment options.",
+      "article": "Roche has acquired Progentos Therapeutics for up to $1.45 billion, aiming to expand its multiple sclerosis pipeline with a regenerative therapeutic approach. This acquisition comes as Roche's blockbuster drug Ocrevus nears the end of its patent protection, prompting the company to explore new avenues for treatment.\nProgentos\u2019 technology focuses on stimulating the differentiation of oligodendrocyte precursor cells to repair damaged nerve fibers. Why this matters: This acquisition could lead to innovative therapies that not only manage MS but also promote neurological repair, potentially transforming treatment paradigms in this area.",
+      "sources": [
+        {
+          "name": "European Biotechnology Magazine",
+          "url": "https://european-biotechnology.com/latest-news/roche-expands-its-multiple-sclerosis-pipeline-with-1-45b-progentos-acquisition/",
+          "type": "news",
+          "verified_date": "2026-12-10"
+        }
+      ]
+    }
+  ]
+}
