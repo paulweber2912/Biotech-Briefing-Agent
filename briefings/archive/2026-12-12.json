@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "id": "1",
+      "headline": "Molecular Partners names Pentrix spinout team; Zealand swaps CMOs; Institut Charcot builds ALS team",
+      "preview": "Molecular Partners has launched Pentrix Bio to advance an AML drug, while Zealand Pharma appoints a new CMO.",
+      "article": "Molecular Partners launched Pentrix Bio on December 10, naming board member Dominik H\u00f6chli CEO and former Janux Therapeutics CMO Zachariah McIver as CMO. Their task is to take the T-cell engager MP0533 into a trial alongside standard treatment for newly diagnosed AML, with dosing expected to begin in the first half of 2027.\n\nWhy this matters: This spinout allows Molecular Partners to focus on radiopharmaceuticals while advancing MP0533 with dedicated leadership and external investment. Meanwhile, Zealand Pharma has appointed Steven Smith as CMO, succeeding David Kendall, as it prepares for the launch of Zeydovio and continues its Phase 3 program for petrelintide. Institut Charcot has also introduced a new team to guide its ALS research towards clinical trials.",
+      "sources": [
+        {
+          "name": "European Biotechnology Magazine",
+          "url": "https://european-biotechnology.com/latest-news/molecular-partners-names-pentrix-spinout-team-zealand-swaps-cmos-institut-charcot-builds-als-team/",
+          "type": "news",
+          "verified_date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "headline": "Priothera raises $90M Series B to take leukemia drug through Phase 3",
+      "preview": "Priothera has secured $90 million to advance mocravimod for AML patients undergoing stem cell transplantation.",
+      "article": "Priothera has raised $90 million in an oversubscribed Series B financing to complete a pivotal trial of mocravimod, aimed at reducing relapse risk in AML patients post-stem cell transplantation. The company anticipates reporting pivotal data in 2029.\n\nWhy this matters: This funding comes at a crucial time as many AML therapies have faced setbacks. Mocravimod, which modulates immune responses to enhance anti-leukemia effects while minimizing graft-versus-host disease, represents a novel approach in a challenging therapeutic landscape.",
+      "sources": [
+        {
+          "name": "European Biotechnology Magazine",
+          "url": "https://european-biotechnology.com/latest-news/priothera-raises-90m-series-b-to-take-leukemia-drug-through-phase-3/",
+          "type": "news",
+          "verified_date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "headline": "Numerical Framework Preserves Stability in Reaction-Diffusion Simulations",
+      "preview": "A new numerical framework ensures stability in reaction-diffusion simulations, enhancing computational modeling.",
+      "article": "Researchers have developed a numerical framework for parabolic reaction-diffusion equations that preserves Lyapunov stability properties after discretization. This framework is significant for simulating systems with variables changing across space and time, addressing challenges in computational mathematics.\n\nWhy this matters: The proposed method allows for accurate simulations of complex biological and physical systems, potentially improving predictions in fields such as epidemiology and cancer therapy without compromising stability.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/numerical-framework-preserves-stability-in-reaction-diffusion-simulations/",
+          "type": "news",
+          "verified_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "headline": "Hermite simulations tracked electromagnetic waves across thousands of wavelengths",
+      "preview": "High-order Hermite methods have successfully simulated electromagnetic waves over extensive distances.",
+      "article": "New high-order Hermite methods have been developed to simulate electromagnetic waves over thousands of wavelengths using minimal degrees of freedom. These methods demonstrate stability and efficiency in numerical experiments, although they do not confirm performance across all geometries.\n\nWhy this matters: The ability to accurately simulate wave propagation in complex media can enhance our understanding of electromagnetic phenomena and improve the design of related technologies.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/hermite-simulations-tracked-electromagnetic-waves-across-thousands-of-wavelengths/",
+          "type": "news",
+          "verified_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "headline": "How does the brain reshape the neural space to find a target?",
+      "preview": "Research reveals how the brain dynamically reorganizes neural representations during visual search tasks.",
+      "article": "A study published in PLOS Biology shows that the brain distinguishes targets from distractors by dynamically reorganizing neural population representations. This research utilized intracranial recordings to explore how neural manifolds encode visual category and attention information during search tasks.\n\nWhy this matters: Understanding the dynamic nature of neural representations can provide insights into cognitive processes and may inform approaches to enhance attention and memory in various contexts.",
+      "sources": [
+        {
+          "name": "PLOS Biology",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004122",
+          "type": "paper",
+          "verified_date": "2026-12-11"
+        }
+      ]
+    }
+  ]
+}
