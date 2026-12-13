@@ -1,73 +1,73 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "items": [
     {
       "id": "1",
-      "headline": "Molecular Partners names Pentrix spinout team; Zealand swaps CMOs; Institut Charcot builds ALS team",
-      "preview": "Molecular Partners has launched Pentrix Bio to advance an AML drug, while Zealand Pharma appoints a new CMO.",
-      "article": "Molecular Partners launched Pentrix Bio on December 10, naming board member Dominik H\u00f6chli CEO and former Janux Therapeutics CMO Zachariah McIver as CMO. Their task is to take the T-cell engager MP0533 into a trial alongside standard treatment for newly diagnosed AML, with dosing expected to begin in the first half of 2027.\n\nWhy this matters: This spinout allows Molecular Partners to focus on radiopharmaceuticals while advancing MP0533 with dedicated leadership and external investment. Meanwhile, Zealand Pharma has appointed Steven Smith as CMO, succeeding David Kendall, as it prepares for the launch of Zeydovio and continues its Phase 3 program for petrelintide. Institut Charcot has also introduced a new team to guide its ALS research towards clinical trials.",
+      "headline": "Review Links ApoE Receptor Disruption to Brain Lipid Stress",
+      "preview": "A review highlights the role of ApoE receptors in brain lipid metabolism and neurodegenerative diseases.",
+      "article": "A review of research on brain lipid metabolism and neurodegenerative disease identifies impaired endolysosomal trafficking and disrupted lipid balance as recurring features across Alzheimer\u2019s disease, Lewy body dementia, amyotrophic lateral sclerosis, and frontotemporal dementia. The authors examine how apolipoprotein E (apoE) and its binding partners regulate lipid uptake, intracellular sorting, and cell signaling, and how these pathways are altered in disease.\nWhy this matters: Understanding the role of ApoE receptors in lipid metabolism could inform potential therapeutic strategies for neurodegenerative diseases. The review synthesizes findings from various studies, emphasizing the complexity of receptor functions and their implications for disease pathology.",
       "sources": [
         {
-          "name": "European Biotechnology Magazine",
-          "url": "https://european-biotechnology.com/latest-news/molecular-partners-names-pentrix-spinout-team-zealand-swaps-cmos-institut-charcot-builds-als-team/",
-          "type": "news",
-          "verified_date": "2026-12-11"
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/review-links-apoe-receptor-disruption-to-brain-lipid-stress/",
+          "type": "paper",
+          "verified_date": "2026-12-13"
         }
       ]
     },
     {
       "id": "2",
-      "headline": "Priothera raises $90M Series B to take leukemia drug through Phase 3",
-      "preview": "Priothera has secured $90 million to advance mocravimod for AML patients undergoing stem cell transplantation.",
-      "article": "Priothera has raised $90 million in an oversubscribed Series B financing to complete a pivotal trial of mocravimod, aimed at reducing relapse risk in AML patients post-stem cell transplantation. The company anticipates reporting pivotal data in 2029.\n\nWhy this matters: This funding comes at a crucial time as many AML therapies have faced setbacks. Mocravimod, which modulates immune responses to enhance anti-leukemia effects while minimizing graft-versus-host disease, represents a novel approach in a challenging therapeutic landscape.",
+      "headline": "Bladder Cancer Subtypes Still Lack Evidence for Guiding Treatment",
+      "preview": "A review finds that transcriptomic subtyping in bladder cancer does not reliably guide treatment decisions.",
+      "article": "A review of transcriptomic subtyping in localized and perioperative muscle-invasive bladder cancer (MIBC) concludes that current subtype labels do not establish which treatment an individual patient should receive. The review finds that classifiers, laboratory platforms, and tissue samples can produce results that are difficult to compare, while reported links between subtypes and treatment outcomes have not consistently shown that treatment benefit differs by subtype.\nWhy this matters: The findings highlight the need for analytical validation and prospective clinical evaluation before using transcriptomic subtyping to guide treatment decisions in bladder cancer.",
       "sources": [
         {
-          "name": "European Biotechnology Magazine",
-          "url": "https://european-biotechnology.com/latest-news/priothera-raises-90m-series-b-to-take-leukemia-drug-through-phase-3/",
-          "type": "news",
-          "verified_date": "2026-12-11"
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/bladder-cancer-subtypes-still-lack-evidence-for-guiding-treatment/",
+          "type": "paper",
+          "verified_date": "2026-12-13"
         }
       ]
     },
     {
       "id": "3",
-      "headline": "Numerical Framework Preserves Stability in Reaction-Diffusion Simulations",
-      "preview": "A new numerical framework ensures stability in reaction-diffusion simulations, enhancing computational modeling.",
-      "article": "Researchers have developed a numerical framework for parabolic reaction-diffusion equations that preserves Lyapunov stability properties after discretization. This framework is significant for simulating systems with variables changing across space and time, addressing challenges in computational mathematics.\n\nWhy this matters: The proposed method allows for accurate simulations of complex biological and physical systems, potentially improving predictions in fields such as epidemiology and cancer therapy without compromising stability.",
+      "headline": "Fecal Microbiota Capsules May Cut Risk of Complications in Blood Cancer Treatment",
+      "preview": "Clinical trial results suggest fecal microbiota transplant capsules may reduce severe complications in blood cancer patients.",
+      "article": "Patients on a clinical trial at the Fred Hutch Cancer Center swallowed three fecal microbiota transplant capsules a day to see if it could help prevent severe graft versus host disease (GVHD) after allogeneic stem cell transplantation. Those who received the capsules were roughly half as likely to experience severe forms of GVHD compared to those who received a placebo.\nWhy this matters: If confirmed in larger trials, this approach could significantly reduce the risk of severe complications in blood cancer treatments, improving patient outcomes.",
       "sources": [
         {
-          "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/numerical-framework-preserves-stability-in-reaction-diffusion-simulations/",
-          "type": "news",
-          "verified_date": "2026-12-12"
+          "name": "STAT Biotech news: Market-moving coverage of drug development",
+          "url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss",
+          "type": "trial_registry",
+          "verified_date": "2026-12-13"
         }
       ]
     },
     {
       "id": "4",
-      "headline": "Hermite simulations tracked electromagnetic waves across thousands of wavelengths",
-      "preview": "High-order Hermite methods have successfully simulated electromagnetic waves over extensive distances.",
-      "article": "New high-order Hermite methods have been developed to simulate electromagnetic waves over thousands of wavelengths using minimal degrees of freedom. These methods demonstrate stability and efficiency in numerical experiments, although they do not confirm performance across all geometries.\n\nWhy this matters: The ability to accurately simulate wave propagation in complex media can enhance our understanding of electromagnetic phenomena and improve the design of related technologies.",
+      "headline": "Myeloma Researchers Grapple with the Concept of Cure",
+      "preview": "Experts are redefining what it means to be cured of multiple myeloma, a once incurable blood cancer.",
+      "article": "A recent summit brought together myeloma experts to define what it means to be cured of multiple myeloma, suggesting that patients must be off treatment for at least five years with no detectable disease. This marks a significant shift in the perception of the disease, which has historically been considered incurable.\nWhy this matters: Establishing a clear definition of cure could guide future treatment strategies and improve patient expectations in the management of multiple myeloma.",
       "sources": [
         {
-          "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/hermite-simulations-tracked-electromagnetic-waves-across-thousands-of-wavelengths/",
-          "type": "news",
+          "name": "STAT Biotech news: Market-moving coverage of drug development",
+          "url": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/?utm_campaign=rss",
+          "type": "paper",
           "verified_date": "2026-12-12"
         }
       ]
     },
     {
       "id": "5",
-      "headline": "How does the brain reshape the neural space to find a target?",
-      "preview": "Research reveals how the brain dynamically reorganizes neural representations during visual search tasks.",
-      "article": "A study published in PLOS Biology shows that the brain distinguishes targets from distractors by dynamically reorganizing neural population representations. This research utilized intracranial recordings to explore how neural manifolds encode visual category and attention information during search tasks.\n\nWhy this matters: Understanding the dynamic nature of neural representations can provide insights into cognitive processes and may inform approaches to enhance attention and memory in various contexts.",
+      "headline": "New Biosensor Could Save Millions of Birds from Avian Influenza",
+      "preview": "A novel biosensor detects H5N1 RNA in airborne particles, potentially preventing avian influenza spread.",
+      "article": "Researchers have developed an electrochemical biosensor capable of detecting H5N1 RNA in airborne particles, which could serve as an early warning system for avian influenza outbreaks. The sensor features a graphene oxide\u2013conductive polymer coating to reduce fouling and improve stability, and it will be tested on poultry farms in California.\nWhy this matters: This technology could significantly enhance biosecurity measures in poultry farming, potentially saving millions of birds and preventing zoonotic transmission to humans.",
       "sources": [
         {
-          "name": "PLOS Biology",
-          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004122",
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-biosensor-millions-birds-halt-animal.html",
           "type": "paper",
-          "verified_date": "2026-12-11"
+          "verified_date": "2026-12-12"
         }
       ]
     }

@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-13",
+  "items": [
+    {
+      "id": "1",
+      "headline": "Review Links ApoE Receptor Disruption to Brain Lipid Stress",
+      "preview": "A review highlights the role of ApoE receptors in brain lipid metabolism and neurodegenerative diseases.",
+      "article": "A review of research on brain lipid metabolism and neurodegenerative disease identifies impaired endolysosomal trafficking and disrupted lipid balance as recurring features across Alzheimer\u2019s disease, Lewy body dementia, amyotrophic lateral sclerosis, and frontotemporal dementia. The authors examine how apolipoprotein E (apoE) and its binding partners regulate lipid uptake, intracellular sorting, and cell signaling, and how these pathways are altered in disease.\nWhy this matters: Understanding the role of ApoE receptors in lipid metabolism could inform potential therapeutic strategies for neurodegenerative diseases. The review synthesizes findings from various studies, emphasizing the complexity of receptor functions and their implications for disease pathology.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/review-links-apoe-receptor-disruption-to-brain-lipid-stress/",
+          "type": "paper",
+          "verified_date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "headline": "Bladder Cancer Subtypes Still Lack Evidence for Guiding Treatment",
+      "preview": "A review finds that transcriptomic subtyping in bladder cancer does not reliably guide treatment decisions.",
+      "article": "A review of transcriptomic subtyping in localized and perioperative muscle-invasive bladder cancer (MIBC) concludes that current subtype labels do not establish which treatment an individual patient should receive. The review finds that classifiers, laboratory platforms, and tissue samples can produce results that are difficult to compare, while reported links between subtypes and treatment outcomes have not consistently shown that treatment benefit differs by subtype.\nWhy this matters: The findings highlight the need for analytical validation and prospective clinical evaluation before using transcriptomic subtyping to guide treatment decisions in bladder cancer.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/bladder-cancer-subtypes-still-lack-evidence-for-guiding-treatment/",
+          "type": "paper",
+          "verified_date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "headline": "Fecal Microbiota Capsules May Cut Risk of Complications in Blood Cancer Treatment",
+      "preview": "Clinical trial results suggest fecal microbiota transplant capsules may reduce severe complications in blood cancer patients.",
+      "article": "Patients on a clinical trial at the Fred Hutch Cancer Center swallowed three fecal microbiota transplant capsules a day to see if it could help prevent severe graft versus host disease (GVHD) after allogeneic stem cell transplantation. Those who received the capsules were roughly half as likely to experience severe forms of GVHD compared to those who received a placebo.\nWhy this matters: If confirmed in larger trials, this approach could significantly reduce the risk of severe complications in blood cancer treatments, improving patient outcomes.",
+      "sources": [
+        {
+          "name": "STAT Biotech news: Market-moving coverage of drug development",
+          "url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss",
+          "type": "trial_registry",
+          "verified_date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "headline": "Myeloma Researchers Grapple with the Concept of Cure",
+      "preview": "Experts are redefining what it means to be cured of multiple myeloma, a once incurable blood cancer.",
+      "article": "A recent summit brought together myeloma experts to define what it means to be cured of multiple myeloma, suggesting that patients must be off treatment for at least five years with no detectable disease. This marks a significant shift in the perception of the disease, which has historically been considered incurable.\nWhy this matters: Establishing a clear definition of cure could guide future treatment strategies and improve patient expectations in the management of multiple myeloma.",
+      "sources": [
+        {
+          "name": "STAT Biotech news: Market-moving coverage of drug development",
+          "url": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/?utm_campaign=rss",
+          "type": "paper",
+          "verified_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "headline": "New Biosensor Could Save Millions of Birds from Avian Influenza",
+      "preview": "A novel biosensor detects H5N1 RNA in airborne particles, potentially preventing avian influenza spread.",
+      "article": "Researchers have developed an electrochemical biosensor capable of detecting H5N1 RNA in airborne particles, which could serve as an early warning system for avian influenza outbreaks. The sensor features a graphene oxide\u2013conductive polymer coating to reduce fouling and improve stability, and it will be tested on poultry farms in California.\nWhy this matters: This technology could significantly enhance biosecurity measures in poultry farming, potentially saving millions of birds and preventing zoonotic transmission to humans.",
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-biosensor-millions-birds-halt-animal.html",
+          "type": "paper",
+          "verified_date": "2026-12-12"
+        }
+      ]
+    }
+  ]
+}
