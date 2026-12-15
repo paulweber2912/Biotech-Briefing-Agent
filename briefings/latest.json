@@ -1,73 +1,73 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "items": [
     {
       "id": "1",
-      "headline": "Review Links ApoE Receptor Disruption to Brain Lipid Stress",
-      "preview": "A review highlights the role of ApoE receptors in brain lipid metabolism and neurodegenerative diseases.",
-      "article": "A review of research on brain lipid metabolism and neurodegenerative disease identifies impaired endolysosomal trafficking and disrupted lipid balance as recurring features across Alzheimer\u2019s disease, Lewy body dementia, amyotrophic lateral sclerosis, and frontotemporal dementia. The authors examine how apolipoprotein E (apoE) and its binding partners regulate lipid uptake, intracellular sorting, and cell signaling, and how these pathways are altered in disease.\nWhy this matters: Understanding the role of ApoE receptors in lipid metabolism could inform potential therapeutic strategies for neurodegenerative diseases. The review synthesizes findings from various studies, emphasizing the complexity of receptor functions and their implications for disease pathology.",
+      "headline": "8 biotech companies facing a defining year in 2027",
+      "preview": "Eight European biotech companies are poised for pivotal developments in 2027.",
+      "article": "A first drug approval can transform a biotech company, while a disappointing trial can force it to rethink its future. In 2027, eight European drug developers will face tests that could determine whether years of research translate into commercial products or whether they can secure the time and money to keep going.\n\nWhy this matters: The outcomes of these trials and approvals could significantly impact the companies' futures and the treatment landscape for various diseases, from cancer to rare conditions. Each company is at a critical juncture, with potential for both success and setbacks in the coming year.",
       "sources": [
         {
-          "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/review-links-apoe-receptor-disruption-to-brain-lipid-stress/",
-          "type": "paper",
-          "verified_date": "2026-12-13"
+          "name": "European Biotechnology Magazine",
+          "url": "https://european-biotechnology.com/background/8-biotech-companies-facing-a-defining-year-in-2027/",
+          "type": "news",
+          "verified_date": "2026-12-14"
         }
       ]
     },
     {
       "id": "2",
-      "headline": "Bladder Cancer Subtypes Still Lack Evidence for Guiding Treatment",
-      "preview": "A review finds that transcriptomic subtyping in bladder cancer does not reliably guide treatment decisions.",
-      "article": "A review of transcriptomic subtyping in localized and perioperative muscle-invasive bladder cancer (MIBC) concludes that current subtype labels do not establish which treatment an individual patient should receive. The review finds that classifiers, laboratory platforms, and tissue samples can produce results that are difficult to compare, while reported links between subtypes and treatment outcomes have not consistently shown that treatment benefit differs by subtype.\nWhy this matters: The findings highlight the need for analytical validation and prospective clinical evaluation before using transcriptomic subtyping to guide treatment decisions in bladder cancer.",
+      "headline": "Sleep Clinicians Show Mixed Readiness for Obesity Care Integration",
+      "preview": "A survey reveals varied readiness among sleep clinicians to integrate obesity management.",
+      "article": "A national cross-sectional survey of American Academy of Sleep Medicine members found varied readiness to integrate obesity management medications into sleep care. Among 433 respondents, about one-third were classified as highly ready, one-third as having intermediate readiness, and three in ten as having low readiness.\n\nWhy this matters: The findings highlight the need for clear clinical guidance and support for sleep clinicians as they navigate the integration of obesity management into their practices, particularly in light of evolving treatment options for obstructive sleep apnea.",
       "sources": [
         {
           "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/bladder-cancer-subtypes-still-lack-evidence-for-guiding-treatment/",
-          "type": "paper",
-          "verified_date": "2026-12-13"
+          "url": "https://bioengineer.org/sleep-clinicians-show-mixed-readiness-for-obesity-care-integration/",
+          "type": "news",
+          "verified_date": "2026-12-14"
         }
       ]
     },
     {
       "id": "3",
-      "headline": "Fecal Microbiota Capsules May Cut Risk of Complications in Blood Cancer Treatment",
-      "preview": "Clinical trial results suggest fecal microbiota transplant capsules may reduce severe complications in blood cancer patients.",
-      "article": "Patients on a clinical trial at the Fred Hutch Cancer Center swallowed three fecal microbiota transplant capsules a day to see if it could help prevent severe graft versus host disease (GVHD) after allogeneic stem cell transplantation. Those who received the capsules were roughly half as likely to experience severe forms of GVHD compared to those who received a placebo.\nWhy this matters: If confirmed in larger trials, this approach could significantly reduce the risk of severe complications in blood cancer treatments, improving patient outcomes.",
+      "headline": "Capricor Therapeutics replaces CEO following FDA rejection",
+      "preview": "Capricor Therapeutics has appointed a new CEO after the FDA rejected its treatment.",
+      "article": "The CEO of Capricor Therapeutics has resigned following the FDA's rejection of the company\u2019s Duchenne muscular dystrophy treatment. Kristi Elliott, the chief operating and scientific officer, has been appointed as interim CEO.\n\nWhy this matters: Leadership changes in biotech companies can signal shifts in strategy and direction, especially after regulatory setbacks, which can impact investor confidence and future development plans.",
       "sources": [
         {
           "name": "STAT Biotech news: Market-moving coverage of drug development",
-          "url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss",
-          "type": "trial_registry",
-          "verified_date": "2026-12-13"
+          "url": "https://www.statnews.com/2026/12/14/capricor-therapeutics-replaces-ceo-following-fda-rejection/?utm_campaign=rss",
+          "type": "news",
+          "verified_date": "2026-12-14"
         }
       ]
     },
     {
       "id": "4",
-      "headline": "Myeloma Researchers Grapple with the Concept of Cure",
-      "preview": "Experts are redefining what it means to be cured of multiple myeloma, a once incurable blood cancer.",
-      "article": "A recent summit brought together myeloma experts to define what it means to be cured of multiple myeloma, suggesting that patients must be off treatment for at least five years with no detectable disease. This marks a significant shift in the perception of the disease, which has historically been considered incurable.\nWhy this matters: Establishing a clear definition of cure could guide future treatment strategies and improve patient expectations in the management of multiple myeloma.",
+      "headline": "Swiss Hospital Study Maps 27 Digital Competences in Nursing",
+      "preview": "A study identifies 27 digital competences used by nurses in Swiss hospitals.",
+      "article": "A field study across six Swiss hospitals identified 27 situated digital competences that nurses used while transmitting patient care information. The findings describe practices in particular hospital settings and highlight the importance of digital skills in nursing.\n\nWhy this matters: Understanding the digital competences of nursing staff is crucial for improving patient care and informing nursing education, especially as healthcare increasingly relies on digital tools for communication and documentation.",
       "sources": [
         {
-          "name": "STAT Biotech news: Market-moving coverage of drug development",
-          "url": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/?utm_campaign=rss",
-          "type": "paper",
-          "verified_date": "2026-12-12"
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/swiss-hospital-study-maps-27-digital-competences-in-nursing/",
+          "type": "news",
+          "verified_date": "2026-12-14"
         }
       ]
     },
     {
       "id": "5",
-      "headline": "New Biosensor Could Save Millions of Birds from Avian Influenza",
-      "preview": "A novel biosensor detects H5N1 RNA in airborne particles, potentially preventing avian influenza spread.",
-      "article": "Researchers have developed an electrochemical biosensor capable of detecting H5N1 RNA in airborne particles, which could serve as an early warning system for avian influenza outbreaks. The sensor features a graphene oxide\u2013conductive polymer coating to reduce fouling and improve stability, and it will be tested on poultry farms in California.\nWhy this matters: This technology could significantly enhance biosecurity measures in poultry farming, potentially saving millions of birds and preventing zoonotic transmission to humans.",
+      "headline": "Human infections with animal-derived dengue viruses warrant attention",
+      "preview": "Research highlights the need for better detection of animal-derived dengue viruses in humans.",
+      "article": "Recent studies indicate that human infections with sylvatic dengue viruses are likely underreported due to inadequate diagnostic tests. These viruses, which circulate in wildlife, pose a potential risk for outbreaks in humans.\n\nWhy this matters: Improved detection and understanding of sylvatic dengue viruses are essential for public health preparedness, as these viruses may not be covered by existing vaccines or immunity from human dengue strains.",
       "sources": [
         {
-          "name": "Phys.org",
-          "url": "https://phys.org/news/2026-12-biosensor-millions-birds-halt-animal.html",
+          "name": "PLOS Biology",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004161",
           "type": "paper",
-          "verified_date": "2026-12-12"
+          "verified_date": "2026-12-14"
         }
       ]
     }
