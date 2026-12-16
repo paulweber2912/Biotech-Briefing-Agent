@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "id": "1",
+      "headline": "8 biotech companies facing a defining year in 2027",
+      "preview": "Several European biotech firms are poised for critical developments in 2027.",
+      "article": "In 2027, eight European drug developers will face tests that could determine whether years of research translate into commercial products or whether they can secure the time and money to keep going. From cancer cell therapies to treatments for rare diseases, here are the European biotech companies to watch next year.\n\nWhy this matters: The outcomes of these companies' trials and regulatory submissions could significantly impact their futures and the broader biotech landscape, influencing investment and innovation in the sector.",
+      "sources": [
+        {
+          "name": "European Biotechnology Magazine",
+          "url": "https://european-biotechnology.com/background/8-biotech-companies-facing-a-defining-year-in-2027/",
+          "type": "news",
+          "verified_date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "headline": "SIRT6 Serine 10 phosphorylation regulates lifespan in mice",
+      "preview": "Research reveals how SIRT6 phosphorylation impacts DNA repair and longevity.",
+      "article": "Sirtuin 6 (SIRT6) is an important regulator of DNA repair, metabolism, LINE1 silencing, and longevity. This study generated two SIRT6 mutant mouse strains to explore the effect of SIRT6 Serine 10 phosphorylation on lifespan. Unexpectedly, the S10E mutant mice demonstrated significantly enhanced DNA repair capacity associated with reduced lifespan in male mice compared to wild-type and S10A mice.\n\nWhy this matters: The findings suggest that while enhanced DNA repair is beneficial, it may come at the cost of LINE1 silencing, which has a stronger impact on lifespan, highlighting the complex balance between DNA repair and genomic stability.",
+      "sources": [
+        {
+          "name": "PLOS Biology",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003812",
+          "type": "paper",
+          "verified_date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "headline": "Sanofi cuts R&D pipeline; Amatica raised $3.7M for long COVID",
+      "preview": "Sanofi streamlines its pipeline while Amatica secures funding for long COVID research.",
+      "article": "Sanofi is cutting its clinical pipeline from 77 to 61 projects, focusing on immunology, rare diseases, and vaccines. Meanwhile, Amatica Health has raised $3.7 million to link blood RNA profiles with long COVID symptoms. Additionally, PulseSight has secured \u20ac2.04 million for its eye therapy development.\n\nWhy this matters: These developments reflect the shifting priorities in biotech investment and research, especially in response to emerging health challenges like long COVID.",
+      "sources": [
+        {
+          "name": "European Biotechnology Magazine",
+          "url": "https://european-biotechnology.com/latest-news/sanofi-cuts-r-amatica-raised-3-7m-for-long-covid-pulsesight-secures-e2-04m/",
+          "type": "news",
+          "verified_date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "headline": "Grass carp with an edited cholesterol receptor gene better withstand reovirus infection",
+      "preview": "Genetically edited grass carp show improved survival against reovirus infection.",
+      "article": "Scientists have uncovered a molecular mechanism by which grass carp reovirus (GCRV) reprograms host lipid metabolism. By editing the cholesterol receptor gene in grass carp, researchers observed a 44.74% higher survival rate post-infection compared to wild-type fish. This study highlights the role of lipid metabolism in viral replication and pathogenesis.\n\nWhy this matters: Understanding these mechanisms could lead to the development of GCRV-resistant grass carp strains, enhancing aquaculture sustainability.",
+      "sources": [
+        {
+          "name": "Biotechnology News - Latest Research | Phys.org",
+          "url": "https://phys.org/news/2026-12-grass-carp-cholesterol-receptor-gene.html",
+          "type": "news",
+          "verified_date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "headline": "Stabilizing the tail: Toward the development of longer-lasting mRNA therapeutics",
+      "preview": "New methods to stabilize mRNA could enhance therapeutic efficacy.",
+      "article": "Researchers have developed a method for producing modified poly(A) tails that prolong protein expression from mRNA therapeutics. This approach resulted in protein expression lasting at least 10 days in cultured cells and mouse skeletal muscle, independent of the mRNA coding sequence.\n\nWhy this matters: Enhancing the longevity of mRNA therapeutics could significantly improve their effectiveness in treating various diseases, including genetic disorders and infectious diseases.",
+      "sources": [
+        {
+          "name": "Biotechnology News - Latest Research | Phys.org",
+          "url": "https://phys.org/news/2026-12-stabilizing-tail-longer-mrna-therapeutics.html",
+          "type": "news",
+          "verified_date": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}
