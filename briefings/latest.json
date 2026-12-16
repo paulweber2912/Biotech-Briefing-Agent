@@ -3,23 +3,23 @@
   "items": [
     {
       "id": "1",
-      "headline": "8 biotech companies facing a defining year in 2027",
-      "preview": "Several European biotech firms are poised for critical developments in 2027.",
-      "article": "In 2027, eight European drug developers will face tests that could determine whether years of research translate into commercial products or whether they can secure the time and money to keep going. From cancer cell therapies to treatments for rare diseases, here are the European biotech companies to watch next year.\n\nWhy this matters: The outcomes of these companies' trials and regulatory submissions could significantly impact their futures and the broader biotech landscape, influencing investment and innovation in the sector.",
+      "headline": "A single case links HER2-targeted therapy to cancer stabilization",
+      "preview": "A case report describes a 66-year-old man's stable disease on trastuzumab deruxtecan.",
+      "article": "A 66-year-old man with metastatic soft-tissue myoepithelial carcinoma had sustained stable disease during 17 cycles of the HER2-targeted drug trastuzumab deruxtecan. The disease later progressed after trastuzumab deruxtecan was paused for pneumonitis. Why this matters: This case highlights potential therapeutic activity of trastuzumab deruxtecan in a rare cancer, although it cannot establish a reliable predictive response based on HER2 expression.\nThe report details the patient's treatment history, including multiple therapies prior to trastuzumab deruxtecan, and emphasizes the complexity of interpreting the drug's effects due to prior treatments. The authors suggest further investigation into HER2 expression in soft-tissue myoepithelial carcinoma is warranted, but caution that this single case does not establish a standard treatment or confirm HER2 as a predictive biomarker.",
       "sources": [
         {
-          "name": "European Biotechnology Magazine",
-          "url": "https://european-biotechnology.com/background/8-biotech-companies-facing-a-defining-year-in-2027/",
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/a-single-case-links-her2-targeted-therapy-to-cancer-stabilization/",
           "type": "news",
-          "verified_date": "2026-12-14"
+          "verified_date": "2026-12-16"
         }
       ]
     },
     {
       "id": "2",
-      "headline": "SIRT6 Serine 10 phosphorylation regulates lifespan in mice",
-      "preview": "Research reveals how SIRT6 phosphorylation impacts DNA repair and longevity.",
-      "article": "Sirtuin 6 (SIRT6) is an important regulator of DNA repair, metabolism, LINE1 silencing, and longevity. This study generated two SIRT6 mutant mouse strains to explore the effect of SIRT6 Serine 10 phosphorylation on lifespan. Unexpectedly, the S10E mutant mice demonstrated significantly enhanced DNA repair capacity associated with reduced lifespan in male mice compared to wild-type and S10A mice.\n\nWhy this matters: The findings suggest that while enhanced DNA repair is beneficial, it may come at the cost of LINE1 silencing, which has a stronger impact on lifespan, highlighting the complex balance between DNA repair and genomic stability.",
+      "headline": "SIRT6 Serine 10 phosphorylation regulates DNA repair and lifespan in mice",
+      "preview": "Research shows SIRT6 phosphorylation affects DNA repair and LINE1 suppression in lifespan.",
+      "article": "Sirtuin 6 (SIRT6) is a key regulator of DNA repair and longevity. A study on SIRT6 Serine 10 phosphorylation revealed that while enhanced DNA repair capacity was observed in mutant mice, it was associated with a reduced lifespan. The S10E mutant mice showed elevated LINE1 expression, indicating a trade-off between DNA repair and LINE1 silencing. Why this matters: This research suggests that the balance between DNA repair and LINE1 suppression is crucial for longevity, highlighting the complexity of genetic factors influencing lifespan.\nThe findings indicate that diminished LINE1 control has a stronger impact on lifespan than enhanced DNA repair, suggesting that both functions of SIRT6 are important for longevity. Further studies are needed to explore these mechanisms in greater detail.",
       "sources": [
         {
           "name": "PLOS Biology",
@@ -31,9 +31,9 @@
     },
     {
       "id": "3",
-      "headline": "Sanofi cuts R&D pipeline; Amatica raised $3.7M for long COVID",
-      "preview": "Sanofi streamlines its pipeline while Amatica secures funding for long COVID research.",
-      "article": "Sanofi is cutting its clinical pipeline from 77 to 61 projects, focusing on immunology, rare diseases, and vaccines. Meanwhile, Amatica Health has raised $3.7 million to link blood RNA profiles with long COVID symptoms. Additionally, PulseSight has secured \u20ac2.04 million for its eye therapy development.\n\nWhy this matters: These developments reflect the shifting priorities in biotech investment and research, especially in response to emerging health challenges like long COVID.",
+      "headline": "Sanofi cuts R&D pipeline; Amatica raised $3.7M for long COVID; PulseSight secures \u20ac2.04M",
+      "preview": "Sanofi streamlines its pipeline while Amatica and PulseSight secure funding for their initiatives.",
+      "article": "Sanofi has reduced its clinical pipeline from 77 to 61 projects, focusing investments on immunology, rare diseases, and vaccines. Meanwhile, Amatica Health raised $3.7 million to study long COVID, aiming to link blood RNA profiles with symptoms. PulseSight secured \u20ac2.04 million for its eye therapy, advancing to Phase 2 development. Why this matters: These developments reflect shifting priorities in the biotech sector, with a focus on targeted therapies and addressing emerging health challenges like long COVID.\nSanofi's strategic shift indicates a move away from oncology investments, while the funding for Amatica and PulseSight highlights the ongoing innovation in addressing unmet medical needs.",
       "sources": [
         {
           "name": "European Biotechnology Magazine",
@@ -45,13 +45,13 @@
     },
     {
       "id": "4",
-      "headline": "Grass carp with an edited cholesterol receptor gene better withstand reovirus infection",
-      "preview": "Genetically edited grass carp show improved survival against reovirus infection.",
-      "article": "Scientists have uncovered a molecular mechanism by which grass carp reovirus (GCRV) reprograms host lipid metabolism. By editing the cholesterol receptor gene in grass carp, researchers observed a 44.74% higher survival rate post-infection compared to wild-type fish. This study highlights the role of lipid metabolism in viral replication and pathogenesis.\n\nWhy this matters: Understanding these mechanisms could lead to the development of GCRV-resistant grass carp strains, enhancing aquaculture sustainability.",
+      "headline": "3PBIOVIAN welcomes M\u00e9rieux Equity Partners for growth",
+      "preview": "3PBIOVIAN announces a partnership with M\u00e9rieux Equity Partners to support its growth strategy.",
+      "article": "3PBIOVIAN has welcomed M\u00e9rieux Equity Partners as a new shareholder, alongside existing investors, to bolster its growth strategy in the global CDMO market. This partnership aims to enhance 3PBIOVIAN's capabilities in biopharmaceutical development and manufacturing. Why this matters: The collaboration with M\u00e9rieux Equity Partners signifies a strong endorsement of 3PBIOVIAN's strategy and its commitment to expanding its international presence, particularly in the U.S. market.\nThe company, formed from the merger of 3P Biopharmaceuticals and Biovian, aims to leverage its combined expertise to support clients from clinical development to commercial production, reinforcing its role in the biopharmaceutical industry.",
       "sources": [
         {
-          "name": "Biotechnology News - Latest Research | Phys.org",
-          "url": "https://phys.org/news/2026-12-grass-carp-cholesterol-receptor-gene.html",
+          "name": "European Biotechnology Magazine",
+          "url": "https://european-biotechnology.com/sponsored-publications/3pbiovian-welcomes-merieux-equity-partners-a-strong-foundation-for-continued-growth/",
           "type": "news",
           "verified_date": "2026-12-15"
         }
@@ -59,15 +59,15 @@
     },
     {
       "id": "5",
-      "headline": "Stabilizing the tail: Toward the development of longer-lasting mRNA therapeutics",
-      "preview": "New methods to stabilize mRNA could enhance therapeutic efficacy.",
-      "article": "Researchers have developed a method for producing modified poly(A) tails that prolong protein expression from mRNA therapeutics. This approach resulted in protein expression lasting at least 10 days in cultured cells and mouse skeletal muscle, independent of the mRNA coding sequence.\n\nWhy this matters: Enhancing the longevity of mRNA therapeutics could significantly improve their effectiveness in treating various diseases, including genetic disorders and infectious diseases.",
+      "headline": "Ten Women Describe Emotional Support in Care After Life-Limiting Fetal Diagnoses",
+      "preview": "A qualitative study explores women's experiences of emotional support during prenatal care after diagnoses.",
+      "article": "A qualitative study involving ten women examined their experiences with prenatal care following life-limiting fetal diagnoses. The findings highlighted four key themes: emotional engagement by clinicians, recognition of isolation, clarity of care purpose, and patient agency in decision-making. Why this matters: The study sheds light on the importance of emotional support and communication in prenatal care, particularly for women facing difficult diagnoses.\nParticipants emphasized the significance of clinicians' emotional presence and the need for care that aligns with their personal goals. The study suggests that improving communication and support systems could enhance the experiences of women navigating these challenging circumstances.",
       "sources": [
         {
-          "name": "Biotechnology News - Latest Research | Phys.org",
-          "url": "https://phys.org/news/2026-12-stabilizing-tail-longer-mrna-therapeutics.html",
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/ten-women-describe-emotional-support-in-care-after-life-limiting-fetal-diagnoses/",
           "type": "news",
-          "verified_date": "2026-12-15"
+          "verified_date": "2026-12-16"
         }
       ]
     }
