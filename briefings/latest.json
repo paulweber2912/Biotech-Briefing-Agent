@@ -1,25 +1,25 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "items": [
     {
       "id": "1",
-      "headline": "A single case links HER2-targeted therapy to cancer stabilization",
-      "preview": "A case report describes a 66-year-old man's stable disease on trastuzumab deruxtecan.",
-      "article": "A 66-year-old man with metastatic soft-tissue myoepithelial carcinoma had sustained stable disease during 17 cycles of the HER2-targeted drug trastuzumab deruxtecan. The disease later progressed after trastuzumab deruxtecan was paused for pneumonitis. Why this matters: This case highlights potential therapeutic activity of trastuzumab deruxtecan in a rare cancer, although it cannot establish a reliable predictive response based on HER2 expression.\nThe report details the patient's treatment history, including multiple therapies prior to trastuzumab deruxtecan, and emphasizes the complexity of interpreting the drug's effects due to prior treatments. The authors suggest further investigation into HER2 expression in soft-tissue myoepithelial carcinoma is warranted, but caution that this single case does not establish a standard treatment or confirm HER2 as a predictive biomarker.",
+      "headline": "Nipah Review Proposes Nanocarrier Therapies and Broad Vaccine Strategies",
+      "preview": "A review discusses potential therapies for Nipah virus, including nanocarrier vaccines.",
+      "article": "A review of Nipah virus research proposes combining antiviral drugs with an antibody-bearing liposome as a possible post-exposure treatment, alongside nanocarrier vaccine concepts. The article describes these approaches as ideas for future investigation, not treatments tested in patients.\nWhy this matters: The review highlights the urgent need for effective treatments and vaccines against Nipah virus, which has a high fatality rate and no current commercial options.\nThe review identifies the virus\u2019s G and F envelope proteins as targets of interest and discusses various vaccine approaches evaluated in animal studies. However, it emphasizes that these findings do not establish safety or efficacy in humans, and further research is needed to validate these proposed strategies.",
       "sources": [
         {
           "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/a-single-case-links-her2-targeted-therapy-to-cancer-stabilization/",
+          "url": "https://bioengineer.org/nipah-review-proposes-nanocarrier-therapies-and-broad-vaccine-strategies/",
           "type": "news",
-          "verified_date": "2026-12-16"
+          "verified_date": "2026-12-17"
         }
       ]
     },
     {
       "id": "2",
-      "headline": "SIRT6 Serine 10 phosphorylation regulates DNA repair and lifespan in mice",
-      "preview": "Research shows SIRT6 phosphorylation affects DNA repair and LINE1 suppression in lifespan.",
-      "article": "Sirtuin 6 (SIRT6) is a key regulator of DNA repair and longevity. A study on SIRT6 Serine 10 phosphorylation revealed that while enhanced DNA repair capacity was observed in mutant mice, it was associated with a reduced lifespan. The S10E mutant mice showed elevated LINE1 expression, indicating a trade-off between DNA repair and LINE1 silencing. Why this matters: This research suggests that the balance between DNA repair and LINE1 suppression is crucial for longevity, highlighting the complexity of genetic factors influencing lifespan.\nThe findings indicate that diminished LINE1 control has a stronger impact on lifespan than enhanced DNA repair, suggesting that both functions of SIRT6 are important for longevity. Further studies are needed to explore these mechanisms in greater detail.",
+      "headline": "SIRT6 Serine 10 Phosphorylation Regulates Lifespan in Mice",
+      "preview": "Study reveals how SIRT6 phosphorylation impacts DNA repair and lifespan in mice.",
+      "article": "Sirtuin 6 (SIRT6) is an important regulator of DNA repair and longevity. A study generated two SIRT6 mutant mouse strains to explore the effects of SIRT6 Serine 10 phosphorylation on lifespan. The S10E mutant mice demonstrated enhanced DNA repair capacity but reduced lifespan compared to wild-type mice.\nWhy this matters: This research suggests that while enhanced DNA repair is beneficial, it may come at the cost of LINE1 silencing, which is crucial for longevity. The findings highlight the complex balance between DNA repair and transposon suppression in aging.",
       "sources": [
         {
           "name": "PLOS Biology",
@@ -31,43 +31,43 @@
     },
     {
       "id": "3",
-      "headline": "Sanofi cuts R&D pipeline; Amatica raised $3.7M for long COVID; PulseSight secures \u20ac2.04M",
-      "preview": "Sanofi streamlines its pipeline while Amatica and PulseSight secure funding for their initiatives.",
-      "article": "Sanofi has reduced its clinical pipeline from 77 to 61 projects, focusing investments on immunology, rare diseases, and vaccines. Meanwhile, Amatica Health raised $3.7 million to study long COVID, aiming to link blood RNA profiles with symptoms. PulseSight secured \u20ac2.04 million for its eye therapy, advancing to Phase 2 development. Why this matters: These developments reflect shifting priorities in the biotech sector, with a focus on targeted therapies and addressing emerging health challenges like long COVID.\nSanofi's strategic shift indicates a move away from oncology investments, while the funding for Amatica and PulseSight highlights the ongoing innovation in addressing unmet medical needs.",
+      "headline": "Review Maps Polyphenols\u2019 Promise and Risks in Chronic Wounds",
+      "preview": "A systematic review discusses the potential of polyphenols in chronic wound healing.",
+      "article": "A systematic review of natural polyphenols and chronic wounds describes their potential effects on inflammation, tissue growth, and scar remodeling. The review emphasizes that the effectiveness of polyphenols can vary based on dosage and delivery methods.\nWhy this matters: The findings underscore the need for further research to establish safe and effective dosages for polyphenols in wound healing, as current evidence does not confirm their efficacy in clinical settings.",
       "sources": [
         {
-          "name": "European Biotechnology Magazine",
-          "url": "https://european-biotechnology.com/latest-news/sanofi-cuts-r-amatica-raised-3-7m-for-long-covid-pulsesight-secures-e2-04m/",
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/review-maps-polyphenols-promise-and-risks-in-chronic-wounds/",
           "type": "news",
-          "verified_date": "2026-12-15"
+          "verified_date": "2026-12-17"
         }
       ]
     },
     {
       "id": "4",
-      "headline": "3PBIOVIAN welcomes M\u00e9rieux Equity Partners for growth",
-      "preview": "3PBIOVIAN announces a partnership with M\u00e9rieux Equity Partners to support its growth strategy.",
-      "article": "3PBIOVIAN has welcomed M\u00e9rieux Equity Partners as a new shareholder, alongside existing investors, to bolster its growth strategy in the global CDMO market. This partnership aims to enhance 3PBIOVIAN's capabilities in biopharmaceutical development and manufacturing. Why this matters: The collaboration with M\u00e9rieux Equity Partners signifies a strong endorsement of 3PBIOVIAN's strategy and its commitment to expanding its international presence, particularly in the U.S. market.\nThe company, formed from the merger of 3P Biopharmaceuticals and Biovian, aims to leverage its combined expertise to support clients from clinical development to commercial production, reinforcing its role in the biopharmaceutical industry.",
+      "headline": "GSK to Buy COPD Biotech Clement for Up to $1.4B",
+      "preview": "GSK acquires Clement Therapeutics to secure an experimental COPD treatment.",
+      "article": "GSK has agreed to buy Clement Therapeutics for up to $1.4 billion to secure an experimental antibody for chronic obstructive pulmonary disease (COPD). The acquisition includes rights to CMT-133, a bispecific antibody currently in Phase 1 trials.\nWhy this matters: This acquisition reflects GSK's strategy to expand its portfolio in the COPD market, where it has already seen significant sales from existing products. The success of CMT-133 could potentially broaden treatment options for patients with low eosinophil counts.",
       "sources": [
         {
           "name": "European Biotechnology Magazine",
-          "url": "https://european-biotechnology.com/sponsored-publications/3pbiovian-welcomes-merieux-equity-partners-a-strong-foundation-for-continued-growth/",
+          "url": "https://european-biotechnology.com/latest-news/gsk-to-buy-copd-biotech-clement-for-up-to-1-4b-before-it-comes-out-of-stealth/",
           "type": "news",
-          "verified_date": "2026-12-15"
+          "verified_date": "2026-12-17"
         }
       ]
     },
     {
       "id": "5",
-      "headline": "Ten Women Describe Emotional Support in Care After Life-Limiting Fetal Diagnoses",
-      "preview": "A qualitative study explores women's experiences of emotional support during prenatal care after diagnoses.",
-      "article": "A qualitative study involving ten women examined their experiences with prenatal care following life-limiting fetal diagnoses. The findings highlighted four key themes: emotional engagement by clinicians, recognition of isolation, clarity of care purpose, and patient agency in decision-making. Why this matters: The study sheds light on the importance of emotional support and communication in prenatal care, particularly for women facing difficult diagnoses.\nParticipants emphasized the significance of clinicians' emotional presence and the need for care that aligns with their personal goals. The study suggests that improving communication and support systems could enhance the experiences of women navigating these challenging circumstances.",
+      "headline": "Improving Consistency of Lipid Nanoparticles for RNA Medicines",
+      "preview": "Study explores how mixing methods affect lipid nanoparticle structure and RNA loading.",
+      "article": "Researchers investigated how different mixing methods during the preparation of lipid nanoparticles (LNPs) affect their internal structures and RNA loading. They found that the order of mixing RNA and lipids significantly influences the uniformity and encapsulation efficiency of LNPs.\nWhy this matters: Optimizing the preparation methods for LNPs could enhance the quality and consistency of RNA-based medicines, which is crucial for their therapeutic effectiveness.",
       "sources": [
         {
-          "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/ten-women-describe-emotional-support-in-care-after-life-limiting-fetal-diagnoses/",
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-lipid-nanoparticles-rna-based-medicines.html",
           "type": "news",
-          "verified_date": "2026-12-16"
+          "verified_date": "2026-12-17"
         }
       ]
     }

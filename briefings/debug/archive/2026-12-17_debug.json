@@ -1,0 +1,840 @@
+{
+  "date": "2026-12-17",
+  "window_hours": 48,
+  "max_items": 5,
+  "max_per_source": 2,
+  "require_at_least_one_paper": true,
+  "rss_items_collected": 132,
+  "search_items_collected": 0,
+  "deduped_candidates": 132,
+  "fetched_ok": 58,
+  "fetched_dropped": 74,
+  "drop_reasons": {
+    "fetch_failed": 60,
+    "text_too_short_or_teaser": 14
+  },
+  "paper_guarantee_applied": false,
+  "rss_feeds_count": 43,
+  "rss_per_feed": [
+    {
+      "feed_url": "https://www.nature.com/subjects/biotechnology.rss",
+      "feed_title": "Biotechnology : nature.com subject feeds",
+      "items_total": 30,
+      "items_in_window": 29
+    },
+    {
+      "feed_url": "https://www.nature.com/subjects/gene-therapy.rss",
+      "feed_title": "Gene therapy : nature.com subject feeds",
+      "items_total": 30,
+      "items_in_window": 2
+    },
+    {
+      "feed_url": "https://www.nature.com/subjects/cell-therapies.rss",
+      "feed_title": "Cell therapies : nature.com subject feeds",
+      "items_total": 30,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.nature.com/subjects/cancer-therapy.rss",
+      "feed_title": "Cancer therapy : nature.com subject feeds",
+      "items_total": 30,
+      "items_in_window": 12
+    },
+    {
+      "feed_url": "https://www.nature.com/nm.rss.xml",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.science.org/rss/news_current.xml",
+      "feed_title": "Latest News from Science Magazine",
+      "items_total": 10,
+      "items_in_window": 5
+    },
+    {
+      "feed_url": "https://www.cell.com/cell/current.rss?code=cell-site",
+      "feed_title": "Cell",
+      "items_total": 22,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.cell.com/cell/inpress.rss?code=cell-site",
+      "feed_title": "Cell",
+      "items_total": 69,
+      "items_in_window": 1
+    },
+    {
+      "feed_url": "https://www.cell.com/immunity/current.rss?code=cell-site",
+      "feed_title": "Immunity",
+      "items_total": 20,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.cell.com/cancer-cell/current.rss?code=cell-site",
+      "feed_title": "Cancer Cell",
+      "items_total": 11,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.cell.com/rssfeed/molecular-therapy-family",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://rupress.org/rss/site_1000001.xml",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://journals.plos.org/plosbiology/feed/atom",
+      "feed_title": "PLOS Biology",
+      "items_total": 30,
+      "items_in_window": 8
+    },
+    {
+      "feed_url": "https://www.biorxiv.org/rss/latest.xml",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://connect.biorxiv.org/medrxiv/rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.tctjournal.org/current.rss?code=ybmt-site",
+      "feed_title": "Transplantation and Cellular Therapy, Official Publication of the American Society for Transplantation and Cellular Therapy",
+      "items_total": 269,
+      "items_in_window": 4
+    },
+    {
+      "feed_url": "https://www.stemcellsciencenews.com/feed/",
+      "feed_title": "Science News",
+      "items_total": 11,
+      "items_in_window": 11
+    },
+    {
+      "feed_url": "https://globalstemcelltherapy.com/blog/feed/",
+      "feed_title": "Blog \u2013 Global Stem Cell Therapy",
+      "items_total": 12,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.fiercebiotech.com/rss/biotech",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.biopharmadive.com/feeds/news/",
+      "feed_title": "BioPharma Dive - Latest News",
+      "items_total": 10,
+      "items_in_window": 7
+    },
+    {
+      "feed_url": "https://endpts.com/feed/",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.statnews.com/category/biotech/feed/",
+      "feed_title": "STAT Biotech news: Market-moving coverage of drug development",
+      "items_total": 20,
+      "items_in_window": 10
+    },
+    {
+      "feed_url": "https://feeds.feedburner.com/GenGengNews",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "http://rss.biospace.com/news.rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://bio.news/feed",
+      "feed_title": "Bio.News",
+      "items_total": 10,
+      "items_in_window": 1
+    },
+    {
+      "feed_url": "https://labiotech.eu/feed",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://european-biotechnology.com/feed",
+      "feed_title": "European Biotechnology Magazine",
+      "items_total": 10,
+      "items_in_window": 3
+    },
+    {
+      "feed_url": "https://bioengineer.org/feed",
+      "feed_title": "BIOENGINEER.ORG",
+      "items_total": 20,
+      "items_in_window": 20
+    },
+    {
+      "feed_url": "https://biotechexpressmag.com/feed",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://biotecnika.org/category/biotech/rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://lifescivc.com/feed",
+      "feed_title": "LifeSciVC",
+      "items_total": 20,
+      "items_in_window": 1
+    },
+    {
+      "feed_url": "https://decodingbio.substack.com/feed",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://sarahconstantin.substack.com/feed",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://biocentury.com/rss/BioCentury",
+      "feed_title": "BioCentury",
+      "items_total": 50,
+      "items_in_window": 8
+    },
+    {
+      "feed_url": "https://biotechniques.com/feed",
+      "feed_title": "BioTechniques",
+      "items_total": 10,
+      "items_in_window": 4
+    },
+    {
+      "feed_url": "https://www.ema.europa.eu/en/news-events/rss-feeds?feed=press-releases",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.fda.gov/about-fda/what-we-do/rss-feeds",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://clinicaltrials.gov/ct2/rss/news.xml",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.vfa.de/vfa.rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.bvmed.de/rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.sciencedaily.com/rss/feeds/biotechnology_and_bioengineering.xml",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://phys.org/rss-feed/biology-news/biotechnology/",
+      "feed_title": "Biotechnology News - Latest Research | Phys.org",
+      "items_total": 30,
+      "items_in_window": 6
+    },
+    {
+      "feed_url": "https://www.biologynews.net/rss.php",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    }
+  ],
+  "search_errors": [],
+  "selection_source_counts": {
+    "BIOENGINEER.ORG": 2,
+    "PLOS Biology": 1,
+    "European Biotechnology Magazine": 1,
+    "Biotechnology News - Latest Research | Phys.org": 1
+  },
+  "selected_count": 5,
+  "scored_preview_top50": [
+    {
+      "headline": "Nipah Review Proposes Nanocarrier Therapies and Broad Vaccine Strategies",
+      "url": "https://bioengineer.org/nipah-review-proposes-nanocarrier-therapies-and-broad-vaccine-strategies/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.21,
+      "score": 19
+    },
+    {
+      "headline": "SIRT6 Serine 10 phosphorylation regulates the balance of DNA repair and LINE1 suppression to shape lifespan in mice",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003812",
+      "source": "PLOS Biology",
+      "kind": "paper",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 46.22,
+      "score": 14
+    },
+    {
+      "headline": "Review Maps Polyphenols\u2019 Promise and Risks in Chronic Wounds",
+      "url": "https://bioengineer.org/review-maps-polyphenols-promise-and-risks-in-chronic-wounds/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.36,
+      "score": 13
+    },
+    {
+      "headline": "Review Finds EGC Affects Alzheimer\u2019s Pathways, but In Vivo Evidence Is Absent",
+      "url": "https://bioengineer.org/review-finds-egc-affects-alzheimers-pathways-but-in-vivo-evidence-is-absent/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.11,
+      "score": 12
+    },
+    {
+      "headline": "Admission RAR Linked to Mortality in Hospitalized Foot Ulcer Cohort",
+      "url": "https://bioengineer.org/admission-rar-linked-to-mortality-in-hospitalized-foot-ulcer-cohort/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.11,
+      "score": 12
+    },
+    {
+      "headline": "Chinese Cohort Links Severe Presentation to Poorer Aneurysm Outcomes",
+      "url": "https://bioengineer.org/chinese-cohort-links-severe-presentation-to-poorer-aneurysm-outcomes/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.29,
+      "score": 12
+    },
+    {
+      "headline": "In One Case, Imaging Suggested Two Diagnoses for a Child\u2019s Bladder Mass",
+      "url": "https://bioengineer.org/in-one-case-imaging-suggested-two-diagnoses-for-a-childs-bladder-mass/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.29,
+      "score": 12
+    },
+    {
+      "headline": "GSK to buy COPD biotech Clement for up to $1.4B before it comes out of stealth",
+      "url": "https://european-biotechnology.com/latest-news/gsk-to-buy-copd-biotech-clement-for-up-to-1-4b-before-it-comes-out-of-stealth/",
+      "source": "European Biotechnology Magazine",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 3.29,
+      "score": 11
+    },
+    {
+      "headline": "A framework maps barriers in older immigrants\u2019 care decisions",
+      "url": "https://bioengineer.org/a-framework-maps-barriers-in-older-immigrants-care-decisions/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.27,
+      "score": 11
+    },
+    {
+      "headline": "Improving the consistency of lipid nanoparticles for RNA-based medicines",
+      "url": "https://phys.org/news/2026-12-lipid-nanoparticles-rna-based-medicines.html",
+      "source": "Biotechnology News - Latest Research | Phys.org",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 7.9,
+      "score": 11
+    },
+    {
+      "headline": "Grass carp with an edited cholesterol receptor gene better withstand reovirus infection",
+      "url": "https://phys.org/news/2026-12-grass-carp-cholesterol-receptor-gene.html",
+      "source": "Biotechnology News - Latest Research | Phys.org",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 36.56,
+      "score": 11
+    },
+    {
+      "headline": "Routine Lipids Fail Tests as Diabetic Retinopathy Risk Predictors",
+      "url": "https://bioengineer.org/routine-lipids-fail-tests-as-diabetic-retinopathy-risk-predictors/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.13,
+      "score": 10
+    },
+    {
+      "headline": "Iranian Health Policy Uses Research Evidence Conditionally, Interviews Suggest",
+      "url": "https://bioengineer.org/iranian-health-policy-uses-research-evidence-conditionally-interviews-suggest/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.13,
+      "score": 10
+    },
+    {
+      "headline": "Neuronal Calcium Signals Shape Gene Expression Through Multiple Routes",
+      "url": "https://bioengineer.org/neuronal-calcium-signals-shape-gene-expression-through-multiple-routes/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.47,
+      "score": 10
+    },
+    {
+      "headline": "Eleven-Year Study Finds Uneven Biodegradation in a Contaminated Aquifer",
+      "url": "https://bioengineer.org/eleven-year-study-finds-uneven-biodegradation-in-a-contaminated-aquifer/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.49,
+      "score": 10
+    },
+    {
+      "headline": "The life sciences in 2026: From AI to Zygnematophyceae",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004163",
+      "source": "PLOS Biology",
+      "kind": "paper",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 22.22,
+      "score": 9
+    },
+    {
+      "headline": "Gap genes contribute to hybrid inviability between <i>Drosophila melanogaster</i> and <i>D. santomea</i>",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004160",
+      "source": "PLOS Biology",
+      "kind": "paper",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 22.22,
+      "score": 9
+    },
+    {
+      "headline": "The SIRT6 dilemma: To repair or to repress",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004112",
+      "source": "PLOS Biology",
+      "kind": "paper",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 22.22,
+      "score": 9
+    },
+    {
+      "headline": "Meibography System Agreed With Two Technicians in Image Analysis",
+      "url": "https://bioengineer.org/meibography-system-agreed-with-two-technicians-in-image-analysis/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.02,
+      "score": 9
+    },
+    {
+      "headline": "Stabilizing the tail: Toward the development of longer-lasting mRNA therapeutics",
+      "url": "https://phys.org/news/2026-12-stabilizing-tail-longer-mrna-therapeutics.html",
+      "source": "Biotechnology News - Latest Research | Phys.org",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 42.56,
+      "score": 9
+    },
+    {
+      "headline": "White matter myelin shapes macroscale functional connectivity along the sensory\u2013association axis",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004157",
+      "source": "PLOS Biology",
+      "kind": "paper",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 46.22,
+      "score": 8
+    },
+    {
+      "headline": "Is the over-conservation of charismatic species fact or misconception?",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003987",
+      "source": "PLOS Biology",
+      "kind": "paper",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 46.22,
+      "score": 8
+    },
+    {
+      "headline": "STAT+: The Worst Biopharma CEO of 2026 lost her job, and for good reason",
+      "url": "https://www.statnews.com/2026/12/17/the-worst-biopharma-ceo-of-2026-plus-runners-up/?utm_campaign=rss",
+      "source": "STAT Biotech news: Market-moving coverage of drug development",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 2.72,
+      "score": 8
+    },
+    {
+      "headline": "Bayer follows Sobi with \u20ac1B bet on siRNA from China-based Ribo",
+      "url": "https://european-biotechnology.com/latest-news/bayer-follows-sobi-with-e1b-bet-on-sirna-from-china-based-ribo/",
+      "source": "European Biotechnology Magazine",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 21.44,
+      "score": 8
+    },
+    {
+      "headline": "TL1A mAb performs similarly to Skyrizi, trails Rinvoq in ulcerative colitis",
+      "url": "https://www.biocentury.com/article/662025/tl1a-mab-performs-similarly-to-skyrizi-trails-rinvoq-in-ulcerative-colitis?utm_source=bc_rss&utm_medium=rss",
+      "source": "BioCentury",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 36.92,
+      "score": 8
+    },
+    {
+      "headline": "New mini-mRNA platform could accelerate personalized cancer vaccines",
+      "url": "https://www.biotechniques.com/cancer-research/new-mini-mrna-platform-could-accelerate-personalized-cancer-vaccines/",
+      "source": "BioTechniques",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 3.21,
+      "score": 8
+    },
+    {
+      "headline": "STAT+: Medicare\u2019s obesity drug pilot is taking off, but unequally",
+      "url": "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/?utm_campaign=rss",
+      "source": "STAT Biotech news: Market-moving coverage of drug development",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 21.54,
+      "score": 7
+    },
+    {
+      "headline": "BSE 100 POSH disclosures rose, but gaps tracked tenure and sector",
+      "url": "https://bioengineer.org/bse-100-posh-disclosures-rose-but-gaps-tracked-tenure-and-sector/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.02,
+      "score": 7
+    },
+    {
+      "headline": "University Support Leads Predictors of Students\u2019 Sustainable Startup Intentions",
+      "url": "https://bioengineer.org/university-support-leads-predictors-of-students-sustainable-startup-intentions/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.02,
+      "score": 7
+    },
+    {
+      "headline": "Mental fatigue did not significantly alter collegiate batters\u2019 tee swings",
+      "url": "https://bioengineer.org/mental-fatigue-did-not-significantly-alter-collegiate-batters-tee-swings/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.04,
+      "score": 7
+    },
+    {
+      "headline": "Jordanian Medical Students Report Limited AI Knowledge, Trust and Ethics Concerns",
+      "url": "https://bioengineer.org/jordanian-medical-students-report-limited-ai-knowledge-trust-and-ethics-concerns/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.36,
+      "score": 7
+    },
+    {
+      "headline": "Call to Arms:\u00a0Stop Disastrous Expansion of the Inflation Reduction Act Before It\u2019s Too Late",
+      "url": "https://lifescivc.com/2026/12/call-to-arms-stop-disastrous-expansion-of-the-inflation-reduction-act-before-its-too-late/?utm_source=rss&utm_medium=rss&utm_campaign=call-to-arms-stop-disastrous-expansion-of-the-inflation-reduction-act-before-its-too-late",
+      "source": "LifeSciVC",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 24.22,
+      "score": 7
+    },
+    {
+      "headline": "Directed evolution of the <i>Drosophila</i> microbiome improves intestinal health and extends life span",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004162",
+      "source": "PLOS Biology",
+      "kind": "paper",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 22.22,
+      "score": 6
+    },
+    {
+      "headline": "Beyond charismatic conservation: Realigning species recovery with ecosystem function",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004155",
+      "source": "PLOS Biology",
+      "kind": "paper",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 22.22,
+      "score": 6
+    },
+    {
+      "headline": "STAT+: Novartis drug cleared for severe autoimmune disease",
+      "url": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss",
+      "source": "STAT Biotech news: Market-moving coverage of drug development",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 44.74,
+      "score": 6
+    },
+    {
+      "headline": "Some Uninsured Women in Abuja Report Cancer Treatment Delays",
+      "url": "https://bioengineer.org/some-uninsured-women-in-abuja-report-cancer-treatment-delays/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.47,
+      "score": 6
+    },
+    {
+      "headline": "DNA \u2018crash tests\u2019 reveal new transcriptional mechanisms",
+      "url": "https://www.biotechniques.com/molecular-biology/dna-crash-tests-reveal-new-transcriptional-mechanisms/",
+      "source": "BioTechniques",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 27.22,
+      "score": 6
+    },
+    {
+      "headline": "RNA robot gains chemical armor and new design rules",
+      "url": "https://phys.org/news/2026-12-rna-robot-gains-chemical-armor.html",
+      "source": "Biotechnology News - Latest Research | Phys.org",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 19.9,
+      "score": 6
+    },
+    {
+      "headline": "Bacteria put to work for cleaner water: Modified cellulose traps PFOS, a common forever chemical",
+      "url": "https://phys.org/news/2026-12-bacteria-cleaner-cellulose-pfos-common.html",
+      "source": "Biotechnology News - Latest Research | Phys.org",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 43.23,
+      "score": 6
+    },
+    {
+      "headline": "STAT+: ASH highlights: AstraZeneca aims to help CAR-T reach its potential, and Novo sickle cell drug shows promise",
+      "url": "https://www.statnews.com/2026/12/15/ash-highlights-astrazeneca-cart-cancer-novo-sickle-cell-therapy/?utm_campaign=rss",
+      "source": "STAT Biotech news: Market-moving coverage of drug development",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 39.74,
+      "score": 5
+    },
+    {
+      "headline": "Beyond lab space: where biotech grows",
+      "url": "https://european-biotechnology.com/sponsored-publications/beyond-lab-space-where-biotech-grows/",
+      "source": "European Biotechnology Magazine",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 29.21,
+      "score": 5
+    },
+    {
+      "headline": "Five Chinese Events Show Uneven Brand-Search Associations on Baidu and Douyin",
+      "url": "https://bioengineer.org/five-chinese-events-show-uneven-brand-search-associations-on-baidu-and-douyin/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.29,
+      "score": 5
+    },
+    {
+      "headline": "STAT+: Best Biopharma CEO of 2026? It\u2019s no contest",
+      "url": "https://www.statnews.com/2026/12/16/best-biopharma-ceo-of-2026-its-no-contest/?utm_campaign=rss",
+      "source": "STAT Biotech news: Market-moving coverage of drug development",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 26.72,
+      "score": 4
+    },
+    {
+      "headline": "STAT+: FDA grants broad approval to Grail\u2019s cancer detection blood test",
+      "url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss",
+      "source": "STAT Biotech news: Market-moving coverage of drug development",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 43.47,
+      "score": 4
+    },
+    {
+      "headline": "STAT+: The top earning health tech CEOs",
+      "url": "https://www.statnews.com/2026/12/15/the-top-ceo-pay-david-baker-faces-allegations-health-tech/?utm_campaign=rss",
+      "source": "STAT Biotech news: Market-moving coverage of drug development",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 45.33,
+      "score": 4
+    },
+    {
+      "headline": "Yoga Program Linked to Inflammatory Marker Changes in Women With PCOS",
+      "url": "https://bioengineer.org/yoga-program-linked-to-inflammatory-marker-changes-in-women-with-pcos/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.04,
+      "score": 4
+    },
+    {
+      "headline": "Twelve Vietnamese Caregiver Interviews Reveal Eating Care\u2019s Wider Demands",
+      "url": "https://bioengineer.org/twelve-vietnamese-caregiver-interviews-reveal-eating-cares-wider-demands/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.47,
+      "score": 4
+    },
+    {
+      "headline": "Experts tell how to navigate JPM Week and BIG Summit with BIO Partnering\u2122",
+      "url": "https://bio.news/latest-news/experts-tell-how-to-navigate-jpm-week-and-big-summit-with-bio-partnering/",
+      "source": "Bio.News",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 14.99,
+      "score": 3
+    },
+    {
+      "headline": "Running trials across China and Europe \u2014 a BioCentury podcast",
+      "url": "https://www.biocentury.com/article/661992/running-trials-across-china-and-europe-a-biocentury-podcast?utm_source=bc_rss&utm_medium=rss",
+      "source": "BioCentury",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 13.75,
+      "score": 3
+    },
+    {
+      "headline": "China biotechs put their foot on the gas in dealmaking",
+      "url": "https://www.biocentury.com/article/662030/china-biotechs-put-their-foot-on-the-gas-in-dealmaking?utm_source=bc_rss&utm_medium=rss",
+      "source": "BioCentury",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 34.89,
+      "score": 3
+    }
+  ],
+  "selected_items": [
+    {
+      "headline": "Nipah Review Proposes Nanocarrier Therapies and Broad Vaccine Strategies",
+      "url": "https://bioengineer.org/nipah-review-proposes-nanocarrier-therapies-and-broad-vaccine-strategies/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.21,
+      "score": 19
+    },
+    {
+      "headline": "SIRT6 Serine 10 phosphorylation regulates the balance of DNA repair and LINE1 suppression to shape lifespan in mice",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003812",
+      "source": "PLOS Biology",
+      "kind": "paper",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 46.22,
+      "score": 14
+    },
+    {
+      "headline": "Review Maps Polyphenols\u2019 Promise and Risks in Chronic Wounds",
+      "url": "https://bioengineer.org/review-maps-polyphenols-promise-and-risks-in-chronic-wounds/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.36,
+      "score": 13
+    },
+    {
+      "headline": "GSK to buy COPD biotech Clement for up to $1.4B before it comes out of stealth",
+      "url": "https://european-biotechnology.com/latest-news/gsk-to-buy-copd-biotech-clement-for-up-to-1-4b-before-it-comes-out-of-stealth/",
+      "source": "European Biotechnology Magazine",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 3.29,
+      "score": 11
+    },
+    {
+      "headline": "Improving the consistency of lipid nanoparticles for RNA-based medicines",
+      "url": "https://phys.org/news/2026-12-lipid-nanoparticles-rna-based-medicines.html",
+      "source": "Biotechnology News - Latest Research | Phys.org",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 7.9,
+      "score": 11
+    }
+  ]
+}
