@@ -1,43 +1,43 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "items": [
     {
       "id": "1",
-      "headline": "Nipah Review Proposes Nanocarrier Therapies and Broad Vaccine Strategies",
-      "preview": "A review discusses potential therapies for Nipah virus, including nanocarrier vaccines.",
-      "article": "A review of Nipah virus research proposes combining antiviral drugs with an antibody-bearing liposome as a possible post-exposure treatment, alongside nanocarrier vaccine concepts. The article describes these approaches as ideas for future investigation, not treatments tested in patients.\nWhy this matters: The review highlights the urgent need for effective treatments and vaccines against Nipah virus, which has a high fatality rate and no current commercial options.\nThe review identifies the virus\u2019s G and F envelope proteins as targets of interest and discusses various vaccine approaches evaluated in animal studies. However, it emphasizes that these findings do not establish safety or efficacy in humans, and further research is needed to validate these proposed strategies.",
+      "headline": "Stigmasterol Raises PPARG in Lab Tests of Cervical Cancer Cells",
+      "preview": "Stigmasterol treatment in HeLa cervical cancer cells increased PPARG expression and reduced cell proliferation.",
+      "article": "Experiments in HeLa cervical cancer cells found that stigmasterol treatment increased PPARG expression and was accompanied by reduced cell proliferation, migration and invasion, and increased apoptosis.\nWhy this matters: The study provides insights into stigmasterol's potential effects on cervical cancer cells, although it does not establish clinical efficacy in humans.\nThe researchers identified 271 potential stigmasterol targets and 12,548 cervical cancer-related targets, leading to the construction of compound-target-disease networks. They reported that 5 micromolar stigmasterol most effectively inhibited HeLa cell proliferation without toxicity to normal H8 cells. However, the study's limitations include the lack of in vivo studies and clinical outcomes.",
       "sources": [
         {
           "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/nipah-review-proposes-nanocarrier-therapies-and-broad-vaccine-strategies/",
+          "url": "https://bioengineer.org/stigmasterol-raises-pparg-in-lab-tests-of-cervical-cancer-cells/",
           "type": "news",
-          "verified_date": "2026-12-17"
+          "verified_date": "2026-12-18"
         }
       ]
     },
     {
       "id": "2",
-      "headline": "SIRT6 Serine 10 Phosphorylation Regulates Lifespan in Mice",
-      "preview": "Study reveals how SIRT6 phosphorylation impacts DNA repair and lifespan in mice.",
-      "article": "Sirtuin 6 (SIRT6) is an important regulator of DNA repair and longevity. A study generated two SIRT6 mutant mouse strains to explore the effects of SIRT6 Serine 10 phosphorylation on lifespan. The S10E mutant mice demonstrated enhanced DNA repair capacity but reduced lifespan compared to wild-type mice.\nWhy this matters: This research suggests that while enhanced DNA repair is beneficial, it may come at the cost of LINE1 silencing, which is crucial for longevity. The findings highlight the complex balance between DNA repair and transposon suppression in aging.",
+      "headline": "FDA approves first blood test to detect over 50 cancers\u2014but caveats about its effectiveness remain",
+      "preview": "The FDA has approved the Galleri test for detecting multiple cancers, but its effectiveness is questioned.",
+      "article": "The FDA approved the Galleri test, which screens for signals from over 50 cancers, but it detected only 31% of cancers overall and 21% of early-stage cancers in trials. About half of positive results led to a cancer diagnosis.\nWhy this matters: While the Galleri test shows promise, it has not demonstrated a reduction in late-stage cancer incidence or mortality, raising concerns about its clinical utility.\nThe advisory panel recommended approval but advised removing the term 'early' from its labeling due to doubts about its early detection capabilities. Patients are encouraged to remain vigilant with standard cancer screenings.",
       "sources": [
         {
-          "name": "PLOS Biology",
-          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003812",
-          "type": "paper",
-          "verified_date": "2026-12-15"
+          "name": "Biotechnology News - Latest Research | Phys.org",
+          "url": "https://phys.org/news/2026-12-fda-blood-cancers-caveats-effectiveness.html",
+          "type": "news",
+          "verified_date": "2026-12-18"
         }
       ]
     },
     {
       "id": "3",
-      "headline": "Review Maps Polyphenols\u2019 Promise and Risks in Chronic Wounds",
-      "preview": "A systematic review discusses the potential of polyphenols in chronic wound healing.",
-      "article": "A systematic review of natural polyphenols and chronic wounds describes their potential effects on inflammation, tissue growth, and scar remodeling. The review emphasizes that the effectiveness of polyphenols can vary based on dosage and delivery methods.\nWhy this matters: The findings underscore the need for further research to establish safe and effective dosages for polyphenols in wound healing, as current evidence does not confirm their efficacy in clinical settings.",
+      "headline": "BIO recommends fit-for-purpose FDA approaches to aid rare-disease drug development",
+      "preview": "BIO advocates for tailored FDA approaches to address the challenges of rare disease drug development.",
+      "article": "The Biotechnology Innovation Organization (BIO) has responded to the FDA's proposal for a 'Fit-for-Purpose Rare Disease Framework,' emphasizing the need for context-dependent regulatory approaches.\nWhy this matters: This initiative aims to facilitate the development of treatments for rare diseases, which often face unique challenges due to small patient populations and limited data.\nBIO's recommendations include using a totality of evidence for regulatory decisions, establishing early alignment on trial designs, and embedding patient perspectives throughout the development process.",
       "sources": [
         {
-          "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/review-maps-polyphenols-promise-and-risks-in-chronic-wounds/",
+          "name": "Bio.News",
+          "url": "https://bio.news/federal-policy/bio-recommends-fit-for-purpose-fda-approaches-to-aid-rare-disease-drug-development/",
           "type": "news",
           "verified_date": "2026-12-17"
         }
@@ -45,29 +45,29 @@
     },
     {
       "id": "4",
-      "headline": "GSK to Buy COPD Biotech Clement for Up to $1.4B",
-      "preview": "GSK acquires Clement Therapeutics to secure an experimental COPD treatment.",
-      "article": "GSK has agreed to buy Clement Therapeutics for up to $1.4 billion to secure an experimental antibody for chronic obstructive pulmonary disease (COPD). The acquisition includes rights to CMT-133, a bispecific antibody currently in Phase 1 trials.\nWhy this matters: This acquisition reflects GSK's strategy to expand its portfolio in the COPD market, where it has already seen significant sales from existing products. The success of CMT-133 could potentially broaden treatment options for patients with low eosinophil counts.",
+      "headline": "Review Finds No Validated Biomarker for Gastrointestinal Long COVID",
+      "preview": "A review concludes that there are no validated biomarkers for diagnosing gastrointestinal Long COVID.",
+      "article": "A narrative review of intestinal barrier biomarkers found insufficient evidence to support their routine use for diagnosing gastrointestinal Long COVID. The authors noted a lack of external validation for the biomarkers assessed.\nWhy this matters: This review highlights the need for reliable diagnostic tools for gastrointestinal symptoms following COVID-19, as current literature does not provide validated tests.\nThe authors emphasize that while biological plausibility exists for further study, current evidence does not justify the use of these biomarkers in clinical practice.",
       "sources": [
         {
-          "name": "European Biotechnology Magazine",
-          "url": "https://european-biotechnology.com/latest-news/gsk-to-buy-copd-biotech-clement-for-up-to-1-4b-before-it-comes-out-of-stealth/",
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/review-finds-no-validated-biomarker-for-gastrointestinal-long-covid/",
           "type": "news",
-          "verified_date": "2026-12-17"
+          "verified_date": "2026-12-18"
         }
       ]
     },
     {
       "id": "5",
-      "headline": "Improving Consistency of Lipid Nanoparticles for RNA Medicines",
-      "preview": "Study explores how mixing methods affect lipid nanoparticle structure and RNA loading.",
-      "article": "Researchers investigated how different mixing methods during the preparation of lipid nanoparticles (LNPs) affect their internal structures and RNA loading. They found that the order of mixing RNA and lipids significantly influences the uniformity and encapsulation efficiency of LNPs.\nWhy this matters: Optimizing the preparation methods for LNPs could enhance the quality and consistency of RNA-based medicines, which is crucial for their therapeutic effectiveness.",
+      "headline": "The life sciences in 2026: From AI to Zygnematophyceae",
+      "preview": "A reflection on the advancements in life sciences in 2026, highlighting AI's role and key research findings.",
+      "article": "In 2026, AI has become integral to life sciences research, influencing everything from data analysis to laboratory practices. Notable advancements include the development of AlphaGenome, a model predicting gene variant effects, and synthetic cells capable of division.\nWhy this matters: The integration of AI in research raises questions about scientific integrity and the future of biological research.\nResearch has also focused on environmental impacts, human health, and the role of women in health research, showcasing the diverse applications of life sciences in addressing global challenges.",
       "sources": [
         {
-          "name": "Phys.org",
-          "url": "https://phys.org/news/2026-12-lipid-nanoparticles-rna-based-medicines.html",
-          "type": "news",
-          "verified_date": "2026-12-17"
+          "name": "PLOS Biology",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004163",
+          "type": "paper",
+          "verified_date": "2026-12-16"
         }
       ]
     }

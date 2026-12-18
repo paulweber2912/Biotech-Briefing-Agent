@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "id": "1",
+      "headline": "Stigmasterol Raises PPARG in Lab Tests of Cervical Cancer Cells",
+      "preview": "Stigmasterol treatment in HeLa cervical cancer cells increased PPARG expression and reduced cell proliferation.",
+      "article": "Experiments in HeLa cervical cancer cells found that stigmasterol treatment increased PPARG expression and was accompanied by reduced cell proliferation, migration and invasion, and increased apoptosis.\nWhy this matters: The study provides insights into stigmasterol's potential effects on cervical cancer cells, although it does not establish clinical efficacy in humans.\nThe researchers identified 271 potential stigmasterol targets and 12,548 cervical cancer-related targets, leading to the construction of compound-target-disease networks. They reported that 5 micromolar stigmasterol most effectively inhibited HeLa cell proliferation without toxicity to normal H8 cells. However, the study's limitations include the lack of in vivo studies and clinical outcomes.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/stigmasterol-raises-pparg-in-lab-tests-of-cervical-cancer-cells/",
+          "type": "news",
+          "verified_date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "headline": "FDA approves first blood test to detect over 50 cancers\u2014but caveats about its effectiveness remain",
+      "preview": "The FDA has approved the Galleri test for detecting multiple cancers, but its effectiveness is questioned.",
+      "article": "The FDA approved the Galleri test, which screens for signals from over 50 cancers, but it detected only 31% of cancers overall and 21% of early-stage cancers in trials. About half of positive results led to a cancer diagnosis.\nWhy this matters: While the Galleri test shows promise, it has not demonstrated a reduction in late-stage cancer incidence or mortality, raising concerns about its clinical utility.\nThe advisory panel recommended approval but advised removing the term 'early' from its labeling due to doubts about its early detection capabilities. Patients are encouraged to remain vigilant with standard cancer screenings.",
+      "sources": [
+        {
+          "name": "Biotechnology News - Latest Research | Phys.org",
+          "url": "https://phys.org/news/2026-12-fda-blood-cancers-caveats-effectiveness.html",
+          "type": "news",
+          "verified_date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "headline": "BIO recommends fit-for-purpose FDA approaches to aid rare-disease drug development",
+      "preview": "BIO advocates for tailored FDA approaches to address the challenges of rare disease drug development.",
+      "article": "The Biotechnology Innovation Organization (BIO) has responded to the FDA's proposal for a 'Fit-for-Purpose Rare Disease Framework,' emphasizing the need for context-dependent regulatory approaches.\nWhy this matters: This initiative aims to facilitate the development of treatments for rare diseases, which often face unique challenges due to small patient populations and limited data.\nBIO's recommendations include using a totality of evidence for regulatory decisions, establishing early alignment on trial designs, and embedding patient perspectives throughout the development process.",
+      "sources": [
+        {
+          "name": "Bio.News",
+          "url": "https://bio.news/federal-policy/bio-recommends-fit-for-purpose-fda-approaches-to-aid-rare-disease-drug-development/",
+          "type": "news",
+          "verified_date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "headline": "Review Finds No Validated Biomarker for Gastrointestinal Long COVID",
+      "preview": "A review concludes that there are no validated biomarkers for diagnosing gastrointestinal Long COVID.",
+      "article": "A narrative review of intestinal barrier biomarkers found insufficient evidence to support their routine use for diagnosing gastrointestinal Long COVID. The authors noted a lack of external validation for the biomarkers assessed.\nWhy this matters: This review highlights the need for reliable diagnostic tools for gastrointestinal symptoms following COVID-19, as current literature does not provide validated tests.\nThe authors emphasize that while biological plausibility exists for further study, current evidence does not justify the use of these biomarkers in clinical practice.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/review-finds-no-validated-biomarker-for-gastrointestinal-long-covid/",
+          "type": "news",
+          "verified_date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "headline": "The life sciences in 2026: From AI to Zygnematophyceae",
+      "preview": "A reflection on the advancements in life sciences in 2026, highlighting AI's role and key research findings.",
+      "article": "In 2026, AI has become integral to life sciences research, influencing everything from data analysis to laboratory practices. Notable advancements include the development of AlphaGenome, a model predicting gene variant effects, and synthetic cells capable of division.\nWhy this matters: The integration of AI in research raises questions about scientific integrity and the future of biological research.\nResearch has also focused on environmental impacts, human health, and the role of women in health research, showcasing the diverse applications of life sciences in addressing global challenges.",
+      "sources": [
+        {
+          "name": "PLOS Biology",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004163",
+          "type": "paper",
+          "verified_date": "2026-12-16"
+        }
+      ]
+    }
+  ]
+}
