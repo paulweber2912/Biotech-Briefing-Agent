@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-19",
+  "items": [
+    {
+      "id": "1",
+      "headline": "Automated PET Tracer Synthesis Delivers Consistent Fluoroedaravone Batches",
+      "preview": "A research team has automated the production of [18F]fluoroedaravone, a PET tracer for studying oxidative stress.",
+      "article": "A research team has automated the production of [18F]fluoroedaravone, a PET tracer being developed to study oxidative stress, using a commercially available Trasis AllinOne radiosynthesizer. Across 50 productions, the process yielded the tracer in 105 minutes, with a mean radiochemical yield of 11.4% and radiochemical purity of 97.6%. The reported variability was \u00b11.5 percentage points for yield and \u00b11.2 for purity.\n\nWhy this matters: The automated method can support preclinical research and first-in-human clinical trials, although it does not report tests of the tracer in people or measure oxidative stress in patients. The study emphasizes the need for reproducible production methods for PET tracers to facilitate research into neurodegenerative diseases and oxidative stress.\n\nThe automated procedure uses two reaction vessels and three chemical steps, followed by purification and reformulation. The study describes optimization experiments with small numbers of trials, rather than a separate assessment of clinical performance.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/automated-pet-tracer-synthesis-delivers-consistent-fluoroedaravone-batches/",
+          "type": "news",
+          "verified_date": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "headline": "Review maps tools for tracking barley chromosomes in wheat",
+      "preview": "A review discusses advancements in tracking barley chromosomes within wheat hybrids.",
+      "article": "A review of wheat\u2013barley hybrid research describes how chromosome imaging, molecular tests, and chromosome sorting have expanded scientists\u2019 ability to identify barley genetic material in wheat backgrounds. The article synthesizes work from roughly the preceding five years alongside earlier studies, focusing on methods used to characterize hybrids and their derivatives.\n\nWhy this matters: The review emphasizes that substantial reproductive barriers remain in transferring barley traits into wheat, despite advancements in chromosome tracking techniques. It highlights the potential for barley to contribute traits such as drought tolerance and disease resistance while acknowledging the challenges in achieving stable transmission of these traits.\n\nThe review discusses various techniques, including fluorescence in situ hybridization (FISH) and genomic in situ hybridization (GISH), as essential tools for detecting alien chromosome material and investigating chromosome arrangements in hybrids.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/review-maps-tools-for-tracking-barley-chromosomes-in-wheat/",
+          "type": "news",
+          "verified_date": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "headline": "Experimental vaccine offers a new approach to preventing drug-resistant bacterial infections",
+      "preview": "Kp-OMV4, an experimental vaccine, shows promise in combating Klebsiella pneumoniae infections.",
+      "article": "Kp-OMV4, an experimental vaccine combining outer membrane vesicles from four Klebsiella pneumoniae strains, elicited protective antibodies and reduced bacterial loads by 83\u201399% in mice after two doses. Protection extended to strains not included in the vaccine, but safety and efficacy in humans remain unestablished.\n\nWhy this matters: The vaccine addresses the urgent need for effective treatments against antibiotic-resistant Klebsiella pneumoniae, a leading cause of hospital infections. The research aims to reduce infant mortality in low- and middle-income countries by targeting maternal immunization.\n\nFuture studies will focus on identifying which vaccine components drive protection and improving safety before clinical trials can begin.",
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-experimental-vaccine-approach-drug-resistant.html",
+          "type": "news",
+          "verified_date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "headline": "Auditory cortex activity and connectivity are spatially and spectrally organized in selective auditory attention",
+      "preview": "Research reveals how selective auditory attention modulates activity in the auditory cortex.",
+      "article": "Following one speaker in a crowded room depends on selective auditory attention, which is often impaired in hearing loss. This study used intracranial recordings from the human temporal lobe to investigate how attention modulates neural activity across frequency bands.\n\nWhy this matters: Understanding the spatial and spectral organization of auditory attention can inform strategies for improving listening abilities in individuals with hearing impairments. The findings suggest that attention strengthens high-frequency interactions within the posterior auditory cortex and low-frequency interactions with the anterior temporal lobe.\n\nThe results indicate a systematic anatomical layout for attentional modulation, highlighting the superior temporal gyrus as a central hub for auditory attention.",
+      "sources": [
+        {
+          "name": "PLOS Biology",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004156",
+          "type": "paper",
+          "verified_date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "headline": "BIO recommends fit-for-purpose FDA approaches to aid rare-disease drug development",
+      "preview": "BIO advocates for tailored FDA review processes to enhance rare disease drug development.",
+      "article": "Overcoming the unique challenges of developing rare disease treatments requires context-dependent approaches in FDA review of new drugs and biologics. BIO has responded to the FDA's proposed 'Fit-for-Purpose Rare Disease Framework' with recommendations for improving regulatory processes.\n\nWhy this matters: The recommendations aim to facilitate the development of therapies for rare diseases by ensuring that regulatory expectations align with the specific challenges of these conditions. This includes using a totality of evidence approach and establishing early alignment on trial design and endpoints.\n\nBIO emphasizes the importance of incorporating patient perspectives throughout the development process to enhance the relevance and effectiveness of new therapies.",
+      "sources": [
+        {
+          "name": "Bio.News",
+          "url": "https://bio.news/federal-policy/bio-recommends-fit-for-purpose-fda-approaches-to-aid-rare-disease-drug-development/",
+          "type": "news",
+          "verified_date": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}

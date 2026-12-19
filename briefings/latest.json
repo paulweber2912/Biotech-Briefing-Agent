@@ -1,73 +1,73 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "items": [
     {
       "id": "1",
-      "headline": "Stigmasterol Raises PPARG in Lab Tests of Cervical Cancer Cells",
-      "preview": "Stigmasterol treatment in HeLa cervical cancer cells increased PPARG expression and reduced cell proliferation.",
-      "article": "Experiments in HeLa cervical cancer cells found that stigmasterol treatment increased PPARG expression and was accompanied by reduced cell proliferation, migration and invasion, and increased apoptosis.\nWhy this matters: The study provides insights into stigmasterol's potential effects on cervical cancer cells, although it does not establish clinical efficacy in humans.\nThe researchers identified 271 potential stigmasterol targets and 12,548 cervical cancer-related targets, leading to the construction of compound-target-disease networks. They reported that 5 micromolar stigmasterol most effectively inhibited HeLa cell proliferation without toxicity to normal H8 cells. However, the study's limitations include the lack of in vivo studies and clinical outcomes.",
+      "headline": "Automated PET Tracer Synthesis Delivers Consistent Fluoroedaravone Batches",
+      "preview": "A research team has automated the production of [18F]fluoroedaravone, a PET tracer for studying oxidative stress.",
+      "article": "A research team has automated the production of [18F]fluoroedaravone, a PET tracer being developed to study oxidative stress, using a commercially available Trasis AllinOne radiosynthesizer. Across 50 productions, the process yielded the tracer in 105 minutes, with a mean radiochemical yield of 11.4% and radiochemical purity of 97.6%. The reported variability was \u00b11.5 percentage points for yield and \u00b11.2 for purity.\n\nWhy this matters: The automated method can support preclinical research and first-in-human clinical trials, although it does not report tests of the tracer in people or measure oxidative stress in patients. The study emphasizes the need for reproducible production methods for PET tracers to facilitate research into neurodegenerative diseases and oxidative stress.\n\nThe automated procedure uses two reaction vessels and three chemical steps, followed by purification and reformulation. The study describes optimization experiments with small numbers of trials, rather than a separate assessment of clinical performance.",
       "sources": [
         {
           "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/stigmasterol-raises-pparg-in-lab-tests-of-cervical-cancer-cells/",
+          "url": "https://bioengineer.org/automated-pet-tracer-synthesis-delivers-consistent-fluoroedaravone-batches/",
           "type": "news",
-          "verified_date": "2026-12-18"
+          "verified_date": "2026-12-19"
         }
       ]
     },
     {
       "id": "2",
-      "headline": "FDA approves first blood test to detect over 50 cancers\u2014but caveats about its effectiveness remain",
-      "preview": "The FDA has approved the Galleri test for detecting multiple cancers, but its effectiveness is questioned.",
-      "article": "The FDA approved the Galleri test, which screens for signals from over 50 cancers, but it detected only 31% of cancers overall and 21% of early-stage cancers in trials. About half of positive results led to a cancer diagnosis.\nWhy this matters: While the Galleri test shows promise, it has not demonstrated a reduction in late-stage cancer incidence or mortality, raising concerns about its clinical utility.\nThe advisory panel recommended approval but advised removing the term 'early' from its labeling due to doubts about its early detection capabilities. Patients are encouraged to remain vigilant with standard cancer screenings.",
+      "headline": "Review maps tools for tracking barley chromosomes in wheat",
+      "preview": "A review discusses advancements in tracking barley chromosomes within wheat hybrids.",
+      "article": "A review of wheat\u2013barley hybrid research describes how chromosome imaging, molecular tests, and chromosome sorting have expanded scientists\u2019 ability to identify barley genetic material in wheat backgrounds. The article synthesizes work from roughly the preceding five years alongside earlier studies, focusing on methods used to characterize hybrids and their derivatives.\n\nWhy this matters: The review emphasizes that substantial reproductive barriers remain in transferring barley traits into wheat, despite advancements in chromosome tracking techniques. It highlights the potential for barley to contribute traits such as drought tolerance and disease resistance while acknowledging the challenges in achieving stable transmission of these traits.\n\nThe review discusses various techniques, including fluorescence in situ hybridization (FISH) and genomic in situ hybridization (GISH), as essential tools for detecting alien chromosome material and investigating chromosome arrangements in hybrids.",
       "sources": [
         {
-          "name": "Biotechnology News - Latest Research | Phys.org",
-          "url": "https://phys.org/news/2026-12-fda-blood-cancers-caveats-effectiveness.html",
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/review-maps-tools-for-tracking-barley-chromosomes-in-wheat/",
+          "type": "news",
+          "verified_date": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "headline": "Experimental vaccine offers a new approach to preventing drug-resistant bacterial infections",
+      "preview": "Kp-OMV4, an experimental vaccine, shows promise in combating Klebsiella pneumoniae infections.",
+      "article": "Kp-OMV4, an experimental vaccine combining outer membrane vesicles from four Klebsiella pneumoniae strains, elicited protective antibodies and reduced bacterial loads by 83\u201399% in mice after two doses. Protection extended to strains not included in the vaccine, but safety and efficacy in humans remain unestablished.\n\nWhy this matters: The vaccine addresses the urgent need for effective treatments against antibiotic-resistant Klebsiella pneumoniae, a leading cause of hospital infections. The research aims to reduce infant mortality in low- and middle-income countries by targeting maternal immunization.\n\nFuture studies will focus on identifying which vaccine components drive protection and improving safety before clinical trials can begin.",
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-experimental-vaccine-approach-drug-resistant.html",
           "type": "news",
           "verified_date": "2026-12-18"
         }
       ]
     },
     {
-      "id": "3",
-      "headline": "BIO recommends fit-for-purpose FDA approaches to aid rare-disease drug development",
-      "preview": "BIO advocates for tailored FDA approaches to address the challenges of rare disease drug development.",
-      "article": "The Biotechnology Innovation Organization (BIO) has responded to the FDA's proposal for a 'Fit-for-Purpose Rare Disease Framework,' emphasizing the need for context-dependent regulatory approaches.\nWhy this matters: This initiative aims to facilitate the development of treatments for rare diseases, which often face unique challenges due to small patient populations and limited data.\nBIO's recommendations include using a totality of evidence for regulatory decisions, establishing early alignment on trial designs, and embedding patient perspectives throughout the development process.",
-      "sources": [
-        {
-          "name": "Bio.News",
-          "url": "https://bio.news/federal-policy/bio-recommends-fit-for-purpose-fda-approaches-to-aid-rare-disease-drug-development/",
-          "type": "news",
-          "verified_date": "2026-12-17"
-        }
-      ]
-    },
-    {
       "id": "4",
-      "headline": "Review Finds No Validated Biomarker for Gastrointestinal Long COVID",
-      "preview": "A review concludes that there are no validated biomarkers for diagnosing gastrointestinal Long COVID.",
-      "article": "A narrative review of intestinal barrier biomarkers found insufficient evidence to support their routine use for diagnosing gastrointestinal Long COVID. The authors noted a lack of external validation for the biomarkers assessed.\nWhy this matters: This review highlights the need for reliable diagnostic tools for gastrointestinal symptoms following COVID-19, as current literature does not provide validated tests.\nThe authors emphasize that while biological plausibility exists for further study, current evidence does not justify the use of these biomarkers in clinical practice.",
+      "headline": "Auditory cortex activity and connectivity are spatially and spectrally organized in selective auditory attention",
+      "preview": "Research reveals how selective auditory attention modulates activity in the auditory cortex.",
+      "article": "Following one speaker in a crowded room depends on selective auditory attention, which is often impaired in hearing loss. This study used intracranial recordings from the human temporal lobe to investigate how attention modulates neural activity across frequency bands.\n\nWhy this matters: Understanding the spatial and spectral organization of auditory attention can inform strategies for improving listening abilities in individuals with hearing impairments. The findings suggest that attention strengthens high-frequency interactions within the posterior auditory cortex and low-frequency interactions with the anterior temporal lobe.\n\nThe results indicate a systematic anatomical layout for attentional modulation, highlighting the superior temporal gyrus as a central hub for auditory attention.",
       "sources": [
         {
-          "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/review-finds-no-validated-biomarker-for-gastrointestinal-long-covid/",
-          "type": "news",
+          "name": "PLOS Biology",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004156",
+          "type": "paper",
           "verified_date": "2026-12-18"
         }
       ]
     },
     {
       "id": "5",
-      "headline": "The life sciences in 2026: From AI to Zygnematophyceae",
-      "preview": "A reflection on the advancements in life sciences in 2026, highlighting AI's role and key research findings.",
-      "article": "In 2026, AI has become integral to life sciences research, influencing everything from data analysis to laboratory practices. Notable advancements include the development of AlphaGenome, a model predicting gene variant effects, and synthetic cells capable of division.\nWhy this matters: The integration of AI in research raises questions about scientific integrity and the future of biological research.\nResearch has also focused on environmental impacts, human health, and the role of women in health research, showcasing the diverse applications of life sciences in addressing global challenges.",
+      "headline": "BIO recommends fit-for-purpose FDA approaches to aid rare-disease drug development",
+      "preview": "BIO advocates for tailored FDA review processes to enhance rare disease drug development.",
+      "article": "Overcoming the unique challenges of developing rare disease treatments requires context-dependent approaches in FDA review of new drugs and biologics. BIO has responded to the FDA's proposed 'Fit-for-Purpose Rare Disease Framework' with recommendations for improving regulatory processes.\n\nWhy this matters: The recommendations aim to facilitate the development of therapies for rare diseases by ensuring that regulatory expectations align with the specific challenges of these conditions. This includes using a totality of evidence approach and establishing early alignment on trial design and endpoints.\n\nBIO emphasizes the importance of incorporating patient perspectives throughout the development process to enhance the relevance and effectiveness of new therapies.",
       "sources": [
         {
-          "name": "PLOS Biology",
-          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004163",
-          "type": "paper",
-          "verified_date": "2026-12-16"
+          "name": "Bio.News",
+          "url": "https://bio.news/federal-policy/bio-recommends-fit-for-purpose-fda-approaches-to-aid-rare-disease-drug-development/",
+          "type": "news",
+          "verified_date": "2026-12-17"
         }
       ]
     }
