@@ -1,73 +1,73 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "items": [
     {
       "id": "1",
-      "headline": "Experimental vaccine offers a new approach to preventing drug-resistant bacterial infections",
-      "preview": "Kp-OMV4, an experimental vaccine, shows promise in combating Klebsiella pneumoniae.",
-      "article": "Kp-OMV4, an experimental vaccine combining outer membrane vesicles from four Klebsiella pneumoniae strains, elicited protective antibodies and reduced bacterial loads by 83\u201399% in mice after two doses. Protection extended to strains not included in the vaccine. Safety and efficacy in humans remain unestablished.\nWhy this matters: Klebsiella pneumoniae is a leading cause of hospital infections and poses a significant threat due to its antibiotic resistance. This vaccine could provide a new preventive strategy, especially in low- and middle-income countries where it causes high infant mortality rates.\nThe promising vaccine leverages structures called outer membrane vesicles (OMVs), which contain many of the bacterium's surface markers and proteins but are not alive and therefore do not make subjects ill. Future studies will focus on improving safety and testing maternal immunization models.",
+      "headline": "NOL Index Better Distinguished Regional Anesthesia Groups During Open-Heart Surgery",
+      "preview": "A study shows the Nociception Level index outperforms traditional measures in anesthesia.",
+      "article": "In a single-center post hoc analysis of 124 adults undergoing open-heart surgery, the Nociception Level index distinguished patients who received regional anesthesia alongside general anesthesia from those who received general anesthesia alone more accurately than changes in heart rate or mean arterial pressure. The difference appeared after skin incision and sternotomy, with the index\u2019s area under the receiver operating characteristic curve being higher than the values for either hemodynamic measure.\nWhy this matters: This study suggests that the NOL index could serve as a more effective monitoring tool for anesthesia management during surgeries, potentially improving patient outcomes by better assessing pain control.\nThe analysis included 43 patients in the No-Block group and 81 in the Block group, with the latter receiving pre-emptive regional anesthetics. The findings indicate that the NOL index may provide a more reliable assessment of nociception balance compared to traditional hemodynamic indicators, although further validation is needed.",
       "sources": [
         {
-          "name": "Biotechnology News - Latest Research | Phys.org",
-          "url": "https://phys.org/news/2026-12-experimental-vaccine-approach-drug-resistant.html",
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/nol-index-better-distinguished-regional-anesthesia-groups-during-open-heart-surgery/",
           "type": "news",
-          "verified_date": "2026-12-18"
+          "verified_date": "2026-12-21"
         }
       ]
     },
     {
       "id": "2",
-      "headline": "Selected MACS Patients May Need Fewer Blood Pressure Drugs After Surgery",
-      "preview": "Adrenal surgery may reduce blood pressure medication needs for some patients with MACS.",
-      "article": "For some people with mild autonomous cortisol secretion (MACS), adrenal surgery can reduce the medication needed to control high blood pressure. A recent review highlights that surgery improved blood pressure management in selected patients, particularly those with unilateral disease.\nWhy this matters: Understanding the impact of adrenal surgery on blood pressure management can help optimize treatment strategies for patients with MACS, potentially reducing reliance on multiple medications.\nThe review emphasizes that while surgery may improve certain outcomes, it does not guarantee prevention of major cardiovascular events, and further studies are needed to clarify long-term effects.",
+      "headline": "Small Study Links Pancreatic Tumor Microbes With DNA Methylation",
+      "preview": "Research finds associations between microbial communities and DNA methylation in pancreatic tumors.",
+      "article": "An exploratory study of pancreatic ductal adenocarcinoma found that microbial communities in tumor tissue varied alongside local DNA methylation patterns and measures of patients\u2019 immune and nutritional status around surgery. The research examined 14 matched pairs of tumors and nearby non-tumorous tissue, revealing differences in microbial composition and associations between particular bacterial genera and methylated genomic regions.\nWhy this matters: These findings could pave the way for understanding the role of the microbiome in cancer biology and its potential impact on treatment outcomes, although the study does not establish causation.\nThe study combined microbial sequencing, metabolomics, and methylation analysis, highlighting the need for larger studies to validate these preliminary associations and explore their clinical implications.",
       "sources": [
         {
           "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/selected-macs-patients-may-need-fewer-blood-pressure-drugs-after-surgery/",
+          "url": "https://bioengineer.org/small-study-links-pancreatic-tumor-microbes-with-dna-methylation/",
           "type": "news",
-          "verified_date": "2026-12-20"
+          "verified_date": "2026-12-21"
         }
       ]
     },
     {
       "id": "3",
-      "headline": "Auditory cortex activity and connectivity are spatially and spectrally organized in selective auditory attention",
-      "preview": "Study reveals how selective auditory attention modulates brain activity in the auditory cortex.",
-      "article": "Research using intracranial recordings from the human temporal lobe shows that selective auditory attention modulates neural activity across different frequency bands in a spatially organized manner. Low-frequency modulation is stronger in anterior regions, while high-frequency modulation is concentrated in the posterior superior temporal gyrus (STG).\nWhy this matters: Understanding the organization of auditory attention can inform strategies to assist individuals with hearing impairments, particularly in complex auditory environments like crowded rooms. The findings suggest that attention to speech operates through distinct frequency channels, highlighting the STG as a central hub for auditory processing.",
+      "headline": "Ona\u2019s CEO sees a future where ADCs replace chemo",
+      "preview": "Ona Therapeutics discusses its innovative approach to antibody-drug conjugates (ADCs).",
+      "article": "Ona Therapeutics is developing antibody-drug conjugates (ADCs) from biopsies collected as cancers become resistant to treatment. At BIO-Europe 2026, CEO Valerie Vanhooren highlighted the company's early clinical progress and the potential for ADCs to replace traditional chemotherapy. The company focuses on identifying targets that are upregulated in resistant cancers and developing ADCs tailored to these targets.\nWhy this matters: The shift towards ADCs could represent a significant advancement in cancer treatment, offering more effective and less toxic options for patients.\nOna's lead program, ONA-255, is currently in Phase 1a trials for advanced solid tumors, with promising early results. The company is also exploring additional candidates and optimizing dosing strategies to enhance efficacy while minimizing toxicity.",
       "sources": [
         {
-          "name": "PLOS Biology",
-          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004156",
-          "type": "paper",
-          "verified_date": "2026-12-18"
+          "name": "European Biotechnology Magazine",
+          "url": "https://european-biotechnology.com/background/onas-ceo-sees-a-future-where-adcs-replace-chemo/",
+          "type": "news",
+          "verified_date": "2026-12-21"
         }
       ]
     },
     {
       "id": "4",
-      "headline": "Phlebotomy and Organ Dysfunction Linked to Transfusion Timing in ELBW Infants",
-      "preview": "Study links organ dysfunction and blood loss to timing of transfusions in extremely low-birth-weight infants.",
-      "article": "A retrospective study of 528 extremely low-birth-weight infants found that measures of organ dysfunction and blood loss from laboratory testing were associated with the timing of a first red blood cell transfusion. The findings suggest that cumulative organ dysfunction becomes more discriminating in later weeks after birth.\nWhy this matters: Understanding the factors influencing transfusion timing can help improve care for extremely low-birth-weight infants, who are at high risk for complications. The study emphasizes the need for further research to establish causal relationships and improve clinical decision-making.",
+      "headline": "What parts of the regenerative machinery do mammals already possess?",
+      "preview": "Research explores gene expression maps in mammals and axolotls for regenerative insights.",
+      "article": "Researchers have built gene expression maps of mammalian and axolotl limbs to explore the regenerative capabilities of mammals. The study found that both species share many active genes in corresponding limb regions, suggesting that mammals may retain some molecular instructions for regeneration despite their limited regenerative abilities.\nWhy this matters: Understanding the similarities in gene activity could inform regenerative medicine strategies aimed at enhancing tissue repair in humans.\nThe findings indicate that while mammals like mice cannot regenerate limbs, they may possess underlying genetic frameworks that could be leveraged for future regenerative therapies.",
       "sources": [
         {
-          "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/phlebotomy-and-organ-dysfunction-linked-to-transfusion-timing-in-elbw-infants/",
+          "name": "BioTechniques",
+          "url": "https://www.biotechniques.com/cell-and-tissue-biology/what-parts-of-the-regenerative-machinery-do-mammals-already-possess/",
           "type": "news",
-          "verified_date": "2026-12-20"
+          "verified_date": "2026-12-21"
         }
       ]
     },
     {
       "id": "5",
-      "headline": "Transfection reagent assists investigation into how oxidative DNA damage exacerbates the mutagenic potential of alternative DNA structures",
-      "preview": "GenePORTER 2 aids research on oxidative stress and genomic instability linked to cancer.",
-      "article": "Researchers at the University of Texas have utilized GenePORTER 2 to efficiently transfect human c-MYC gene into cell lines, establishing a link between oxidative stress, DNA repair, and H-DNA-associated mutagenesis. This research provides insights into how DNA damage can drive genomic instability at cancer-associated hotspots.\nWhy this matters: Understanding the mechanisms behind oxidative DNA damage and its role in mutagenesis can inform cancer research and potential therapeutic strategies. The high transfection efficiency of GenePORTER 2 makes it a valuable tool for such investigations.",
+      "headline": "Turning high-yield feedstock crops into domestic oil factories",
+      "preview": "Engineered crops show promise for producing oil and ethanol simultaneously.",
+      "article": "Engineered energycane and sorghum have been developed to accumulate oil in their leaves and stems, achieving yields comparable to traditional oilseed crops. A new study details a framework that integrates plant molecular biology and chemical engineering to enhance oil production while also allowing for ethanol recovery from the remaining biomass.\nWhy this matters: This innovation could significantly contribute to U.S. energy security by expanding domestic oil production and reducing reliance on traditional oilseed crops.\nThe research demonstrates a dual-stream biorefining approach that maximizes resource use and supports sustainable energy production, highlighting the potential for these engineered crops to play a key role in future energy strategies.",
       "sources": [
         {
-          "name": "BioTechniques",
-          "url": "https://www.biotechniques.com/company-news/amsbio-transfection-reagent-assists-investigation-into-how-oxidative-dna-damage-exacerbates-the-mutagenic-potential-of-alternative-dna-structures/",
+          "name": "Biotechnology News - Latest Research | Phys.org",
+          "url": "https://phys.org/news/2026-12-high-yield-feedstock-crops-domestic.html",
           "type": "news",
-          "verified_date": "2026-12-18"
+          "verified_date": "2026-12-21"
         }
       ]
     }

@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-21",
+  "items": [
+    {
+      "id": "1",
+      "headline": "NOL Index Better Distinguished Regional Anesthesia Groups During Open-Heart Surgery",
+      "preview": "A study shows the Nociception Level index outperforms traditional measures in anesthesia.",
+      "article": "In a single-center post hoc analysis of 124 adults undergoing open-heart surgery, the Nociception Level index distinguished patients who received regional anesthesia alongside general anesthesia from those who received general anesthesia alone more accurately than changes in heart rate or mean arterial pressure. The difference appeared after skin incision and sternotomy, with the index\u2019s area under the receiver operating characteristic curve being higher than the values for either hemodynamic measure.\nWhy this matters: This study suggests that the NOL index could serve as a more effective monitoring tool for anesthesia management during surgeries, potentially improving patient outcomes by better assessing pain control.\nThe analysis included 43 patients in the No-Block group and 81 in the Block group, with the latter receiving pre-emptive regional anesthetics. The findings indicate that the NOL index may provide a more reliable assessment of nociception balance compared to traditional hemodynamic indicators, although further validation is needed.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/nol-index-better-distinguished-regional-anesthesia-groups-during-open-heart-surgery/",
+          "type": "news",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "headline": "Small Study Links Pancreatic Tumor Microbes With DNA Methylation",
+      "preview": "Research finds associations between microbial communities and DNA methylation in pancreatic tumors.",
+      "article": "An exploratory study of pancreatic ductal adenocarcinoma found that microbial communities in tumor tissue varied alongside local DNA methylation patterns and measures of patients\u2019 immune and nutritional status around surgery. The research examined 14 matched pairs of tumors and nearby non-tumorous tissue, revealing differences in microbial composition and associations between particular bacterial genera and methylated genomic regions.\nWhy this matters: These findings could pave the way for understanding the role of the microbiome in cancer biology and its potential impact on treatment outcomes, although the study does not establish causation.\nThe study combined microbial sequencing, metabolomics, and methylation analysis, highlighting the need for larger studies to validate these preliminary associations and explore their clinical implications.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/small-study-links-pancreatic-tumor-microbes-with-dna-methylation/",
+          "type": "news",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "headline": "Ona\u2019s CEO sees a future where ADCs replace chemo",
+      "preview": "Ona Therapeutics discusses its innovative approach to antibody-drug conjugates (ADCs).",
+      "article": "Ona Therapeutics is developing antibody-drug conjugates (ADCs) from biopsies collected as cancers become resistant to treatment. At BIO-Europe 2026, CEO Valerie Vanhooren highlighted the company's early clinical progress and the potential for ADCs to replace traditional chemotherapy. The company focuses on identifying targets that are upregulated in resistant cancers and developing ADCs tailored to these targets.\nWhy this matters: The shift towards ADCs could represent a significant advancement in cancer treatment, offering more effective and less toxic options for patients.\nOna's lead program, ONA-255, is currently in Phase 1a trials for advanced solid tumors, with promising early results. The company is also exploring additional candidates and optimizing dosing strategies to enhance efficacy while minimizing toxicity.",
+      "sources": [
+        {
+          "name": "European Biotechnology Magazine",
+          "url": "https://european-biotechnology.com/background/onas-ceo-sees-a-future-where-adcs-replace-chemo/",
+          "type": "news",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "headline": "What parts of the regenerative machinery do mammals already possess?",
+      "preview": "Research explores gene expression maps in mammals and axolotls for regenerative insights.",
+      "article": "Researchers have built gene expression maps of mammalian and axolotl limbs to explore the regenerative capabilities of mammals. The study found that both species share many active genes in corresponding limb regions, suggesting that mammals may retain some molecular instructions for regeneration despite their limited regenerative abilities.\nWhy this matters: Understanding the similarities in gene activity could inform regenerative medicine strategies aimed at enhancing tissue repair in humans.\nThe findings indicate that while mammals like mice cannot regenerate limbs, they may possess underlying genetic frameworks that could be leveraged for future regenerative therapies.",
+      "sources": [
+        {
+          "name": "BioTechniques",
+          "url": "https://www.biotechniques.com/cell-and-tissue-biology/what-parts-of-the-regenerative-machinery-do-mammals-already-possess/",
+          "type": "news",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "headline": "Turning high-yield feedstock crops into domestic oil factories",
+      "preview": "Engineered crops show promise for producing oil and ethanol simultaneously.",
+      "article": "Engineered energycane and sorghum have been developed to accumulate oil in their leaves and stems, achieving yields comparable to traditional oilseed crops. A new study details a framework that integrates plant molecular biology and chemical engineering to enhance oil production while also allowing for ethanol recovery from the remaining biomass.\nWhy this matters: This innovation could significantly contribute to U.S. energy security by expanding domestic oil production and reducing reliance on traditional oilseed crops.\nThe research demonstrates a dual-stream biorefining approach that maximizes resource use and supports sustainable energy production, highlighting the potential for these engineered crops to play a key role in future energy strategies.",
+      "sources": [
+        {
+          "name": "Biotechnology News - Latest Research | Phys.org",
+          "url": "https://phys.org/news/2026-12-high-yield-feedstock-crops-domestic.html",
+          "type": "news",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    }
+  ]
+}
