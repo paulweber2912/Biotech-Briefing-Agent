@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-22",
+  "items": [
+    {
+      "id": "1",
+      "headline": "This is European Biotechnology 2026 Wrapped",
+      "preview": "European Biotechnology reflects on its 2026 achievements and insights.",
+      "article": "European Biotechnology has published 580 articles in 2026, a 97% increase from the previous year. The total word count reached 361,852, with an average of 624 words per article.\n\nWhy this matters: This annual wrap-up highlights the growing interest and engagement in the biotech sector, showcasing significant trends and popular topics among readers. The report also emphasizes the increasing focus on financial aspects within the industry, with nearly half of the headlines mentioning monetary figures.",
+      "sources": [
+        {
+          "name": "European Biotechnology Magazine",
+          "url": "https://european-biotechnology.com/latest-news/2026-wrapped/",
+          "type": "news",
+          "verified_date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "headline": "RNA delivery by specialized nanoparticles could be used to treat muscular dystrophy",
+      "preview": "MIT engineers developed lipid nanoparticles to deliver mRNA for muscular dystrophy treatment.",
+      "article": "Researchers at MIT have created lipid nanoparticles that successfully deliver mRNA to 70-90% of diseased muscle fibers in a mouse model of Duchenne muscular dystrophy. This method shows promise for reducing muscle damage and improving strength.\n\nWhy this matters: The ability to deliver RNA effectively to muscle tissue could lead to significant advancements in treating muscular dystrophy, potentially offering long-term solutions with fewer injections compared to current therapies.",
+      "sources": [
+        {
+          "name": "Biotechnology News - Latest Research | Phys.org",
+          "url": "https://phys.org/news/2026-12-rna-delivery-specialized-nanoparticles-muscular.html",
+          "type": "news",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "headline": "Lupus Review Finds Renal Benefits in Two B-Cell-Targeted Trials",
+      "preview": "A review highlights improved renal outcomes in lupus nephritis treatments.",
+      "article": "A narrative review has reported improved renal outcomes in trials of obinutuzumab and belimumab for lupus nephritis. The review compared these therapies with others targeting systemic lupus erythematosus, emphasizing their efficacy in renal response.\n\nWhy this matters: Understanding the effectiveness of B-cell-targeted therapies in lupus nephritis can guide treatment decisions and improve patient outcomes in this challenging autoimmune disease.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/lupus-review-finds-renal-benefits-in-two-b-cell-targeted-trials/",
+          "type": "news",
+          "verified_date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "headline": "FDA approves Gilead\u2019s multiple myeloma cell therapy Zenddmya",
+      "preview": "Gilead's CAR-T therapy for multiple myeloma receives FDA approval.",
+      "article": "The FDA has approved Gilead Sciences' CAR-T therapy, Zenddmya, for multiple myeloma patients who have undergone at least three prior treatments. This approval introduces a new competitor in the market alongside existing therapies.\n\nWhy this matters: The approval of Zenddmya represents a significant advancement in treatment options for multiple myeloma, a challenging blood cancer, potentially improving patient outcomes and expanding therapeutic choices.",
+      "sources": [
+        {
+          "name": "STAT Biotech news: Market-moving coverage of drug development",
+          "url": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss",
+          "type": "news",
+          "verified_date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "headline": "Transcriptome-wide profiling reveals rare pseudouridylation of mammalian microRNAs",
+      "preview": "Study uncovers rare pseudouridylation in mammalian microRNAs.",
+      "article": "A recent study has identified that pseudouridine modification is exceedingly rare in mammalian microRNAs, with only one modified miRNA found in mouse tissues. This research enhances the understanding of RNA modifications and their potential regulatory roles.\n\nWhy this matters: Discovering the modification landscape of microRNAs could lead to new insights into gene regulation and RNA functionality, impacting future research in molecular biology and therapeutic development.",
+      "sources": [
+        {
+          "name": "PLOS Biology",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004165",
+          "type": "paper",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    }
+  ]
+}

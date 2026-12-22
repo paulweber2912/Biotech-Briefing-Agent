@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "items": [
     {
       "id": "1",
-      "headline": "NOL Index Better Distinguished Regional Anesthesia Groups During Open-Heart Surgery",
-      "preview": "A study shows the Nociception Level index outperforms traditional measures in anesthesia.",
-      "article": "In a single-center post hoc analysis of 124 adults undergoing open-heart surgery, the Nociception Level index distinguished patients who received regional anesthesia alongside general anesthesia from those who received general anesthesia alone more accurately than changes in heart rate or mean arterial pressure. The difference appeared after skin incision and sternotomy, with the index\u2019s area under the receiver operating characteristic curve being higher than the values for either hemodynamic measure.\nWhy this matters: This study suggests that the NOL index could serve as a more effective monitoring tool for anesthesia management during surgeries, potentially improving patient outcomes by better assessing pain control.\nThe analysis included 43 patients in the No-Block group and 81 in the Block group, with the latter receiving pre-emptive regional anesthetics. The findings indicate that the NOL index may provide a more reliable assessment of nociception balance compared to traditional hemodynamic indicators, although further validation is needed.",
+      "headline": "This is European Biotechnology 2026 Wrapped",
+      "preview": "European Biotechnology reflects on its 2026 achievements and insights.",
+      "article": "European Biotechnology has published 580 articles in 2026, a 97% increase from the previous year. The total word count reached 361,852, with an average of 624 words per article.\n\nWhy this matters: This annual wrap-up highlights the growing interest and engagement in the biotech sector, showcasing significant trends and popular topics among readers. The report also emphasizes the increasing focus on financial aspects within the industry, with nearly half of the headlines mentioning monetary figures.",
       "sources": [
         {
-          "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/nol-index-better-distinguished-regional-anesthesia-groups-during-open-heart-surgery/",
+          "name": "European Biotechnology Magazine",
+          "url": "https://european-biotechnology.com/latest-news/2026-wrapped/",
           "type": "news",
-          "verified_date": "2026-12-21"
+          "verified_date": "2026-12-22"
         }
       ]
     },
     {
       "id": "2",
-      "headline": "Small Study Links Pancreatic Tumor Microbes With DNA Methylation",
-      "preview": "Research finds associations between microbial communities and DNA methylation in pancreatic tumors.",
-      "article": "An exploratory study of pancreatic ductal adenocarcinoma found that microbial communities in tumor tissue varied alongside local DNA methylation patterns and measures of patients\u2019 immune and nutritional status around surgery. The research examined 14 matched pairs of tumors and nearby non-tumorous tissue, revealing differences in microbial composition and associations between particular bacterial genera and methylated genomic regions.\nWhy this matters: These findings could pave the way for understanding the role of the microbiome in cancer biology and its potential impact on treatment outcomes, although the study does not establish causation.\nThe study combined microbial sequencing, metabolomics, and methylation analysis, highlighting the need for larger studies to validate these preliminary associations and explore their clinical implications.",
+      "headline": "RNA delivery by specialized nanoparticles could be used to treat muscular dystrophy",
+      "preview": "MIT engineers developed lipid nanoparticles to deliver mRNA for muscular dystrophy treatment.",
+      "article": "Researchers at MIT have created lipid nanoparticles that successfully deliver mRNA to 70-90% of diseased muscle fibers in a mouse model of Duchenne muscular dystrophy. This method shows promise for reducing muscle damage and improving strength.\n\nWhy this matters: The ability to deliver RNA effectively to muscle tissue could lead to significant advancements in treating muscular dystrophy, potentially offering long-term solutions with fewer injections compared to current therapies.",
       "sources": [
         {
-          "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/small-study-links-pancreatic-tumor-microbes-with-dna-methylation/",
+          "name": "Biotechnology News - Latest Research | Phys.org",
+          "url": "https://phys.org/news/2026-12-rna-delivery-specialized-nanoparticles-muscular.html",
           "type": "news",
           "verified_date": "2026-12-21"
         }
@@ -31,42 +31,42 @@
     },
     {
       "id": "3",
-      "headline": "Ona\u2019s CEO sees a future where ADCs replace chemo",
-      "preview": "Ona Therapeutics discusses its innovative approach to antibody-drug conjugates (ADCs).",
-      "article": "Ona Therapeutics is developing antibody-drug conjugates (ADCs) from biopsies collected as cancers become resistant to treatment. At BIO-Europe 2026, CEO Valerie Vanhooren highlighted the company's early clinical progress and the potential for ADCs to replace traditional chemotherapy. The company focuses on identifying targets that are upregulated in resistant cancers and developing ADCs tailored to these targets.\nWhy this matters: The shift towards ADCs could represent a significant advancement in cancer treatment, offering more effective and less toxic options for patients.\nOna's lead program, ONA-255, is currently in Phase 1a trials for advanced solid tumors, with promising early results. The company is also exploring additional candidates and optimizing dosing strategies to enhance efficacy while minimizing toxicity.",
+      "headline": "Lupus Review Finds Renal Benefits in Two B-Cell-Targeted Trials",
+      "preview": "A review highlights improved renal outcomes in lupus nephritis treatments.",
+      "article": "A narrative review has reported improved renal outcomes in trials of obinutuzumab and belimumab for lupus nephritis. The review compared these therapies with others targeting systemic lupus erythematosus, emphasizing their efficacy in renal response.\n\nWhy this matters: Understanding the effectiveness of B-cell-targeted therapies in lupus nephritis can guide treatment decisions and improve patient outcomes in this challenging autoimmune disease.",
       "sources": [
         {
-          "name": "European Biotechnology Magazine",
-          "url": "https://european-biotechnology.com/background/onas-ceo-sees-a-future-where-adcs-replace-chemo/",
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/lupus-review-finds-renal-benefits-in-two-b-cell-targeted-trials/",
           "type": "news",
-          "verified_date": "2026-12-21"
+          "verified_date": "2026-12-22"
         }
       ]
     },
     {
       "id": "4",
-      "headline": "What parts of the regenerative machinery do mammals already possess?",
-      "preview": "Research explores gene expression maps in mammals and axolotls for regenerative insights.",
-      "article": "Researchers have built gene expression maps of mammalian and axolotl limbs to explore the regenerative capabilities of mammals. The study found that both species share many active genes in corresponding limb regions, suggesting that mammals may retain some molecular instructions for regeneration despite their limited regenerative abilities.\nWhy this matters: Understanding the similarities in gene activity could inform regenerative medicine strategies aimed at enhancing tissue repair in humans.\nThe findings indicate that while mammals like mice cannot regenerate limbs, they may possess underlying genetic frameworks that could be leveraged for future regenerative therapies.",
+      "headline": "FDA approves Gilead\u2019s multiple myeloma cell therapy Zenddmya",
+      "preview": "Gilead's CAR-T therapy for multiple myeloma receives FDA approval.",
+      "article": "The FDA has approved Gilead Sciences' CAR-T therapy, Zenddmya, for multiple myeloma patients who have undergone at least three prior treatments. This approval introduces a new competitor in the market alongside existing therapies.\n\nWhy this matters: The approval of Zenddmya represents a significant advancement in treatment options for multiple myeloma, a challenging blood cancer, potentially improving patient outcomes and expanding therapeutic choices.",
       "sources": [
         {
-          "name": "BioTechniques",
-          "url": "https://www.biotechniques.com/cell-and-tissue-biology/what-parts-of-the-regenerative-machinery-do-mammals-already-possess/",
+          "name": "STAT Biotech news: Market-moving coverage of drug development",
+          "url": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss",
           "type": "news",
-          "verified_date": "2026-12-21"
+          "verified_date": "2026-12-22"
         }
       ]
     },
     {
       "id": "5",
-      "headline": "Turning high-yield feedstock crops into domestic oil factories",
-      "preview": "Engineered crops show promise for producing oil and ethanol simultaneously.",
-      "article": "Engineered energycane and sorghum have been developed to accumulate oil in their leaves and stems, achieving yields comparable to traditional oilseed crops. A new study details a framework that integrates plant molecular biology and chemical engineering to enhance oil production while also allowing for ethanol recovery from the remaining biomass.\nWhy this matters: This innovation could significantly contribute to U.S. energy security by expanding domestic oil production and reducing reliance on traditional oilseed crops.\nThe research demonstrates a dual-stream biorefining approach that maximizes resource use and supports sustainable energy production, highlighting the potential for these engineered crops to play a key role in future energy strategies.",
+      "headline": "Transcriptome-wide profiling reveals rare pseudouridylation of mammalian microRNAs",
+      "preview": "Study uncovers rare pseudouridylation in mammalian microRNAs.",
+      "article": "A recent study has identified that pseudouridine modification is exceedingly rare in mammalian microRNAs, with only one modified miRNA found in mouse tissues. This research enhances the understanding of RNA modifications and their potential regulatory roles.\n\nWhy this matters: Discovering the modification landscape of microRNAs could lead to new insights into gene regulation and RNA functionality, impacting future research in molecular biology and therapeutic development.",
       "sources": [
         {
-          "name": "Biotechnology News - Latest Research | Phys.org",
-          "url": "https://phys.org/news/2026-12-high-yield-feedstock-crops-domestic.html",
-          "type": "news",
+          "name": "PLOS Biology",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004165",
+          "type": "paper",
           "verified_date": "2026-12-21"
         }
       ]
