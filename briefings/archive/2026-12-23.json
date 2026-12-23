@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-23",
+  "items": [
+    {
+      "id": "1",
+      "headline": "This is European Biotechnology 2026 Wrapped",
+      "preview": "European Biotechnology reflects on its 2026 achievements and insights.",
+      "article": "European Biotechnology has published 580 articles in 2026, a 97% increase from the previous year, totaling 361,852 words. The publication noted a significant rise in articles discussing financial aspects, with 274 headlines mentioning monetary figures.\n\nWhy this matters: This annual wrap-up highlights trends in the biotech industry and the publication's evolving focus, indicating a growing interest in financial discussions and company activities. The report also reveals insights into readership demographics, with a notable increase in readers from China, reflecting the global interest in European biotech developments.",
+      "sources": [
+        {
+          "name": "European Biotechnology Magazine",
+          "url": "https://european-biotechnology.com/latest-news/2026-wrapped/",
+          "type": "news",
+          "verified_date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "headline": "Review Finds Cordycepin\u2019s Clinical Benefits Remain Unproven",
+      "preview": "A critical review highlights the lack of clinical efficacy data for cordycepin.",
+      "article": "A comprehensive review of 153 studies on cordycepin reveals that while it shows activity in laboratory settings, there is no clinical efficacy data for its purified form. The review emphasizes that reported concentrations in vitro are significantly higher than those found in vivo, raising questions about its effectiveness in humans.\n\nWhy this matters: This review underscores the need for more rigorous clinical studies to validate the therapeutic potential of cordycepin, as current evidence does not support its use as a proven treatment option.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/review-finds-cordycepins-clinical-benefits-remain-unproven/",
+          "type": "news",
+          "verified_date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "headline": "RNA delivery by specialized nanoparticles could be used to treat muscular dystrophy",
+      "preview": "MIT engineers develop nanoparticles for RNA delivery in muscular dystrophy treatment.",
+      "article": "Researchers at MIT have created lipid nanoparticles that effectively deliver mRNA to muscle fibers in a mouse model of Duchenne muscular dystrophy. This method showed significant improvements in muscle strength and function, particularly with a single injection of Cas9 mRNA.\n\nWhy this matters: This innovative approach could lead to more effective treatments for muscular dystrophy, potentially requiring fewer injections and offering long-term benefits, which is crucial for patients suffering from this debilitating condition.",
+      "sources": [
+        {
+          "name": "Biotechnology News - Latest Research | Phys.org",
+          "url": "https://phys.org/news/2026-12-rna-delivery-specialized-nanoparticles-muscular.html",
+          "type": "news",
+          "verified_date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "headline": "Healthcare AI\u2019s Benefits Depend on Incentives, Infrastructure and Public Trust",
+      "preview": "A new framework outlines conditions for successful AI integration in healthcare.",
+      "article": "A perspective article introduces the ACT-AI framework, emphasizing that the success of healthcare AI tools relies on various factors, including payment incentives, infrastructure, and public trust. The authors argue that technical performance alone is insufficient for improving patient health outcomes.\n\nWhy this matters: Understanding the broader context in which AI operates is essential for its successful implementation in healthcare, as it highlights the need for systemic changes alongside technological advancements.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/healthcare-ais-benefits-depend-on-incentives-infrastructure-and-public-trust/",
+          "type": "news",
+          "verified_date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "headline": "Conscious monitoring brings spontaneous blinking into voluntary motor control",
+      "preview": "Study reveals how conscious monitoring alters spontaneous motor actions.",
+      "article": "Research demonstrates that conscious monitoring of spontaneous blinking can transform it into a voluntary action, with participants unable to blink spontaneously when focused on their blinks. This study highlights the role of awareness in motor control and suggests that conscious monitoring recruits voluntary-like control processes.\n\nWhy this matters: These findings could provide insights into the mechanisms of voluntary action and the potential for developing interventions for motor control disorders.",
+      "sources": [
+        {
+          "name": "PLOS Biology",
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004168",
+          "type": "paper",
+          "verified_date": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

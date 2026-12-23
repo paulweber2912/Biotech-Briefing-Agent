@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "window_hours": 48,
   "max_items": 5,
   "max_per_source": 2,
   "require_at_least_one_paper": true,
-  "rss_items_collected": 95,
+  "rss_items_collected": 91,
   "search_items_collected": 0,
-  "deduped_candidates": 92,
-  "fetched_ok": 33,
-  "fetched_dropped": 59,
+  "deduped_candidates": 90,
+  "fetched_ok": 40,
+  "fetched_dropped": 50,
   "drop_reasons": {
-    "fetch_failed": 57,
-    "text_too_short_or_teaser": 2
+    "fetch_failed": 47,
+    "text_too_short_or_teaser": 3
   },
   "paper_guarantee_applied": true,
   "rss_feeds_count": 43,
@@ -26,7 +26,7 @@
       "feed_url": "https://www.nature.com/subjects/gene-therapy.rss",
       "feed_title": "Gene therapy : nature.com subject feeds",
       "items_total": 30,
-      "items_in_window": 3
+      "items_in_window": 1
     },
     {
       "feed_url": "https://www.nature.com/subjects/cell-therapies.rss",
@@ -38,7 +38,7 @@
       "feed_url": "https://www.nature.com/subjects/cancer-therapy.rss",
       "feed_title": "Cancer therapy : nature.com subject feeds",
       "items_total": 30,
-      "items_in_window": 13
+      "items_in_window": 5
     },
     {
       "feed_url": "https://www.nature.com/nm.rss.xml",
@@ -50,7 +50,7 @@
       "feed_url": "https://www.science.org/rss/news_current.xml",
       "feed_title": "Latest News from Science Magazine",
       "items_total": 10,
-      "items_in_window": 5
+      "items_in_window": 3
     },
     {
       "feed_url": "https://www.cell.com/cell/current.rss?code=cell-site",
@@ -92,7 +92,7 @@
       "feed_url": "https://journals.plos.org/plosbiology/feed/atom",
       "feed_title": "PLOS Biology",
       "items_total": 30,
-      "items_in_window": 1
+      "items_in_window": 4
     },
     {
       "feed_url": "https://www.biorxiv.org/rss/latest.xml",
@@ -110,7 +110,7 @@
       "feed_url": "https://www.tctjournal.org/current.rss?code=ybmt-site",
       "feed_title": "Transplantation and Cellular Therapy, Official Publication of the American Society for Transplantation and Cellular Therapy",
       "items_total": 277,
-      "items_in_window": 3
+      "items_in_window": 0
     },
     {
       "feed_url": "https://www.stemcellsciencenews.com/feed/",
@@ -134,7 +134,7 @@
       "feed_url": "https://www.biopharmadive.com/feeds/news/",
       "feed_title": "BioPharma Dive - Latest News",
       "items_total": 10,
-      "items_in_window": 6
+      "items_in_window": 9
     },
     {
       "feed_url": "https://endpts.com/feed/",
@@ -146,7 +146,7 @@
       "feed_url": "https://www.statnews.com/category/biotech/feed/",
       "feed_title": "STAT Biotech news: Market-moving coverage of drug development",
       "items_total": 20,
-      "items_in_window": 2
+      "items_in_window": 4
     },
     {
       "feed_url": "https://feeds.feedburner.com/GenGengNews",
@@ -176,7 +176,7 @@
       "feed_url": "https://european-biotechnology.com/feed",
       "feed_title": "European Biotechnology Magazine",
       "items_total": 10,
-      "items_in_window": 3
+      "items_in_window": 2
     },
     {
       "feed_url": "https://bioengineer.org/feed",
@@ -218,7 +218,7 @@
       "feed_url": "https://biocentury.com/rss/BioCentury",
       "feed_title": "BioCentury",
       "items_total": 50,
-      "items_in_window": 4
+      "items_in_window": 7
     },
     {
       "feed_url": "https://biotechniques.com/feed",
@@ -266,7 +266,7 @@
       "feed_url": "https://phys.org/rss-feed/biology-news/biotechnology/",
       "feed_title": "Biotechnology News - Latest Research | Phys.org",
       "items_total": 30,
-      "items_in_window": 4
+      "items_in_window": 5
     },
     {
       "feed_url": "https://www.biologynews.net/rss.php",
@@ -276,13 +276,13 @@
     }
   ],
   "search_errors": [],
-  "paper_inserted_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004165",
-  "paper_replaced_url": "https://bioengineer.org/ct-based-ai-model-predicts-recurrence-after-colorectal-liver-surgery/",
+  "paper_inserted_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004168",
+  "paper_replaced_url": "https://www.statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company/?utm_campaign=rss",
   "selection_source_counts": {
     "European Biotechnology Magazine": 1,
+    "BIOENGINEER.ORG": 2,
     "Biotechnology News - Latest Research | Phys.org": 1,
-    "BIOENGINEER.ORG": 1,
-    "STAT Biotech news: Market-moving coverage of drug development": 1,
+    "STAT Biotech news: Market-moving coverage of drug development": 0,
     "PLOS Biology": 1
   },
   "selected_count": 5,
@@ -294,8 +294,18 @@
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 6.31,
-      "score": 18
+      "age_hours": 29.98,
+      "score": 16
+    },
+    {
+      "headline": "Review Finds Cordycepin\u2019s Clinical Benefits Remain Unproven",
+      "url": "https://bioengineer.org/review-finds-cordycepins-clinical-benefits-remain-unproven/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.17,
+      "score": 15
     },
     {
       "headline": "RNA delivery by specialized nanoparticles could be used to treat muscular dystrophy",
@@ -304,18 +314,38 @@
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 17.32,
-      "score": 15
+      "age_hours": 40.99,
+      "score": 14
     },
     {
-      "headline": "Lupus Review Finds Renal Benefits in Two B-Cell-Targeted Trials",
-      "url": "https://bioengineer.org/lupus-review-finds-renal-benefits-in-two-b-cell-targeted-trials/",
+      "headline": "Healthcare AI\u2019s Benefits Depend on Incentives, Infrastructure and Public Trust",
+      "url": "https://bioengineer.org/healthcare-ais-benefits-depend-on-incentives-infrastructure-and-public-trust/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.2,
+      "score": 13
+    },
+    {
+      "headline": "Review Finds OA Diet Studies Have Not Tested Cognitive Resilience",
+      "url": "https://bioengineer.org/review-finds-oa-diet-studies-have-not-tested-cognitive-resilience/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
       "age_hours": 0.43,
-      "score": 14
+      "score": 12
+    },
+    {
+      "headline": "STAT+: AbbVie licenses obesity drug from Chinese company",
+      "url": "https://www.statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company/?utm_campaign=rss",
+      "source": "STAT Biotech news: Market-moving coverage of drug development",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 21.21,
+      "score": 11
     },
     {
       "headline": "STAT+: FDA approves Gilead\u2019s multiple myeloma cell therapy Zenddmya",
@@ -324,58 +354,158 @@
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.97,
-      "score": 12
+      "age_hours": 24.64,
+      "score": 10
     },
     {
-      "headline": "CT-Based AI Model Predicts Recurrence After Colorectal Liver Surgery",
-      "url": "https://bioengineer.org/ct-based-ai-model-predicts-recurrence-after-colorectal-liver-surgery/",
+      "headline": "Layered Wetland Cuts Pollutants and Greenhouse Gas Fluxes in Lab Study",
+      "url": "https://bioengineer.org/layered-wetland-cuts-pollutants-and-greenhouse-gas-fluxes-in-lab-study/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.34,
-      "score": 11
+      "age_hours": 0.03,
+      "score": 10
     },
     {
-      "headline": "Did trial design trip up Novartis\u2019 Khondaya in 1L thrombocytopenia?",
-      "url": "https://www.biocentury.com/article/662137/did-trial-design-trip-up-novartis-khondaya-in-1l-thrombocytopenia?utm_source=bc_rss&utm_medium=rss",
+      "headline": "Study Detects Parental Mosaicism in Six of 135 Families",
+      "url": "https://bioengineer.org/study-detects-parental-mosaicism-in-six-of-135-families/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.05,
+      "score": 10
+    },
+    {
+      "headline": "In Cultured T. brucei, ISG75 Knockout Reduced Sensitivity to 1260",
+      "url": "https://bioengineer.org/in-cultured-t-brucei-isg75-knockout-reduced-sensitivity-to-1260/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.07,
+      "score": 10
+    },
+    {
+      "headline": "Hatay\u2019s Cooking Traditions Carry Knowledge Disrupted by Earthquake",
+      "url": "https://bioengineer.org/hatays-cooking-traditions-carry-knowledge-disrupted-by-earthquake/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.42,
+      "score": 10
+    },
+    {
+      "headline": "A Numerical Example Shows Missed Readings Lower a Normalized Score",
+      "url": "https://bioengineer.org/a-numerical-example-shows-missed-readings-lower-a-normalized-score/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.45,
+      "score": 10
+    },
+    {
+      "headline": "Six-Year-Old\u2019s Heart Pressures Were Lower After Valve-in-Valve",
+      "url": "https://bioengineer.org/six-year-olds-heart-pressures-were-lower-after-valve-in-valve/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.54,
+      "score": 10
+    },
+    {
+      "headline": "Stress Glucose Ratio Tracks Heart Injury After Bypass Surgery",
+      "url": "https://bioengineer.org/stress-glucose-ratio-tracks-heart-injury-after-bypass-surgery/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.29,
+      "score": 9
+    },
+    {
+      "headline": "Automated Model Distinguishes Defibrillator Shocks in Internal Testing",
+      "url": "https://bioengineer.org/automated-model-distinguishes-defibrillator-shocks-in-internal-testing/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.3,
+      "score": 9
+    },
+    {
+      "headline": "Two Measures Predicted Diaphragm Dysfunction After Lung Resection",
+      "url": "https://bioengineer.org/two-measures-predicted-diaphragm-dysfunction-after-lung-resection/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.39,
+      "score": 9
+    },
+    {
+      "headline": "Total Empty Sella Linked to Higher Metabolic Syndrome Odds",
+      "url": "https://bioengineer.org/total-empty-sella-linked-to-higher-metabolic-syndrome-odds/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.43,
+      "score": 9
+    },
+    {
+      "headline": "Bibliometric Review Maps a Decade of SCFA and Cardiovascular Research",
+      "url": "https://bioengineer.org/bibliometric-review-maps-a-decade-of-scfa-and-cardiovascular-research/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.54,
+      "score": 9
+    },
+    {
+      "headline": "Did trial design trip up Novartis\u2019 ianalumab in 1L thrombocytopenia?",
+      "url": "https://www.biocentury.com/article/662137/did-trial-design-trip-up-novartis-ianalumab-in-1l-thrombocytopenia?utm_source=bc_rss&utm_medium=rss",
       "source": "BioCentury",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 11.28,
-      "score": 10
-    },
-    {
-      "headline": "S100A11 Knockdown Slows Lung and Gastric Cancer Cells in Lab Tests",
-      "url": "https://bioengineer.org/s100a11-knockdown-slows-lung-and-gastric-cancer-cells-in-lab-tests/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.21,
-      "score": 9
-    },
-    {
-      "headline": "Benign Hysterectomy Study Finds Rare Vaginal Cuff Evisceration",
-      "url": "https://bioengineer.org/benign-hysterectomy-study-finds-rare-vaginal-cuff-evisceration/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.51,
-      "score": 9
-    },
-    {
-      "headline": "Veterinary Cartilage Review Finds Promise, but No Proven Durable Regeneration",
-      "url": "https://bioengineer.org/veterinary-cartilage-review-finds-promise-but-no-proven-durable-regeneration/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.51,
+      "age_hours": 34.95,
       "score": 8
+    },
+    {
+      "headline": "Study Identifies a Likely Sterile Triploid Christella Hybrid in China",
+      "url": "https://bioengineer.org/study-identifies-a-likely-sterile-triploid-christella-hybrid-in-china/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.02,
+      "score": 7
+    },
+    {
+      "headline": "Purslane-Derived Carbon Dots Improved Survival in a Worm Study",
+      "url": "https://bioengineer.org/purslane-derived-carbon-dots-improved-survival-in-a-worm-study/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.43,
+      "score": 7
+    },
+    {
+      "headline": "Conscious monitoring brings spontaneous blinking into voluntary motor control",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004168",
+      "source": "PLOS Biology",
+      "kind": "paper",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 22.99,
+      "score": 6
     },
     {
       "headline": "Transcriptome-wide profiling reveals rare pseudouridylation of mammalian microRNAs",
@@ -384,88 +514,38 @@
       "kind": "paper",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 23.32,
-      "score": 7
+      "age_hours": 46.99,
+      "score": 6
     },
     {
-      "headline": "Ona\u2019s CEO sees a future where ADCs replace chemo",
-      "url": "https://european-biotechnology.com/background/onas-ceo-sees-a-future-where-adcs-replace-chemo/",
-      "source": "European Biotechnology Magazine",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 30.3,
-      "score": 7
-    },
-    {
-      "headline": "A Porous Cavity Model Separates Flow Strength From Wall Heat Transfer",
-      "url": "https://bioengineer.org/a-porous-cavity-model-separates-flow-strength-from-wall-heat-transfer/",
+      "headline": "Audit Finds ACA Dermatology Access Barriers in Two States",
+      "url": "https://bioengineer.org/audit-finds-aca-dermatology-access-barriers-in-two-states/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.21,
-      "score": 7
+      "age_hours": 0.16,
+      "score": 6
     },
     {
-      "headline": "News Sentiment Improves Trade Network Vulnerability Predictions in Tests",
-      "url": "https://bioengineer.org/news-sentiment-improves-trade-network-vulnerability-predictions-in-tests/",
+      "headline": "Scientists turn ordinary gut bacteria into longevity boosters for fruit flies",
+      "url": "https://phys.org/news/2026-12-scientists-ordinary-gut-bacteria-longevity.html",
+      "source": "Biotechnology News - Latest Research | Phys.org",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 19.32,
+      "score": 6
+    },
+    {
+      "headline": "Mid-Pregnancy Calcium Use Linked With Fetal Growth in Chinese Cohort",
+      "url": "https://bioengineer.org/mid-pregnancy-calcium-use-linked-with-fetal-growth-in-chinese-cohort/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.28,
-      "score": 7
-    },
-    {
-      "headline": "Kabul Case-Control Study Links Five Factors With Infantile Colic",
-      "url": "https://bioengineer.org/kabul-case-control-study-links-five-factors-with-infantile-colic/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.3,
-      "score": 7
-    },
-    {
-      "headline": "Greener Phenolic Testing Can Cut Solvents, but Limits Remain",
-      "url": "https://bioengineer.org/greener-phenolic-testing-can-cut-solvents-but-limits-remain/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.48,
-      "score": 7
-    },
-    {
-      "headline": "Mung Bean Accessions Show Trait Diversity and Preliminary Chromosome Differences",
-      "url": "https://bioengineer.org/mung-bean-accessions-show-trait-diversity-and-preliminary-chromosome-differences/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.48,
-      "score": 7
-    },
-    {
-      "headline": "Study describes two new Phallales species and transfers one to Clathrus",
-      "url": "https://bioengineer.org/study-describes-two-new-phallales-species-and-transfers-one-to-clathrus/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.49,
-      "score": 7
-    },
-    {
-      "headline": "Genetic Data Improved CAD Model Discrimination in South Asians",
-      "url": "https://bioengineer.org/genetic-data-improved-cad-model-discrimination-in-south-asians/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.53,
-      "score": 7
+      "age_hours": 0.4,
+      "score": 5
     },
     {
       "headline": "Glowing bacteria pick out toxic impact of naphthenic acids in oil sands wastewater",
@@ -474,38 +554,8 @@
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 1.32,
-      "score": 7
-    },
-    {
-      "headline": "Plasma BRAF V600E Correlated With LCH Activity During Chemotherapy in Three Children",
-      "url": "https://bioengineer.org/plasma-braf-v600e-correlated-with-lch-activity-during-chemotherapy-in-three-children/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.24,
-      "score": 6
-    },
-    {
-      "headline": "Breast Cancer Marker Changes Were Linked to Outcomes After Chemotherapy",
-      "url": "https://bioengineer.org/breast-cancer-marker-changes-were-linked-to-outcomes-after-chemotherapy/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.41,
-      "score": 6
-    },
-    {
-      "headline": "Speeding FIH trials, next wave of big biotechs, frontier AI \u2014 a BioCentury podcast",
-      "url": "https://www.biocentury.com/article/662141/speeding-fih-trials-next-wave-of-big-biotechs-frontier-ai-a-biocentury-podcast?utm_source=bc_rss&utm_medium=rss",
-      "source": "BioCentury",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 11.13,
-      "score": 6
+      "age_hours": 24.99,
+      "score": 5
     },
     {
       "headline": "A glass capillary as a mini lab: Detecting biomarkers without complex specialized equipment",
@@ -514,8 +564,18 @@
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 13.32,
-      "score": 6
+      "age_hours": 36.99,
+      "score": 5
+    },
+    {
+      "headline": "Opinion: STAT+: Japan\u2019s risky experiment in regenerative medicine oversight is no model for the U.S.",
+      "url": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss",
+      "source": "STAT Biotech news: Market-moving coverage of drug development",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 3.49,
+      "score": 4
     },
     {
       "headline": "STAT+: FDA raises concerns about bias with Praxis trial",
@@ -524,87 +584,47 @@
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 22.47,
-      "score": 5
+      "age_hours": 46.14,
+      "score": 4
     },
     {
-      "headline": "What parts of the regenerative machinery do mammals already possess?",
-      "url": "https://www.biotechniques.com/cell-and-tissue-biology/what-parts-of-the-regenerative-machinery-do-mammals-already-possess/",
-      "source": "BioTechniques",
+      "headline": "Homocysteine Linked to Fatty Liver in Cross-Sectional Health Study",
+      "url": "https://bioengineer.org/homocysteine-linked-to-fatty-liver-in-cross-sectional-health-study/",
+      "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 26.95,
-      "score": 5
+      "age_hours": 0.43,
+      "score": 4
     },
     {
-      "headline": "Turning high-yield feedstock crops into domestic oil factories",
-      "url": "https://phys.org/news/2026-12-high-yield-feedstock-crops-domestic.html",
+      "headline": "U.S. Deaths Listing Cardiovascular and Alcohol Conditions More Than Doubled",
+      "url": "https://bioengineer.org/u-s-deaths-listing-cardiovascular-and-alcohol-conditions-more-than-doubled/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.54,
+      "score": 4
+    },
+    {
+      "headline": "Speeding FIH trials, next wave of big biotechs, frontier AI \u2014 a BioCentury podcast",
+      "url": "https://www.biocentury.com/article/662141/speeding-fih-trials-next-wave-of-big-biotechs-frontier-ai-a-biocentury-podcast?utm_source=bc_rss&utm_medium=rss",
+      "source": "BioCentury",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 34.81,
+      "score": 4
+    },
+    {
+      "headline": "How farming waste and fungi could help build habitats in outer space",
+      "url": "https://phys.org/news/2026-12-farming-fungi-habitats-outer-space.html",
       "source": "Biotechnology News - Latest Research | Phys.org",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 25.32,
-      "score": 5
-    },
-    {
-      "headline": "Saliva\u2019s Molecular Traits May Shape Oral Bacterial Strains, Review Finds",
-      "url": "https://bioengineer.org/salivas-molecular-traits-may-shape-oral-bacterial-strains-review-finds/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.12,
-      "score": 4
-    },
-    {
-      "headline": "NYC Model Projects Greatest Health Benefits for Net-Zero Fuel Oil Phaseout",
-      "url": "https://bioengineer.org/nyc-model-projects-greatest-health-benefits-for-net-zero-fuel-oil-phaseout/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.19,
-      "score": 4
-    },
-    {
-      "headline": "Bamboo Review Finds No Single Best Fiber Extraction Route",
-      "url": "https://bioengineer.org/bamboo-review-finds-no-single-best-fiber-extraction-route/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.3,
-      "score": 4
-    },
-    {
-      "headline": "Community Education Linked to Higher Cervical Screening Uptake in Ethiopia",
-      "url": "https://bioengineer.org/community-education-linked-to-higher-cervical-screening-uptake-in-ethiopia/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.33,
-      "score": 4
-    },
-    {
-      "headline": "Computational Vaccine Targets Spike Epitopes Shared by Three Coronaviruses",
-      "url": "https://bioengineer.org/computational-vaccine-targets-spike-epitopes-shared-by-three-coronaviruses/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.49,
-      "score": 4
-    },
-    {
-      "headline": "Eight-Week HIIT Program Linked to Better Kicking and Agility Scores",
-      "url": "https://bioengineer.org/eight-week-hiit-program-linked-to-better-kicking-and-agility-scores/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.55,
+      "age_hours": 16.66,
       "score": 4
     },
     {
@@ -614,8 +634,58 @@
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 19.68,
-      "score": 3
+      "age_hours": 43.35,
+      "score": 2
+    },
+    {
+      "headline": "Rafa\u00e8le Tordjman on Europe\u2019s biotech moment, how Jeito plans to deploy new \u20ac1B fund \u2014 on the BioCentury Show",
+      "url": "https://www.biocentury.com/article/662162/rafa-le-tordjman-on-europe-s-biotech-moment-how-jeito-plans-to-deploy-new-1b-fund-on-the-biocentury-show?utm_source=bc_rss&utm_medium=rss",
+      "source": "BioCentury",
+      "kind": "news",
+      "topical": false,
+      "low_value_notice": false,
+      "age_hours": 11.78,
+      "score": 2
+    },
+    {
+      "headline": "Record year for NewCos launching as U.S. Treasury weighs restrictions",
+      "url": "https://www.biocentury.com/article/662135/record-year-for-newcos-launching-as-u-s-treasury-weighs-restrictions?utm_source=bc_rss&utm_medium=rss",
+      "source": "BioCentury",
+      "kind": "news",
+      "topical": false,
+      "low_value_notice": false,
+      "age_hours": 11.86,
+      "score": 2
+    },
+    {
+      "headline": "Computational model of the brain finally gets a body",
+      "url": "https://www.biotechniques.com/computational-biology/computational-model-of-the-brain-finally-gets-a-body/",
+      "source": "BioTechniques",
+      "kind": "news",
+      "topical": false,
+      "low_value_notice": false,
+      "age_hours": 22.22,
+      "score": 1
+    },
+    {
+      "headline": "Correction: Resistance mutation supply modulates the benefit of CRISPR immunity against virulent phages in <i>Pseudomonas aeruginosa</i>",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004172",
+      "source": "PLOS Biology",
+      "kind": "paper",
+      "topical": true,
+      "low_value_notice": true,
+      "age_hours": 22.99,
+      "score": -10
+    },
+    {
+      "headline": "Correction: The RNA-binding protein RBM39 scaffolds an m<sup>6</sup>A-dependent RNA decay complex that destabilizes Tat transcripts and restricts HIV-1 reactivation",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004169",
+      "source": "PLOS Biology",
+      "kind": "paper",
+      "topical": true,
+      "low_value_notice": true,
+      "age_hours": 22.99,
+      "score": -11
     }
   ],
   "selected_items": [
@@ -626,8 +696,18 @@
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 6.31,
-      "score": 18
+      "age_hours": 29.98,
+      "score": 16
+    },
+    {
+      "headline": "Review Finds Cordycepin\u2019s Clinical Benefits Remain Unproven",
+      "url": "https://bioengineer.org/review-finds-cordycepins-clinical-benefits-remain-unproven/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.17,
+      "score": 15
     },
     {
       "headline": "RNA delivery by specialized nanoparticles could be used to treat muscular dystrophy",
@@ -636,38 +716,28 @@
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 17.32,
-      "score": 15
+      "age_hours": 40.99,
+      "score": 14
     },
     {
-      "headline": "Lupus Review Finds Renal Benefits in Two B-Cell-Targeted Trials",
-      "url": "https://bioengineer.org/lupus-review-finds-renal-benefits-in-two-b-cell-targeted-trials/",
+      "headline": "Healthcare AI\u2019s Benefits Depend on Incentives, Infrastructure and Public Trust",
+      "url": "https://bioengineer.org/healthcare-ais-benefits-depend-on-incentives-infrastructure-and-public-trust/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.43,
-      "score": 14
+      "age_hours": 0.2,
+      "score": 13
     },
     {
-      "headline": "STAT+: FDA approves Gilead\u2019s multiple myeloma cell therapy Zenddmya",
-      "url": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss",
-      "source": "STAT Biotech news: Market-moving coverage of drug development",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.97,
-      "score": 12
-    },
-    {
-      "headline": "Transcriptome-wide profiling reveals rare pseudouridylation of mammalian microRNAs",
-      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004165",
+      "headline": "Conscious monitoring brings spontaneous blinking into voluntary motor control",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004168",
       "source": "PLOS Biology",
       "kind": "paper",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 23.32,
-      "score": 7
+      "age_hours": 22.99,
+      "score": 6
     }
   ]
 }
