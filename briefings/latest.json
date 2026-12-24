@@ -1,57 +1,57 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "items": [
     {
       "id": "1",
-      "headline": "This is European Biotechnology 2026 Wrapped",
-      "preview": "European Biotechnology reflects on its 2026 achievements and insights.",
-      "article": "European Biotechnology has published 580 articles in 2026, a 97% increase from the previous year, totaling 361,852 words. The publication noted a significant rise in articles discussing financial aspects, with 274 headlines mentioning monetary figures.\n\nWhy this matters: This annual wrap-up highlights trends in the biotech industry and the publication's evolving focus, indicating a growing interest in financial discussions and company activities. The report also reveals insights into readership demographics, with a notable increase in readers from China, reflecting the global interest in European biotech developments.",
+      "headline": "Lab Study Links sRNA00203 Deletion to 600 Protein Changes in ST1894 Biofilms",
+      "preview": "A study reveals that deleting sRNA00203 in Acinetobacter baumannii ST1894 alters hundreds of proteins.",
+      "article": "A laboratory study of the clinical isolate Acinetobacter baumannii ST1894 found that deleting the regulatory small RNA sRNA00203 altered hundreds of genes and proteins in biofilm cells. The changes involved systems linked to bacterial surface attachment, secretion, membrane components, and iron acquisition.\nWhy this matters: The findings map broad molecular changes associated with loss of this RNA in one strain under laboratory conditions, providing a foundation for future antibiofilm research, although they do not establish therapeutic efficacy.\nThe study reports that among 3,765 genes identified, 816 met the criteria for significant change, with 600 proteins showing differential expression. The research highlights the complexity of post-transcriptional regulation and its implications for bacterial behavior in biofilms.",
       "sources": [
         {
-          "name": "European Biotechnology Magazine",
-          "url": "https://european-biotechnology.com/latest-news/2026-wrapped/",
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/lab-study-links-srna00203-deletion-to-600-protein-changes-in-st1894-biofilms/",
+          "type": "news",
+          "verified_date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "headline": "Two Leukemia Cell Lines Share Proteome Changes Under Ferroptotic Stress",
+      "preview": "A study finds similar protein changes in two leukemia cell lines under ferroptotic stress.",
+      "article": "Erastin treatment was associated with broad, directionally similar protein changes in extracellular vesicle-enriched fractions from two myeloid leukemia cell lines, U937 and HL60. The shared patterns included higher abundance of proteins linked to RNA processing and chromatin-related processes, alongside lower abundance of proteins associated with adhesion and transport.\nWhy this matters: The findings suggest that the proteomic response to ferroptotic stress may be conserved across different leukemia models, although the clinical relevance remains unestablished. The study highlights the need for further investigation into the specific pathways affected by ferroptosis.\nThe researchers quantified thousands of protein groups and found significant correlations in protein changes between the two cell lines, indicating a reproducible response to erastin treatment.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/two-leukemia-cell-lines-share-proteome-changes-under-ferroptotic-stress/",
+          "type": "news",
+          "verified_date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "headline": "STAT+: AbbVie licenses obesity drug from Chinese company",
+      "preview": "AbbVie has licensed an obesity drug from a Chinese biotech company, expanding its portfolio.",
+      "article": "AbbVie has entered into a licensing agreement for an obesity drug developed by a Chinese company, marking a significant addition to its pipeline. This move reflects the growing interest in obesity treatments within the pharmaceutical industry.\nWhy this matters: The licensing deal highlights the competitive landscape in obesity drug development and AbbVie's strategy to enhance its offerings in this therapeutic area. The collaboration may lead to new treatment options for patients struggling with obesity.",
+      "sources": [
+        {
+          "name": "STAT Biotech news: Market-moving coverage of drug development",
+          "url": "https://www.statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company/?utm_campaign=rss",
           "type": "news",
           "verified_date": "2026-12-22"
         }
       ]
     },
     {
-      "id": "2",
-      "headline": "Review Finds Cordycepin\u2019s Clinical Benefits Remain Unproven",
-      "preview": "A critical review highlights the lack of clinical efficacy data for cordycepin.",
-      "article": "A comprehensive review of 153 studies on cordycepin reveals that while it shows activity in laboratory settings, there is no clinical efficacy data for its purified form. The review emphasizes that reported concentrations in vitro are significantly higher than those found in vivo, raising questions about its effectiveness in humans.\n\nWhy this matters: This review underscores the need for more rigorous clinical studies to validate the therapeutic potential of cordycepin, as current evidence does not support its use as a proven treatment option.",
-      "sources": [
-        {
-          "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/review-finds-cordycepins-clinical-benefits-remain-unproven/",
-          "type": "news",
-          "verified_date": "2026-12-23"
-        }
-      ]
-    },
-    {
-      "id": "3",
-      "headline": "RNA delivery by specialized nanoparticles could be used to treat muscular dystrophy",
-      "preview": "MIT engineers develop nanoparticles for RNA delivery in muscular dystrophy treatment.",
-      "article": "Researchers at MIT have created lipid nanoparticles that effectively deliver mRNA to muscle fibers in a mouse model of Duchenne muscular dystrophy. This method showed significant improvements in muscle strength and function, particularly with a single injection of Cas9 mRNA.\n\nWhy this matters: This innovative approach could lead to more effective treatments for muscular dystrophy, potentially requiring fewer injections and offering long-term benefits, which is crucial for patients suffering from this debilitating condition.",
-      "sources": [
-        {
-          "name": "Biotechnology News - Latest Research | Phys.org",
-          "url": "https://phys.org/news/2026-12-rna-delivery-specialized-nanoparticles-muscular.html",
-          "type": "news",
-          "verified_date": "2026-12-21"
-        }
-      ]
-    },
-    {
       "id": "4",
-      "headline": "Healthcare AI\u2019s Benefits Depend on Incentives, Infrastructure and Public Trust",
-      "preview": "A new framework outlines conditions for successful AI integration in healthcare.",
-      "article": "A perspective article introduces the ACT-AI framework, emphasizing that the success of healthcare AI tools relies on various factors, including payment incentives, infrastructure, and public trust. The authors argue that technical performance alone is insufficient for improving patient health outcomes.\n\nWhy this matters: Understanding the broader context in which AI operates is essential for its successful implementation in healthcare, as it highlights the need for systemic changes alongside technological advancements.",
+      "headline": "AstraZeneca bets up to $440M on SpliSense\u2019s inhaled RNA therapy",
+      "preview": "AstraZeneca has secured rights to SpliSense's inhaled RNA therapy for respiratory diseases.",
+      "article": "AstraZeneca has secured exclusive worldwide rights to SpliSense\u2019s preclinical antisense oligonucleotide program for respiratory diseases in a deal worth up to $440 million. This program aims to deliver RNA therapies directly to the lungs, potentially offering advantages over systemic delivery methods.\nWhy this matters: The deal underscores AstraZeneca's commitment to advancing RNA-based therapies and expanding its respiratory portfolio. The inhaled approach could lead to more effective treatments with fewer side effects, although clinical testing is still needed to validate its efficacy.",
       "sources": [
         {
-          "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/healthcare-ais-benefits-depend-on-incentives-infrastructure-and-public-trust/",
+          "name": "European Biotechnology Magazine",
+          "url": "https://european-biotechnology.com/latest-news/astrazeneca-bets-up-to-440m-on-splisenses-inhaled-rna-therapy/",
           "type": "news",
           "verified_date": "2026-12-23"
         }
@@ -60,8 +60,8 @@
     {
       "id": "5",
       "headline": "Conscious monitoring brings spontaneous blinking into voluntary motor control",
-      "preview": "Study reveals how conscious monitoring alters spontaneous motor actions.",
-      "article": "Research demonstrates that conscious monitoring of spontaneous blinking can transform it into a voluntary action, with participants unable to blink spontaneously when focused on their blinks. This study highlights the role of awareness in motor control and suggests that conscious monitoring recruits voluntary-like control processes.\n\nWhy this matters: These findings could provide insights into the mechanisms of voluntary action and the potential for developing interventions for motor control disorders.",
+      "preview": "A study explores how conscious monitoring affects spontaneous blinking and motor control.",
+      "article": "This study examines whether conscious monitoring of spontaneous blinking alters its control, revealing that participants could not blink spontaneously when instructed to monitor their blinks. Instead, conscious blinks became indistinguishable from voluntary blinks, suggesting that awareness can recruit voluntary-like control processes.\nWhy this matters: The findings provide insights into the role of awareness in voluntary action and suggest that conscious monitoring can fundamentally change how automatic motor acts are executed. This research could have implications for understanding motor control and rehabilitation strategies.",
       "sources": [
         {
           "name": "PLOS Biology",
