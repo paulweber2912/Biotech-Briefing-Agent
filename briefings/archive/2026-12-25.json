@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "id": "1",
+      "headline": "TAPBP Editing Reduces T-Cell Responses to Stem Cell-Derived Heart Cells",
+      "preview": "A study shows that TAPBP gene editing can lower T-cell responses to heart cells derived from stem cells.",
+      "article": "In laboratory tests, deleting the TAPBP gene reduced several measures of cytotoxic T-cell responses to human induced pluripotent stem cell-derived cardiomyocytes, while the edited cells retained the cardiac features measured in the study.\nWhy this matters: The findings suggest a potential approach to lower immune recognition in allogeneic cell therapy, which could improve the safety and efficacy of stem cell-derived treatments for heart failure.\nThe team generated TAPBP-knockout cells using CRISPR-Cas9 in human induced pluripotent stem cells. The study focused on whether one gene edit could reduce a key route of immune recognition while preserving the properties of the engineered heart cells. The results indicate that TAPBP disruption lowered HLA class I expression and several cytotoxic T-cell response measures, while the measured natural killer cell responses remained limited.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/tapbp-editing-reduces-t-cell-responses-to-stem-cell-derived-heart-cells/",
+          "type": "news",
+          "verified_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "headline": "One Wenchang Chicken PGC Line Showed RNA Shifts After Long-Term Culture",
+      "preview": "A study reveals significant gene activity changes in long-term cultured chicken primordial germ cells.",
+      "article": "Long-term cultured chicken primordial germ cells that had lost their characteristic appearance also showed extensive changes in gene activity and microRNA levels. The researchers identified 6,451 differentially expressed genes and 609 microRNAs with changed expression.\nWhy this matters: Understanding these molecular changes can inform future studies on preserving germline characteristics in cultured cells, which is crucial for genetic modification and breeding applications.\nThe study highlights a coordinated molecular difference between cultured cell states and suggests that the observed changes could be linked to the loss of germline identity, although further research is needed to confirm these findings across other chicken PGC lines.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/one-wenchang-chicken-pgc-line-showed-rna-shifts-after-long-term-culture/",
+          "type": "news",
+          "verified_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "headline": "AstraZeneca bets up to $440M on SpliSense\u2019s inhaled RNA therapy",
+      "preview": "AstraZeneca has secured rights to SpliSense's preclinical RNA therapy for respiratory diseases.",
+      "article": "The British drugmaker has secured exclusive worldwide rights to the Israeli biotech's preclinical antisense oligonucleotide program for unspecified respiratory diseases in a deal worth up to $440 million.\nWhy this matters: RNA drugs can target the abnormal gene activity behind many lung diseases, and AstraZeneca aims to develop a therapy that directly delivers treatment to the lungs, potentially improving efficacy and reducing side effects.\nThe licensed program has yet to be tested in people, and while AstraZeneca has experience with RNA drugs, the clinical evidence for SpliSense\u2019s approach remains limited.",
+      "sources": [
+        {
+          "name": "European Biotechnology Magazine",
+          "url": "https://european-biotechnology.com/latest-news/astrazeneca-bets-up-to-440m-on-splisenses-inhaled-rna-therapy/",
+          "type": "news",
+          "verified_date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "headline": "STAT+: AstraZeneca licenses RNA therapy for respiratory diseases",
+      "preview": "AstraZeneca expands its respiratory drug pipeline by licensing a preclinical RNA therapy.",
+      "article": "AstraZeneca is licensing a preclinical RNA therapy from an Israeli biotech called SpliSense to enhance its respiratory drug offerings.\nWhy this matters: This move reflects AstraZeneca's commitment to advancing innovative therapies targeting respiratory diseases, potentially improving treatment options for patients.\nThe details of the therapy and its specific targets have not been disclosed, but it represents a strategic addition to AstraZeneca's existing portfolio.",
+      "sources": [
+        {
+          "name": "STAT Biotech news: Market-moving coverage of drug development",
+          "url": "https://www.statnews.com/2026/12/23/biotech-news-astrazeneca-licenses-rna-therapy-for-respiratory-diseases/?utm_campaign=rss",
+          "type": "news",
+          "verified_date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "headline": "An unlikely transformation: Turning plastic waste into food ingredients",
+      "preview": "MIT researchers engineered bacteria to convert plastic waste into edible nutrients.",
+      "article": "Engineered Acinetobacter baylyi converted dicarboxylic acids derived from plastic waste into riboflavin, beta-carotene, and bovine proteins, which were incorporated into prototype protein bars.\nWhy this matters: This innovative approach could address plastic waste while providing a sustainable source of nutrients for food production.\nThe researchers developed a two-stage process to break down plastics into consumable compounds, demonstrating the potential for microbial conversion of waste into valuable food ingredients, although safety reviews would be necessary before human consumption.",
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-plastic-food-ingredients.html",
+          "type": "news",
+          "verified_date": "2026-12-24"
+        }
+      ]
+    }
+  ]
+}
