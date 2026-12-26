@@ -1,71 +1,57 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "items": [
     {
       "id": "1",
-      "headline": "TAPBP Editing Reduces T-Cell Responses to Stem Cell-Derived Heart Cells",
-      "preview": "A study shows that TAPBP gene editing can lower T-cell responses to heart cells derived from stem cells.",
-      "article": "In laboratory tests, deleting the TAPBP gene reduced several measures of cytotoxic T-cell responses to human induced pluripotent stem cell-derived cardiomyocytes, while the edited cells retained the cardiac features measured in the study.\nWhy this matters: The findings suggest a potential approach to lower immune recognition in allogeneic cell therapy, which could improve the safety and efficacy of stem cell-derived treatments for heart failure.\nThe team generated TAPBP-knockout cells using CRISPR-Cas9 in human induced pluripotent stem cells. The study focused on whether one gene edit could reduce a key route of immune recognition while preserving the properties of the engineered heart cells. The results indicate that TAPBP disruption lowered HLA class I expression and several cytotoxic T-cell response measures, while the measured natural killer cell responses remained limited.",
+      "headline": "FDA Campaign Coincided With Brief Rise in Trial Results Submissions",
+      "preview": "A recent study found a temporary increase in trial results submissions during an FDA compliance campaign.",
+      "article": "First results submissions on ClinicalTrials.gov rose during the opening two weeks of a 2026 US Food and Drug Administration compliance campaign. The observed weekly submission hazard was 0.463%, compared with 0.215% predicted from the trend before the campaign.\nWhy this matters: This finding suggests a potential short-term impact of FDA communications on trial reporting, although causation cannot be established.\nThe analysis used a frozen database snapshot and could not assess whether the change lasted. The study highlights the complexities of measuring the effects of regulatory campaigns on clinical trial reporting behavior.",
       "sources": [
         {
           "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/tapbp-editing-reduces-t-cell-responses-to-stem-cell-derived-heart-cells/",
+          "url": "https://bioengineer.org/fda-campaign-coincided-with-brief-rise-in-trial-results-submissions/",
           "type": "news",
-          "verified_date": "2026-12-25"
+          "verified_date": "2026-12-26"
         }
       ]
     },
     {
       "id": "2",
-      "headline": "One Wenchang Chicken PGC Line Showed RNA Shifts After Long-Term Culture",
-      "preview": "A study reveals significant gene activity changes in long-term cultured chicken primordial germ cells.",
-      "article": "Long-term cultured chicken primordial germ cells that had lost their characteristic appearance also showed extensive changes in gene activity and microRNA levels. The researchers identified 6,451 differentially expressed genes and 609 microRNAs with changed expression.\nWhy this matters: Understanding these molecular changes can inform future studies on preserving germline characteristics in cultured cells, which is crucial for genetic modification and breeding applications.\nThe study highlights a coordinated molecular difference between cultured cell states and suggests that the observed changes could be linked to the loss of germline identity, although further research is needed to confirm these findings across other chicken PGC lines.",
+      "headline": "Digital Exercise Use Was Common, but Frequent Participation Was Less So",
+      "preview": "A survey of Chinese adults reveals high digital exercise participation but low frequency.",
+      "article": "A cross-sectional analysis found that while 92.6% of internet users reported exercising digitally, only 32.9% engaged frequently. The study highlights a disparity between general participation and consistent engagement in digital exercise.\nWhy this matters: Understanding these trends can inform public health strategies aimed at increasing physical activity through digital platforms.\nThe research indicates that higher self-reported digital capability is linked to both participation outcomes, although causation is not established.",
       "sources": [
         {
           "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/one-wenchang-chicken-pgc-line-showed-rna-shifts-after-long-term-culture/",
+          "url": "https://bioengineer.org/digital-exercise-use-was-common-but-frequent-participation-was-less-so/",
           "type": "news",
-          "verified_date": "2026-12-25"
+          "verified_date": "2026-12-26"
         }
       ]
     },
     {
       "id": "3",
-      "headline": "AstraZeneca bets up to $440M on SpliSense\u2019s inhaled RNA therapy",
-      "preview": "AstraZeneca has secured rights to SpliSense's preclinical RNA therapy for respiratory diseases.",
-      "article": "The British drugmaker has secured exclusive worldwide rights to the Israeli biotech's preclinical antisense oligonucleotide program for unspecified respiratory diseases in a deal worth up to $440 million.\nWhy this matters: RNA drugs can target the abnormal gene activity behind many lung diseases, and AstraZeneca aims to develop a therapy that directly delivers treatment to the lungs, potentially improving efficacy and reducing side effects.\nThe licensed program has yet to be tested in people, and while AstraZeneca has experience with RNA drugs, the clinical evidence for SpliSense\u2019s approach remains limited.",
+      "headline": "BioAge can\u2019t outrun ZEUS\u2019s impact on CV biomarker endpoints",
+      "preview": "BioAge's stock fell despite positive trial data, indicating investor concerns over cardiovascular trials.",
+      "article": "BioAge Labs Inc. reported positive data for its Phase II QUELL-CV study, which showed significant reductions in high-sensitivity C-reactive protein levels. However, the company's shares dropped more than 25% this week, suggesting a loss of investor confidence in cardiovascular trials.\nWhy this matters: The market reaction highlights the challenges companies face in meeting investor expectations, even with positive clinical outcomes.",
       "sources": [
         {
-          "name": "European Biotechnology Magazine",
-          "url": "https://european-biotechnology.com/latest-news/astrazeneca-bets-up-to-440m-on-splisenses-inhaled-rna-therapy/",
+          "name": "BioCentury",
+          "url": "https://www.biocentury.com/article/662175/bioage-can-t-outrun-zeus-s-impact-on-cv-biomarker-endpoints?utm_source=bc_rss&utm_medium=rss",
           "type": "news",
-          "verified_date": "2026-12-23"
+          "verified_date": "2026-12-24"
         }
       ]
     },
     {
       "id": "4",
-      "headline": "STAT+: AstraZeneca licenses RNA therapy for respiratory diseases",
-      "preview": "AstraZeneca expands its respiratory drug pipeline by licensing a preclinical RNA therapy.",
-      "article": "AstraZeneca is licensing a preclinical RNA therapy from an Israeli biotech called SpliSense to enhance its respiratory drug offerings.\nWhy this matters: This move reflects AstraZeneca's commitment to advancing innovative therapies targeting respiratory diseases, potentially improving treatment options for patients.\nThe details of the therapy and its specific targets have not been disclosed, but it represents a strategic addition to AstraZeneca's existing portfolio.",
+      "headline": "Three moves in 2026 that could broaden AI\u2019s reach in biopharma",
+      "preview": "Key initiatives from major companies aim to enhance AI's role in drug development.",
+      "article": "In 2026, significant moves by Anthropic, Nvidia, and AWS signal a growing integration of AI in biopharma. These initiatives aim to influence scientific hypotheses and improve decision-making in drug development.\nWhy this matters: The potential for AI to transform biopharmaceutical processes could lead to more efficient drug discovery and development, impacting the industry significantly.",
       "sources": [
         {
-          "name": "STAT Biotech news: Market-moving coverage of drug development",
-          "url": "https://www.statnews.com/2026/12/23/biotech-news-astrazeneca-licenses-rna-therapy-for-respiratory-diseases/?utm_campaign=rss",
-          "type": "news",
-          "verified_date": "2026-12-23"
-        }
-      ]
-    },
-    {
-      "id": "5",
-      "headline": "An unlikely transformation: Turning plastic waste into food ingredients",
-      "preview": "MIT researchers engineered bacteria to convert plastic waste into edible nutrients.",
-      "article": "Engineered Acinetobacter baylyi converted dicarboxylic acids derived from plastic waste into riboflavin, beta-carotene, and bovine proteins, which were incorporated into prototype protein bars.\nWhy this matters: This innovative approach could address plastic waste while providing a sustainable source of nutrients for food production.\nThe researchers developed a two-stage process to break down plastics into consumable compounds, demonstrating the potential for microbial conversion of waste into valuable food ingredients, although safety reviews would be necessary before human consumption.",
-      "sources": [
-        {
-          "name": "Phys.org",
-          "url": "https://phys.org/news/2026-12-plastic-food-ingredients.html",
+          "name": "BioCentury",
+          "url": "https://www.biocentury.com/article/662155/three-moves-in-2026-that-could-broaden-ai-s-reach-in-biopharma?utm_source=bc_rss&utm_medium=rss",
           "type": "news",
           "verified_date": "2026-12-24"
         }
