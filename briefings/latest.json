@@ -1,59 +1,31 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "items": [
     {
       "id": "1",
-      "headline": "FDA Campaign Coincided With Brief Rise in Trial Results Submissions",
-      "preview": "A recent study found a temporary increase in trial results submissions during an FDA compliance campaign.",
-      "article": "First results submissions on ClinicalTrials.gov rose during the opening two weeks of a 2026 US Food and Drug Administration compliance campaign. The observed weekly submission hazard was 0.463%, compared with 0.215% predicted from the trend before the campaign.\nWhy this matters: This finding suggests a potential short-term impact of FDA communications on trial reporting, although causation cannot be established.\nThe analysis used a frozen database snapshot and could not assess whether the change lasted. The study highlights the complexities of measuring the effects of regulatory campaigns on clinical trial reporting behavior.",
+      "headline": "Glioblastoma Review Maps Immune Niches Across Shifting Tumor Cell States",
+      "preview": "A review discusses the dynamic immune environment in glioblastoma and its implications for treatment.",
+      "article": "A 2026 review in Frontiers in Oncology brings together evidence that glioblastoma\u2019s immune environment varies with the developmental programs expressed by tumor cells and the niches they occupy.\nWhy this matters: Understanding the interplay between tumor cell states and immune ecology is crucial for improving treatment responses in glioblastoma.\nThe review synthesizes findings from single-cell and spatial studies alongside preclinical and clinical immunotherapy research, emphasizing that many reported state\u2013immune links remain associations rather than demonstrated causal mechanisms. It highlights the need for a comprehensive approach to studying immunotherapy in relation to tumor state, location, and immune context.",
       "sources": [
         {
           "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/fda-campaign-coincided-with-brief-rise-in-trial-results-submissions/",
+          "url": "https://bioengineer.org/glioblastoma-review-maps-immune-niches-across-shifting-tumor-cell-states/",
           "type": "news",
-          "verified_date": "2026-12-26"
+          "verified_date": "2026-12-27"
         }
       ]
     },
     {
       "id": "2",
-      "headline": "Digital Exercise Use Was Common, but Frequent Participation Was Less So",
-      "preview": "A survey of Chinese adults reveals high digital exercise participation but low frequency.",
-      "article": "A cross-sectional analysis found that while 92.6% of internet users reported exercising digitally, only 32.9% engaged frequently. The study highlights a disparity between general participation and consistent engagement in digital exercise.\nWhy this matters: Understanding these trends can inform public health strategies aimed at increasing physical activity through digital platforms.\nThe research indicates that higher self-reported digital capability is linked to both participation outcomes, although causation is not established.",
+      "headline": "DTX401 Phase 3 Study Tracks Dietary Shifts in GSDIa",
+      "preview": "A phase 3 study reports dietary changes in GSDIa patients post-DTX401 treatment.",
+      "article": "After treatment with DTX401, participants in a phase 3 study of glycogen storage disease type Ia (GSDIa) moved toward diets less dependent on cornstarch, while researchers observed that nutrition and glucose patterns still required close, individualized management.\nWhy this matters: The findings highlight the complexities of dietary management after gene therapy in GSDIa, emphasizing the need for tailored nutritional strategies.\nThe report describes challenges during the transition after treatment, noting that reducing cornstarch without adjusting other food intake can destabilize glucose and metabolic measures. It underscores the importance of individualized monitoring and adjustments in dietary composition to maintain metabolic control.",
       "sources": [
         {
           "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/digital-exercise-use-was-common-but-frequent-participation-was-less-so/",
+          "url": "https://bioengineer.org/dtx401-phase-3-study-tracks-dietary-shifts-in-gsdia/",
           "type": "news",
-          "verified_date": "2026-12-26"
-        }
-      ]
-    },
-    {
-      "id": "3",
-      "headline": "BioAge can\u2019t outrun ZEUS\u2019s impact on CV biomarker endpoints",
-      "preview": "BioAge's stock fell despite positive trial data, indicating investor concerns over cardiovascular trials.",
-      "article": "BioAge Labs Inc. reported positive data for its Phase II QUELL-CV study, which showed significant reductions in high-sensitivity C-reactive protein levels. However, the company's shares dropped more than 25% this week, suggesting a loss of investor confidence in cardiovascular trials.\nWhy this matters: The market reaction highlights the challenges companies face in meeting investor expectations, even with positive clinical outcomes.",
-      "sources": [
-        {
-          "name": "BioCentury",
-          "url": "https://www.biocentury.com/article/662175/bioage-can-t-outrun-zeus-s-impact-on-cv-biomarker-endpoints?utm_source=bc_rss&utm_medium=rss",
-          "type": "news",
-          "verified_date": "2026-12-24"
-        }
-      ]
-    },
-    {
-      "id": "4",
-      "headline": "Three moves in 2026 that could broaden AI\u2019s reach in biopharma",
-      "preview": "Key initiatives from major companies aim to enhance AI's role in drug development.",
-      "article": "In 2026, significant moves by Anthropic, Nvidia, and AWS signal a growing integration of AI in biopharma. These initiatives aim to influence scientific hypotheses and improve decision-making in drug development.\nWhy this matters: The potential for AI to transform biopharmaceutical processes could lead to more efficient drug discovery and development, impacting the industry significantly.",
-      "sources": [
-        {
-          "name": "BioCentury",
-          "url": "https://www.biocentury.com/article/662155/three-moves-in-2026-that-could-broaden-ai-s-reach-in-biopharma?utm_source=bc_rss&utm_medium=rss",
-          "type": "news",
-          "verified_date": "2026-12-24"
+          "verified_date": "2026-12-27"
         }
       ]
     }

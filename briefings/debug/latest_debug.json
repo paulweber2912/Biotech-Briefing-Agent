@@ -1,17 +1,16 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "window_hours": 48,
   "max_items": 5,
   "max_per_source": 2,
   "require_at_least_one_paper": true,
-  "rss_items_collected": 34,
+  "rss_items_collected": 32,
   "search_items_collected": 0,
-  "deduped_candidates": 34,
-  "fetched_ok": 22,
+  "deduped_candidates": 32,
+  "fetched_ok": 20,
   "fetched_dropped": 12,
   "drop_reasons": {
-    "fetch_failed": 10,
-    "text_too_short_or_teaser": 2
+    "fetch_failed": 12
   },
   "paper_guarantee_applied": false,
   "rss_feeds_count": 43,
@@ -109,8 +108,8 @@
     {
       "feed_url": "https://www.tctjournal.org/current.rss?code=ybmt-site",
       "feed_title": "Transplantation and Cellular Therapy, Official Publication of the American Society for Transplantation and Cellular Therapy",
-      "items_total": 226,
-      "items_in_window": 10
+      "items_total": 230,
+      "items_in_window": 12
     },
     {
       "feed_url": "https://www.stemcellsciencenews.com/feed/",
@@ -218,7 +217,7 @@
       "feed_url": "https://biocentury.com/rss/BioCentury",
       "feed_title": "BioCentury",
       "items_total": 50,
-      "items_in_window": 4
+      "items_in_window": 0
     },
     {
       "feed_url": "https://biotechniques.com/feed",
@@ -277,272 +276,231 @@
   ],
   "search_errors": [],
   "selection_source_counts": {
-    "BIOENGINEER.ORG": 2,
-    "BioCentury": 2
+    "BIOENGINEER.ORG": 2
   },
-  "selected_count": 4,
+  "selected_count": 2,
   "scored_preview_top50": [
     {
-      "headline": "FDA Campaign Coincided With Brief Rise in Trial Results Submissions",
-      "url": "https://bioengineer.org/fda-campaign-coincided-with-brief-rise-in-trial-results-submissions/",
+      "headline": "Glioblastoma Review Maps Immune Niches Across Shifting Tumor Cell States",
+      "url": "https://bioengineer.org/glioblastoma-review-maps-immune-niches-across-shifting-tumor-cell-states/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.45,
-      "score": 14
+      "age_hours": 2.38,
+      "score": 26
     },
     {
-      "headline": "Digital Exercise Use Was Common, but Frequent Participation Was Less So",
-      "url": "https://bioengineer.org/digital-exercise-use-was-common-but-frequent-participation-was-less-so/",
+      "headline": "DTX401 Phase 3 Study Tracks Dietary Shifts in GSDIa",
+      "url": "https://bioengineer.org/dtx401-phase-3-study-tracks-dietary-shifts-in-gsdia/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.22,
-      "score": 10
+      "age_hours": 7.12,
+      "score": 20
     },
     {
-      "headline": "Somalia Opinion Calls for Conditional Health Funding Transition",
-      "url": "https://bioengineer.org/somalia-opinion-calls-for-conditional-health-funding-transition/",
+      "headline": "Review Maps How Hydrogels and 3D Printing Could Shape Cartilage Repair",
+      "url": "https://bioengineer.org/review-maps-how-hydrogels-and-3d-printing-could-shape-cartilage-repair/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.43,
-      "score": 10
+      "age_hours": 2.91,
+      "score": 15
     },
     {
-      "headline": "Esports Review Finds Activity Estimates Depend on Measurement Rules",
-      "url": "https://bioengineer.org/esports-review-finds-activity-estimates-depend-on-measurement-rules/",
+      "headline": "Clinical Prompting Framework Organizes Five Layers, but Safety Remains Untested",
+      "url": "https://bioengineer.org/clinical-prompting-framework-organizes-five-layers-but-safety-remains-untested/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.43,
-      "score": 10
+      "age_hours": 1.84,
+      "score": 12
     },
     {
-      "headline": "Medical-device imports track national income, but not patient access",
-      "url": "https://bioengineer.org/medical-device-imports-track-national-income-but-not-patient-access/",
+      "headline": "Editorial Surveys Nine Articles on Epigenetic Marks in Disease and Drugs",
+      "url": "https://bioengineer.org/editorial-surveys-nine-articles-on-epigenetic-marks-in-disease-and-drugs/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.4,
-      "score": 9
+      "age_hours": 3.39,
+      "score": 12
     },
     {
-      "headline": "Emergency Admission Score Reaches 0.88 AUC, With Triage Caveat",
-      "url": "https://bioengineer.org/emergency-admission-score-reaches-0-88-auc-with-triage-caveat/",
+      "headline": "Fatostatin Sensitized Resistant Ovarian Cancer Cells to Paclitaxel in Lab Models",
+      "url": "https://bioengineer.org/fatostatin-sensitized-resistant-ovarian-cancer-cells-to-paclitaxel-in-lab-models/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.41,
-      "score": 9
+      "age_hours": 5.28,
+      "score": 12
     },
     {
-      "headline": "Online Wildfire Discourse in South Korea Centered on News and Suffering",
-      "url": "https://bioengineer.org/online-wildfire-discourse-in-south-korea-centered-on-news-and-suffering/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.07,
-      "score": 7
-    },
-    {
-      "headline": "Egyptian Soil Streptomyces Shows Lab Antimicrobial and Cancer-Cell Activity",
-      "url": "https://bioengineer.org/egyptian-soil-streptomyces-shows-lab-antimicrobial-and-cancer-cell-activity/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.33,
-      "score": 7
-    },
-    {
-      "headline": "Older Hospitalized People With HIV Had More Multimorbidity in Chongqing",
-      "url": "https://bioengineer.org/older-hospitalized-people-with-hiv-had-more-multimorbidity-in-chongqing/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.41,
-      "score": 7
-    },
-    {
-      "headline": "Review Finds Uneven Melanoma Prevention Knowledge and Diagnostic Skills in Medical Students",
-      "url": "https://bioengineer.org/review-finds-uneven-melanoma-prevention-knowledge-and-diagnostic-skills-in-medical-students/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.41,
-      "score": 7
-    },
-    {
-      "headline": "Survey Finds CGA Training Gaps Among Nurses at Five China Facilities",
-      "url": "https://bioengineer.org/survey-finds-cga-training-gaps-among-nurses-at-five-china-facilities/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.42,
-      "score": 7
-    },
-    {
-      "headline": "Peruvian Survey Finds Lower Medicine Spending Among Indigenous-Language Adults",
-      "url": "https://bioengineer.org/peruvian-survey-finds-lower-medicine-spending-among-indigenous-language-adults/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.42,
-      "score": 7
-    },
-    {
-      "headline": "Saudi Arabia\u2019s injury counts rose, but rates held steady in 2024\u20132025",
-      "url": "https://bioengineer.org/saudi-arabias-injury-counts-rose-but-rates-held-steady-in-2024-2025/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.42,
-      "score": 7
-    },
-    {
-      "headline": "Ocular Hypertension Followed Silicone-Oil Vitrectomy in 60% of Patients With High Myopia and Retinal Detachment",
-      "url": "https://bioengineer.org/ocular-hypertension-followed-silicone-oil-vitrectomy-in-60-of-patients-with-high-myopia-and-retinal-detachment/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.22,
-      "score": 6
-    },
-    {
-      "headline": "Mpox Patient Journeys Reveal Gaps in Care, Support and Information",
-      "url": "https://bioengineer.org/mpox-patient-journeys-reveal-gaps-in-care-support-and-information/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.43,
-      "score": 6
-    },
-    {
-      "headline": "Review Finds Mixed Evidence for Hypertension Care in Marginalized Groups",
-      "url": "https://bioengineer.org/review-finds-mixed-evidence-for-hypertension-care-in-marginalized-groups/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.43,
-      "score": 6
-    },
-    {
-      "headline": "Chinese Medical Undergraduates Show Gaps in Hepatitis B Knowledge and Prevention",
-      "url": "https://bioengineer.org/chinese-medical-undergraduates-show-gaps-in-hepatitis-b-knowledge-and-prevention/",
+      "headline": "Milk Allergy Review Maps Immediate and Delayed Childhood Symptoms",
+      "url": "https://bioengineer.org/milk-allergy-review-maps-immediate-and-delayed-childhood-symptoms/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
       "age_hours": 0.16,
-      "score": 4
+      "score": 11
     },
     {
-      "headline": "Lifestyle and Sleep Patterns Track Cognitive Frailty in Older Chinese Adults",
-      "url": "https://bioengineer.org/lifestyle-and-sleep-patterns-track-cognitive-frailty-in-older-chinese-adults/",
+      "headline": "Nine Adolescents in One Care Home Described Interest in Science",
+      "url": "https://bioengineer.org/nine-adolescents-in-one-care-home-described-interest-in-science/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.4,
-      "score": 4
+      "age_hours": 3.52,
+      "score": 10
     },
     {
-      "headline": "Adults Describe Barriers to School Food Allergy Management in Deyang",
-      "url": "https://bioengineer.org/adults-describe-barriers-to-school-food-allergy-management-in-deyang/",
+      "headline": "Postpartum Exercise Raises Breast Milk Vesicles in a Small Study",
+      "url": "https://bioengineer.org/postpartum-exercise-raises-breast-milk-vesicles-in-a-small-study/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.41,
-      "score": 4
+      "age_hours": 5.28,
+      "score": 10
     },
     {
-      "headline": "BioAge can\u2019t outrun ZEUS\u2019s impact on CV biomarker endpoints",
-      "url": "https://www.biocentury.com/article/662175/bioage-can-t-outrun-zeus-s-impact-on-cv-biomarker-endpoints?utm_source=bc_rss&utm_medium=rss",
-      "source": "BioCentury",
+      "headline": "Metastatic Pancreatic Tumors Show Distinct Genomic and Immune States",
+      "url": "https://bioengineer.org/metastatic-pancreatic-tumors-show-distinct-genomic-and-immune-states/",
+      "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 38.56,
+      "age_hours": 4.75,
+      "score": 9
+    },
+    {
+      "headline": "Two-Hospital Observational Program Recorded Under 10% of Enrollees Lost to Follow-Up",
+      "url": "https://bioengineer.org/two-hospital-observational-program-recorded-under-10-of-enrollees-lost-to-follow-up/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 5.28,
+      "score": 9
+    },
+    {
+      "headline": "Five Okinawa Cases Show Diverse Responses to PTPS Therapy",
+      "url": "https://bioengineer.org/five-okinawa-cases-show-diverse-responses-to-ptps-therapy/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 7.13,
+      "score": 9
+    },
+    {
+      "headline": "Central Adiposity and Inflammation Track Lower Bone Mass in One Cohort",
+      "url": "https://bioengineer.org/central-adiposity-and-inflammation-track-lower-bone-mass-in-one-cohort/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.15,
+      "score": 7
+    },
+    {
+      "headline": "School dropout partly links adolescent diagnoses to adult disadvantages",
+      "url": "https://bioengineer.org/school-dropout-partly-links-adolescent-diagnoses-to-adult-disadvantages/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 5.31,
+      "score": 7
+    },
+    {
+      "headline": "EAT-Lancet Diet Score Linked to Lower Stroke Risk in European Cohort",
+      "url": "https://bioengineer.org/eat-lancet-diet-score-linked-to-lower-stroke-risk-in-european-cohort/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 5.95,
+      "score": 7
+    },
+    {
+      "headline": "Study Finds Adjusted Short-Term Mortality Gap Among Upper Austrian Cancer Patients",
+      "url": "https://bioengineer.org/study-finds-adjusted-short-term-mortality-gap-among-upper-austrian-cancer-patients/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 3.52,
+      "score": 6
+    },
+    {
+      "headline": "Focus groups identify eight service barriers in English-speaking African countries",
+      "url": "https://bioengineer.org/focus-groups-identify-eight-service-barriers-in-english-speaking-african-countries/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 4.6,
+      "score": 6
+    },
+    {
+      "headline": "Post-hoc AI Dual-Stain Analysis Matched Manual CIN3+ Sensitivity in Danish Cohort",
+      "url": "https://bioengineer.org/post-hoc-ai-dual-stain-analysis-matched-manual-cin3-sensitivity-in-danish-cohort/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.39,
+      "score": 5
+    },
+    {
+      "headline": "Primary Infertility Linked to Polygyny and Lower Mobility in Indian Survey",
+      "url": "https://bioengineer.org/primary-infertility-linked-to-polygyny-and-lower-mobility-in-indian-survey/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 3.14,
       "score": 4
     },
     {
-      "headline": "County Boundaries Mark a Shift in Rural Parents\u2019 Well-Being Associations",
-      "url": "https://bioengineer.org/county-boundaries-mark-a-shift-in-rural-parents-well-being-associations/",
+      "headline": "Wildfire Smoke Risks Vary Across Populations, but Evidence Remains Uneven",
+      "url": "https://bioengineer.org/wildfire-smoke-risks-vary-across-populations-but-evidence-remains-uneven/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
-      "topical": false,
+      "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.04,
-      "score": 2
-    },
-    {
-      "headline": "Three moves in 2026 that could broaden AI\u2019s reach in biopharma",
-      "url": "https://www.biocentury.com/article/662155/three-moves-in-2026-that-could-broaden-ai-s-reach-in-biopharma?utm_source=bc_rss&utm_medium=rss",
-      "source": "BioCentury",
-      "kind": "news",
-      "topical": false,
-      "low_value_notice": false,
-      "age_hours": 38.77,
-      "score": 0
+      "age_hours": 5.89,
+      "score": 4
     }
   ],
   "selected_items": [
     {
-      "headline": "FDA Campaign Coincided With Brief Rise in Trial Results Submissions",
-      "url": "https://bioengineer.org/fda-campaign-coincided-with-brief-rise-in-trial-results-submissions/",
+      "headline": "Glioblastoma Review Maps Immune Niches Across Shifting Tumor Cell States",
+      "url": "https://bioengineer.org/glioblastoma-review-maps-immune-niches-across-shifting-tumor-cell-states/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.45,
-      "score": 14
+      "age_hours": 2.38,
+      "score": 26
     },
     {
-      "headline": "Digital Exercise Use Was Common, but Frequent Participation Was Less So",
-      "url": "https://bioengineer.org/digital-exercise-use-was-common-but-frequent-participation-was-less-so/",
+      "headline": "DTX401 Phase 3 Study Tracks Dietary Shifts in GSDIa",
+      "url": "https://bioengineer.org/dtx401-phase-3-study-tracks-dietary-shifts-in-gsdia/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.22,
-      "score": 10
-    },
-    {
-      "headline": "BioAge can\u2019t outrun ZEUS\u2019s impact on CV biomarker endpoints",
-      "url": "https://www.biocentury.com/article/662175/bioage-can-t-outrun-zeus-s-impact-on-cv-biomarker-endpoints?utm_source=bc_rss&utm_medium=rss",
-      "source": "BioCentury",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 38.56,
-      "score": 4
-    },
-    {
-      "headline": "Three moves in 2026 that could broaden AI\u2019s reach in biopharma",
-      "url": "https://www.biocentury.com/article/662155/three-moves-in-2026-that-could-broaden-ai-s-reach-in-biopharma?utm_source=bc_rss&utm_medium=rss",
-      "source": "BioCentury",
-      "kind": "news",
-      "topical": false,
-      "low_value_notice": false,
-      "age_hours": 38.77,
-      "score": 0
+      "age_hours": 7.12,
+      "score": 20
     }
   ]
 }

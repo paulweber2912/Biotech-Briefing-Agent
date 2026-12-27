@@ -1,0 +1,506 @@
+{
+  "date": "2026-12-27",
+  "window_hours": 48,
+  "max_items": 5,
+  "max_per_source": 2,
+  "require_at_least_one_paper": true,
+  "rss_items_collected": 32,
+  "search_items_collected": 0,
+  "deduped_candidates": 32,
+  "fetched_ok": 20,
+  "fetched_dropped": 12,
+  "drop_reasons": {
+    "fetch_failed": 12
+  },
+  "paper_guarantee_applied": false,
+  "rss_feeds_count": 43,
+  "rss_per_feed": [
+    {
+      "feed_url": "https://www.nature.com/subjects/biotechnology.rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.nature.com/subjects/gene-therapy.rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.nature.com/subjects/cell-therapies.rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.nature.com/subjects/cancer-therapy.rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.nature.com/nm.rss.xml",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.science.org/rss/news_current.xml",
+      "feed_title": "Latest News from Science Magazine",
+      "items_total": 10,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.cell.com/cell/current.rss?code=cell-site",
+      "feed_title": "Cell",
+      "items_total": 30,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.cell.com/cell/inpress.rss?code=cell-site",
+      "feed_title": "Cell",
+      "items_total": 52,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.cell.com/immunity/current.rss?code=cell-site",
+      "feed_title": "Immunity",
+      "items_total": 20,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.cell.com/cancer-cell/current.rss?code=cell-site",
+      "feed_title": "Cancer Cell",
+      "items_total": 11,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.cell.com/rssfeed/molecular-therapy-family",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://rupress.org/rss/site_1000001.xml",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://journals.plos.org/plosbiology/feed/atom",
+      "feed_title": "PLOS Biology",
+      "items_total": 30,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.biorxiv.org/rss/latest.xml",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://connect.biorxiv.org/medrxiv/rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.tctjournal.org/current.rss?code=ybmt-site",
+      "feed_title": "Transplantation and Cellular Therapy, Official Publication of the American Society for Transplantation and Cellular Therapy",
+      "items_total": 230,
+      "items_in_window": 12
+    },
+    {
+      "feed_url": "https://www.stemcellsciencenews.com/feed/",
+      "feed_title": "Science News",
+      "items_total": 11,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://globalstemcelltherapy.com/blog/feed/",
+      "feed_title": "Blog \u2013 Global Stem Cell Therapy",
+      "items_total": 12,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.fiercebiotech.com/rss/biotech",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.biopharmadive.com/feeds/news/",
+      "feed_title": "BioPharma Dive - Latest News",
+      "items_total": 10,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://endpts.com/feed/",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.statnews.com/category/biotech/feed/",
+      "feed_title": "STAT Biotech news: Market-moving coverage of drug development",
+      "items_total": 20,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://feeds.feedburner.com/GenGengNews",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "http://rss.biospace.com/news.rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://bio.news/feed",
+      "feed_title": "Bio.News",
+      "items_total": 10,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://labiotech.eu/feed",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://european-biotechnology.com/feed",
+      "feed_title": "European Biotechnology Magazine",
+      "items_total": 10,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://bioengineer.org/feed",
+      "feed_title": "BIOENGINEER.ORG",
+      "items_total": 20,
+      "items_in_window": 20
+    },
+    {
+      "feed_url": "https://biotechexpressmag.com/feed",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://biotecnika.org/category/biotech/rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://lifescivc.com/feed",
+      "feed_title": "LifeSciVC",
+      "items_total": 20,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://decodingbio.substack.com/feed",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://sarahconstantin.substack.com/feed",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://biocentury.com/rss/BioCentury",
+      "feed_title": "BioCentury",
+      "items_total": 50,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://biotechniques.com/feed",
+      "feed_title": "BioTechniques",
+      "items_total": 10,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.ema.europa.eu/en/news-events/rss-feeds?feed=press-releases",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.fda.gov/about-fda/what-we-do/rss-feeds",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://clinicaltrials.gov/ct2/rss/news.xml",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.vfa.de/vfa.rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.bvmed.de/rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.sciencedaily.com/rss/feeds/biotechnology_and_bioengineering.xml",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://phys.org/rss-feed/biology-news/biotechnology/",
+      "feed_title": "Biotechnology News - Latest Research | Phys.org",
+      "items_total": 30,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.biologynews.net/rss.php",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    }
+  ],
+  "search_errors": [],
+  "selection_source_counts": {
+    "BIOENGINEER.ORG": 2
+  },
+  "selected_count": 2,
+  "scored_preview_top50": [
+    {
+      "headline": "Glioblastoma Review Maps Immune Niches Across Shifting Tumor Cell States",
+      "url": "https://bioengineer.org/glioblastoma-review-maps-immune-niches-across-shifting-tumor-cell-states/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 2.38,
+      "score": 26
+    },
+    {
+      "headline": "DTX401 Phase 3 Study Tracks Dietary Shifts in GSDIa",
+      "url": "https://bioengineer.org/dtx401-phase-3-study-tracks-dietary-shifts-in-gsdia/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 7.12,
+      "score": 20
+    },
+    {
+      "headline": "Review Maps How Hydrogels and 3D Printing Could Shape Cartilage Repair",
+      "url": "https://bioengineer.org/review-maps-how-hydrogels-and-3d-printing-could-shape-cartilage-repair/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 2.91,
+      "score": 15
+    },
+    {
+      "headline": "Clinical Prompting Framework Organizes Five Layers, but Safety Remains Untested",
+      "url": "https://bioengineer.org/clinical-prompting-framework-organizes-five-layers-but-safety-remains-untested/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 1.84,
+      "score": 12
+    },
+    {
+      "headline": "Editorial Surveys Nine Articles on Epigenetic Marks in Disease and Drugs",
+      "url": "https://bioengineer.org/editorial-surveys-nine-articles-on-epigenetic-marks-in-disease-and-drugs/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 3.39,
+      "score": 12
+    },
+    {
+      "headline": "Fatostatin Sensitized Resistant Ovarian Cancer Cells to Paclitaxel in Lab Models",
+      "url": "https://bioengineer.org/fatostatin-sensitized-resistant-ovarian-cancer-cells-to-paclitaxel-in-lab-models/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 5.28,
+      "score": 12
+    },
+    {
+      "headline": "Milk Allergy Review Maps Immediate and Delayed Childhood Symptoms",
+      "url": "https://bioengineer.org/milk-allergy-review-maps-immediate-and-delayed-childhood-symptoms/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.16,
+      "score": 11
+    },
+    {
+      "headline": "Nine Adolescents in One Care Home Described Interest in Science",
+      "url": "https://bioengineer.org/nine-adolescents-in-one-care-home-described-interest-in-science/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 3.52,
+      "score": 10
+    },
+    {
+      "headline": "Postpartum Exercise Raises Breast Milk Vesicles in a Small Study",
+      "url": "https://bioengineer.org/postpartum-exercise-raises-breast-milk-vesicles-in-a-small-study/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 5.28,
+      "score": 10
+    },
+    {
+      "headline": "Metastatic Pancreatic Tumors Show Distinct Genomic and Immune States",
+      "url": "https://bioengineer.org/metastatic-pancreatic-tumors-show-distinct-genomic-and-immune-states/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 4.75,
+      "score": 9
+    },
+    {
+      "headline": "Two-Hospital Observational Program Recorded Under 10% of Enrollees Lost to Follow-Up",
+      "url": "https://bioengineer.org/two-hospital-observational-program-recorded-under-10-of-enrollees-lost-to-follow-up/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 5.28,
+      "score": 9
+    },
+    {
+      "headline": "Five Okinawa Cases Show Diverse Responses to PTPS Therapy",
+      "url": "https://bioengineer.org/five-okinawa-cases-show-diverse-responses-to-ptps-therapy/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 7.13,
+      "score": 9
+    },
+    {
+      "headline": "Central Adiposity and Inflammation Track Lower Bone Mass in One Cohort",
+      "url": "https://bioengineer.org/central-adiposity-and-inflammation-track-lower-bone-mass-in-one-cohort/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.15,
+      "score": 7
+    },
+    {
+      "headline": "School dropout partly links adolescent diagnoses to adult disadvantages",
+      "url": "https://bioengineer.org/school-dropout-partly-links-adolescent-diagnoses-to-adult-disadvantages/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 5.31,
+      "score": 7
+    },
+    {
+      "headline": "EAT-Lancet Diet Score Linked to Lower Stroke Risk in European Cohort",
+      "url": "https://bioengineer.org/eat-lancet-diet-score-linked-to-lower-stroke-risk-in-european-cohort/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 5.95,
+      "score": 7
+    },
+    {
+      "headline": "Study Finds Adjusted Short-Term Mortality Gap Among Upper Austrian Cancer Patients",
+      "url": "https://bioengineer.org/study-finds-adjusted-short-term-mortality-gap-among-upper-austrian-cancer-patients/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 3.52,
+      "score": 6
+    },
+    {
+      "headline": "Focus groups identify eight service barriers in English-speaking African countries",
+      "url": "https://bioengineer.org/focus-groups-identify-eight-service-barriers-in-english-speaking-african-countries/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 4.6,
+      "score": 6
+    },
+    {
+      "headline": "Post-hoc AI Dual-Stain Analysis Matched Manual CIN3+ Sensitivity in Danish Cohort",
+      "url": "https://bioengineer.org/post-hoc-ai-dual-stain-analysis-matched-manual-cin3-sensitivity-in-danish-cohort/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.39,
+      "score": 5
+    },
+    {
+      "headline": "Primary Infertility Linked to Polygyny and Lower Mobility in Indian Survey",
+      "url": "https://bioengineer.org/primary-infertility-linked-to-polygyny-and-lower-mobility-in-indian-survey/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 3.14,
+      "score": 4
+    },
+    {
+      "headline": "Wildfire Smoke Risks Vary Across Populations, but Evidence Remains Uneven",
+      "url": "https://bioengineer.org/wildfire-smoke-risks-vary-across-populations-but-evidence-remains-uneven/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 5.89,
+      "score": 4
+    }
+  ],
+  "selected_items": [
+    {
+      "headline": "Glioblastoma Review Maps Immune Niches Across Shifting Tumor Cell States",
+      "url": "https://bioengineer.org/glioblastoma-review-maps-immune-niches-across-shifting-tumor-cell-states/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 2.38,
+      "score": 26
+    },
+    {
+      "headline": "DTX401 Phase 3 Study Tracks Dietary Shifts in GSDIa",
+      "url": "https://bioengineer.org/dtx401-phase-3-study-tracks-dietary-shifts-in-gsdia/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 7.12,
+      "score": 20
+    }
+  ]
+}
