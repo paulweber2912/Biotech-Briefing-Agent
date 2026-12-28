@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-28",
+  "items": [
+    {
+      "id": "1",
+      "headline": "Rewriting DNA: The European gene editing toolbox",
+      "preview": "Scientists are advancing gene editing technologies, including CRISPR, to improve precision and safety.",
+      "article": "Researchers are exploring various gene editing tools, including CRISPR and base editing technologies, to enhance the precision and safety of genetic modifications. The recent approval of Casgevy, the first CRISPR-based medicine, marks a significant milestone in this field.\n\nWhy this matters: As gene editing technologies evolve, understanding which tools are best suited for specific genetic issues is crucial for developing effective therapies. The ongoing research in Europe aims to expand the toolbox beyond conventional methods, potentially leading to more versatile and safer gene editing applications.",
+      "sources": [
+        {
+          "name": "European Biotechnology Magazine",
+          "url": "https://european-biotechnology.com/background/rewriting-dna-the-european-gene-editing-toolbox/",
+          "type": "news",
+          "verified_date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "headline": "Advanced cell cultures model early brain development",
+      "preview": "New organoid models reveal insights into brain development and genetic epilepsy.",
+      "article": "Researchers at Michigan Medicine have developed organoids from human stem cells that model early brain development, specifically focusing on the production of interneurons. These organoids mimic a critical region of the developing brain and have shown defects in the migration of interneurons linked to a genetic form of epilepsy.\n\nWhy this matters: This innovative model provides a new avenue for studying brain development and disorders, potentially leading to better understanding and treatment options for conditions like epilepsy, which involve dysfunction in inhibitory neurons.",
+      "sources": [
+        {
+          "name": "BioTechniques",
+          "url": "https://www.biotechniques.com/advanced-cell-culture/advanced-cell-cultures-model-early-brain-development/",
+          "type": "news",
+          "verified_date": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

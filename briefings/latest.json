@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "items": [
     {
       "id": "1",
-      "headline": "Glioblastoma Review Maps Immune Niches Across Shifting Tumor Cell States",
-      "preview": "A review discusses the dynamic immune environment in glioblastoma and its implications for treatment.",
-      "article": "A 2026 review in Frontiers in Oncology brings together evidence that glioblastoma\u2019s immune environment varies with the developmental programs expressed by tumor cells and the niches they occupy.\nWhy this matters: Understanding the interplay between tumor cell states and immune ecology is crucial for improving treatment responses in glioblastoma.\nThe review synthesizes findings from single-cell and spatial studies alongside preclinical and clinical immunotherapy research, emphasizing that many reported state\u2013immune links remain associations rather than demonstrated causal mechanisms. It highlights the need for a comprehensive approach to studying immunotherapy in relation to tumor state, location, and immune context.",
+      "headline": "Rewriting DNA: The European gene editing toolbox",
+      "preview": "Scientists are advancing gene editing technologies, including CRISPR, to improve precision and safety.",
+      "article": "Researchers are exploring various gene editing tools, including CRISPR and base editing technologies, to enhance the precision and safety of genetic modifications. The recent approval of Casgevy, the first CRISPR-based medicine, marks a significant milestone in this field.\n\nWhy this matters: As gene editing technologies evolve, understanding which tools are best suited for specific genetic issues is crucial for developing effective therapies. The ongoing research in Europe aims to expand the toolbox beyond conventional methods, potentially leading to more versatile and safer gene editing applications.",
       "sources": [
         {
-          "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/glioblastoma-review-maps-immune-niches-across-shifting-tumor-cell-states/",
+          "name": "European Biotechnology Magazine",
+          "url": "https://european-biotechnology.com/background/rewriting-dna-the-european-gene-editing-toolbox/",
           "type": "news",
-          "verified_date": "2026-12-27"
+          "verified_date": "2026-12-28"
         }
       ]
     },
     {
       "id": "2",
-      "headline": "DTX401 Phase 3 Study Tracks Dietary Shifts in GSDIa",
-      "preview": "A phase 3 study reports dietary changes in GSDIa patients post-DTX401 treatment.",
-      "article": "After treatment with DTX401, participants in a phase 3 study of glycogen storage disease type Ia (GSDIa) moved toward diets less dependent on cornstarch, while researchers observed that nutrition and glucose patterns still required close, individualized management.\nWhy this matters: The findings highlight the complexities of dietary management after gene therapy in GSDIa, emphasizing the need for tailored nutritional strategies.\nThe report describes challenges during the transition after treatment, noting that reducing cornstarch without adjusting other food intake can destabilize glucose and metabolic measures. It underscores the importance of individualized monitoring and adjustments in dietary composition to maintain metabolic control.",
+      "headline": "Advanced cell cultures model early brain development",
+      "preview": "New organoid models reveal insights into brain development and genetic epilepsy.",
+      "article": "Researchers at Michigan Medicine have developed organoids from human stem cells that model early brain development, specifically focusing on the production of interneurons. These organoids mimic a critical region of the developing brain and have shown defects in the migration of interneurons linked to a genetic form of epilepsy.\n\nWhy this matters: This innovative model provides a new avenue for studying brain development and disorders, potentially leading to better understanding and treatment options for conditions like epilepsy, which involve dysfunction in inhibitory neurons.",
       "sources": [
         {
-          "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/dtx401-phase-3-study-tracks-dietary-shifts-in-gsdia/",
+          "name": "BioTechniques",
+          "url": "https://www.biotechniques.com/advanced-cell-culture/advanced-cell-cultures-model-early-brain-development/",
           "type": "news",
-          "verified_date": "2026-12-27"
+          "verified_date": "2026-12-28"
         }
       ]
     }
