@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "id": "1",
+      "headline": "Rewriting DNA: The European gene editing toolbox",
+      "preview": "A review discusses advancements in gene editing technologies in Europe, focusing on CRISPR.",
+      "article": "The article explores the evolution of gene editing technologies, particularly CRISPR, highlighting the approval of Casgevy, the first CRISPR-based medicine for sickle cell disease and beta-thalassemia. Why this matters: The advancements in gene editing tools raise questions about their precision and safety for therapeutic applications.\nThe review also discusses the challenges of delivery systems and the potential of alternative nucleases being developed in Europe. Researchers are investigating new CRISPR systems and base editing technologies to improve the efficiency and safety of gene editing.\nThe article emphasizes the need for ongoing research to refine these technologies and address the risks associated with genome editing, particularly in clinical settings.",
+      "sources": [
+        {
+          "name": "European Biotechnology Magazine",
+          "url": "https://european-biotechnology.com/background/rewriting-dna-the-european-gene-editing-toolbox/",
+          "type": "news",
+          "verified_date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "headline": "More Targeting Ligands Do Not Always Improve Alzheimer\u2019s Drug Delivery",
+      "preview": "A review highlights that adding more targeting ligands to nanoparticles may not enhance drug delivery to the brain.",
+      "article": "The review discusses the complexities of drug delivery systems for Alzheimer's disease, emphasizing that increased ligand density does not guarantee better brain penetration. Why this matters: Understanding the relationship between ligand density and receptor binding is crucial for developing effective therapies for Alzheimer's.\nThe authors propose a framework for matching delivery strategies to different disease stages and highlight the need for integrated approaches that consider both transport across the blood-brain barrier and effective targeting of disease processes. The review underscores the challenges of translating preclinical successes into clinical efficacy.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/more-targeting-ligands-do-not-always-improve-alzheimers-drug-delivery/",
+          "type": "news",
+          "verified_date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "headline": "Iberian Checklist Counts 479 Decapod Species Across Marine and Inland Waters",
+      "preview": "An updated checklist identifies 479 decapod species in Iberian waters, highlighting biodiversity.",
+      "article": "The checklist synthesizes literature and validated records to document 479 decapod species across marine, estuarine, and freshwater habitats in the Iberian Peninsula. Why this matters: This comprehensive inventory provides a baseline for future biodiversity studies and conservation efforts in the region.\nThe authors detail species richness in various marine sectors and discuss the implications of non-native species introductions. The checklist serves as a critical resource for understanding decapod diversity and the ecological health of Iberian waters.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/iberian-checklist-counts-479-decapod-species-across-marine-and-inland-waters/",
+          "type": "news",
+          "verified_date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "headline": "New technology enables gut bacteria to record environmental changes in their DNA",
+      "preview": "A new CRISPR-based technology allows gut bacteria to record dietary changes in their DNA.",
+      "article": "Researchers have developed a CRISPR-based DNA recorder that enables gut bacteria to log their responses to dietary changes over time. Why this matters: This technology could revolutionize our understanding of gut microbiome dynamics and personalized nutrition.\nIn experiments with mice, the technology demonstrated a significant increase in the proportion of bacteria that recorded information, allowing for retrospective analysis of dietary impacts on gut health. Further research is needed to assess its applicability in humans.",
+      "sources": [
+        {
+          "name": "Biotechnology News - Latest Research | Phys.org",
+          "url": "https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html",
+          "type": "news",
+          "verified_date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "headline": "New bioink balances printing stability and cellular dynamics",
+      "preview": "A novel bioink improves cell survival and proliferation in bioprinting applications.",
+      "article": "A new polyurethane bioink has been developed that maintains structural stability while allowing for cellular dynamics. Why this matters: This advancement could enhance tissue engineering by providing a more supportive environment for cell growth and interaction.\nThe bioink demonstrated superior performance in retaining shape and supporting human mesenchymal stem cells compared to traditional materials. The findings suggest that integrating dynamic properties into bioinks can overcome challenges in bioprinting and improve outcomes in tissue regeneration.",
+      "sources": [
+        {
+          "name": "Biotechnology News - Latest Research | Phys.org",
+          "url": "https://phys.org/news/2026-12-bioink-stability-cellular-dynamics.html",
+          "type": "news",
+          "verified_date": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

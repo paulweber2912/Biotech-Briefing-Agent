@@ -1,0 +1,598 @@
+{
+  "date": "2026-12-29",
+  "window_hours": 48,
+  "max_items": 5,
+  "max_per_source": 2,
+  "require_at_least_one_paper": true,
+  "rss_items_collected": 39,
+  "search_items_collected": 0,
+  "deduped_candidates": 39,
+  "fetched_ok": 26,
+  "fetched_dropped": 13,
+  "drop_reasons": {
+    "fetch_failed": 13
+  },
+  "paper_guarantee_applied": false,
+  "rss_feeds_count": 43,
+  "rss_per_feed": [
+    {
+      "feed_url": "https://www.nature.com/subjects/biotechnology.rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.nature.com/subjects/gene-therapy.rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.nature.com/subjects/cell-therapies.rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.nature.com/subjects/cancer-therapy.rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.nature.com/nm.rss.xml",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.science.org/rss/news_current.xml",
+      "feed_title": "Latest News from Science Magazine",
+      "items_total": 10,
+      "items_in_window": 3
+    },
+    {
+      "feed_url": "https://www.cell.com/cell/current.rss?code=cell-site",
+      "feed_title": "Cell",
+      "items_total": 30,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.cell.com/cell/inpress.rss?code=cell-site",
+      "feed_title": "Cell",
+      "items_total": 53,
+      "items_in_window": 1
+    },
+    {
+      "feed_url": "https://www.cell.com/immunity/current.rss?code=cell-site",
+      "feed_title": "Immunity",
+      "items_total": 20,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.cell.com/cancer-cell/current.rss?code=cell-site",
+      "feed_title": "Cancer Cell",
+      "items_total": 11,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.cell.com/rssfeed/molecular-therapy-family",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://rupress.org/rss/site_1000001.xml",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://journals.plos.org/plosbiology/feed/atom",
+      "feed_title": "PLOS Biology",
+      "items_total": 30,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.biorxiv.org/rss/latest.xml",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://connect.biorxiv.org/medrxiv/rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.tctjournal.org/current.rss?code=ybmt-site",
+      "feed_title": "Transplantation and Cellular Therapy, Official Publication of the American Society for Transplantation and Cellular Therapy",
+      "items_total": 231,
+      "items_in_window": 9
+    },
+    {
+      "feed_url": "https://www.stemcellsciencenews.com/feed/",
+      "feed_title": "Science News",
+      "items_total": 11,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://globalstemcelltherapy.com/blog/feed/",
+      "feed_title": "Blog \u2013 Global Stem Cell Therapy",
+      "items_total": 12,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.fiercebiotech.com/rss/biotech",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.biopharmadive.com/feeds/news/",
+      "feed_title": "BioPharma Dive - Latest News",
+      "items_total": 10,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://endpts.com/feed/",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.statnews.com/category/biotech/feed/",
+      "feed_title": "STAT Biotech news: Market-moving coverage of drug development",
+      "items_total": 20,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://feeds.feedburner.com/GenGengNews",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "http://rss.biospace.com/news.rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://bio.news/feed",
+      "feed_title": "Bio.News",
+      "items_total": 10,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://labiotech.eu/feed",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://european-biotechnology.com/feed",
+      "feed_title": "European Biotechnology Magazine",
+      "items_total": 10,
+      "items_in_window": 1
+    },
+    {
+      "feed_url": "https://bioengineer.org/feed",
+      "feed_title": "BIOENGINEER.ORG",
+      "items_total": 20,
+      "items_in_window": 20
+    },
+    {
+      "feed_url": "https://biotechexpressmag.com/feed",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://biotecnika.org/category/biotech/rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://lifescivc.com/feed",
+      "feed_title": "LifeSciVC",
+      "items_total": 20,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://decodingbio.substack.com/feed",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://sarahconstantin.substack.com/feed",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://biocentury.com/rss/BioCentury",
+      "feed_title": "BioCentury",
+      "items_total": 50,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://biotechniques.com/feed",
+      "feed_title": "BioTechniques",
+      "items_total": 10,
+      "items_in_window": 1
+    },
+    {
+      "feed_url": "https://www.ema.europa.eu/en/news-events/rss-feeds?feed=press-releases",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.fda.gov/about-fda/what-we-do/rss-feeds",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://clinicaltrials.gov/ct2/rss/news.xml",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.vfa.de/vfa.rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.bvmed.de/rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.sciencedaily.com/rss/feeds/biotechnology_and_bioengineering.xml",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://phys.org/rss-feed/biology-news/biotechnology/",
+      "feed_title": "Biotechnology News - Latest Research | Phys.org",
+      "items_total": 30,
+      "items_in_window": 4
+    },
+    {
+      "feed_url": "https://www.biologynews.net/rss.php",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    }
+  ],
+  "search_errors": [],
+  "selection_source_counts": {
+    "European Biotechnology Magazine": 1,
+    "BIOENGINEER.ORG": 2,
+    "Biotechnology News - Latest Research | Phys.org": 2
+  },
+  "selected_count": 5,
+  "scored_preview_top50": [
+    {
+      "headline": "Rewriting DNA: The European gene editing  toolbox",
+      "url": "https://european-biotechnology.com/background/rewriting-dna-the-european-gene-editing-toolbox/",
+      "source": "European Biotechnology Magazine",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 31.36,
+      "score": 37
+    },
+    {
+      "headline": "More Targeting Ligands Do Not Always Improve Alzheimer\u2019s Drug Delivery",
+      "url": "https://bioengineer.org/more-targeting-ligands-do-not-always-improve-alzheimers-drug-delivery/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 1.37,
+      "score": 13
+    },
+    {
+      "headline": "Iberian Checklist Counts 479 Decapod Species Across Marine and Inland Waters",
+      "url": "https://bioengineer.org/iberian-checklist-counts-479-decapod-species-across-marine-and-inland-waters/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.27,
+      "score": 10
+    },
+    {
+      "headline": "Indian District Models Associate eKYC Rejection Risk With Authentication Mix",
+      "url": "https://bioengineer.org/indian-district-models-associate-ekyc-rejection-risk-with-authentication-mix/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 1.09,
+      "score": 10
+    },
+    {
+      "headline": "Fossil Killifish Revision Reveals Three Species in One Collection",
+      "url": "https://bioengineer.org/fossil-killifish-revision-reveals-three-species-in-one-collection/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 2.95,
+      "score": 10
+    },
+    {
+      "headline": "Morphology and Mitochondrial Data Support Restored Sawfly Genus",
+      "url": "https://bioengineer.org/morphology-and-mitochondrial-data-support-restored-sawfly-genus/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 3.08,
+      "score": 10
+    },
+    {
+      "headline": "Case Report Links Tislelizumab Exposure to Postpartum Diabetes",
+      "url": "https://bioengineer.org/case-report-links-tislelizumab-exposure-to-postpartum-diabetes/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 3.95,
+      "score": 9
+    },
+    {
+      "headline": "Brain-Age Gaps Vary by Model, Complicating Interpretation in Young Adults",
+      "url": "https://bioengineer.org/brain-age-gaps-vary-by-model-complicating-interpretation-in-young-adults/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 3.96,
+      "score": 9
+    },
+    {
+      "headline": "New technology enables gut bacteria to record environmental changes in their DNA",
+      "url": "https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html",
+      "source": "Biotechnology News - Latest Research | Phys.org",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 21.37,
+      "score": 9
+    },
+    {
+      "headline": "Taiwan Survey Classifies Scree and Dwarf Bamboo Mountain Vegetation",
+      "url": "https://bioengineer.org/taiwan-survey-classifies-scree-and-dwarf-bamboo-mountain-vegetation/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.69,
+      "score": 8
+    },
+    {
+      "headline": "Paper Names New Sinosquilla Species, Transfers Neocoronida to Eurysquillidae",
+      "url": "https://bioengineer.org/paper-names-new-sinosquilla-species-transfers-neocoronida-to-eurysquillidae/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.25,
+      "score": 7
+    },
+    {
+      "headline": "Survey Maps 12 Dry Woodland Communities Across Three Caribbean Islands",
+      "url": "https://bioengineer.org/survey-maps-12-dry-woodland-communities-across-three-caribbean-islands/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.41,
+      "score": 7
+    },
+    {
+      "headline": "European Classification Synthesis Defines 59 Rooted Aquatic Plant Associations",
+      "url": "https://bioengineer.org/european-classification-synthesis-defines-59-rooted-aquatic-plant-associations/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.94,
+      "score": 7
+    },
+    {
+      "headline": "Anti-LAM IgM Reduced M. intracellulare Association With A549 Alveolar Cells",
+      "url": "https://bioengineer.org/anti-lam-igm-reduced-m-intracellulare-association-with-a549-alveolar-cells/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 2.0,
+      "score": 7
+    },
+    {
+      "headline": "Review finds packaging innovations show promise, but economic evidence remains limited",
+      "url": "https://bioengineer.org/review-finds-packaging-innovations-show-promise-but-economic-evidence-remains-limited/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 3.32,
+      "score": 7
+    },
+    {
+      "headline": "Long-Term Perampanel Retention Was 27.6% in a Bonn Epilepsy Cohort",
+      "url": "https://bioengineer.org/long-term-perampanel-retention-was-27-6-in-a-bonn-epilepsy-cohort/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 1.7,
+      "score": 6
+    },
+    {
+      "headline": "New bioink balances printing stability and cellular dynamics",
+      "url": "https://phys.org/news/2026-12-bioink-stability-cellular-dynamics.html",
+      "source": "Biotechnology News - Latest Research | Phys.org",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 19.04,
+      "score": 6
+    },
+    {
+      "headline": "Vembanad Lake Waters Show Seasonal Shifts in Salinity and Hardness",
+      "url": "https://bioengineer.org/vembanad-lake-waters-show-seasonal-shifts-in-salinity-and-hardness/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 2.84,
+      "score": 5
+    },
+    {
+      "headline": "Rodent Fat Depots Differ From Human Tissue in Key Ways",
+      "url": "https://bioengineer.org/rodent-fat-depots-differ-from-human-tissue-in-key-ways/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 1.0,
+      "score": 4
+    },
+    {
+      "headline": "European Forest Studies Reveal Classification Gains and Persistent Gaps",
+      "url": "https://bioengineer.org/european-forest-studies-reveal-classification-gains-and-persistent-gaps/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 1.97,
+      "score": 4
+    },
+    {
+      "headline": "Grid Tests Report Low Glass-Matching Failure Rates for RRT Mapping",
+      "url": "https://bioengineer.org/grid-tests-report-low-glass-matching-failure-rates-for-rrt-mapping/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 2.43,
+      "score": 4
+    },
+    {
+      "headline": "Lipid Droplets Buffered Cobalt-Linked Ferroptosis in H4 Cells",
+      "url": "https://bioengineer.org/lipid-droplets-buffered-cobalt-linked-ferroptosis-in-h4-cells/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 2.74,
+      "score": 4
+    },
+    {
+      "headline": "Corncob waste can produce valuable industrial chemicals",
+      "url": "https://phys.org/news/2026-12-corncob-valuable-industrial-chemicals.html",
+      "source": "Biotechnology News - Latest Research | Phys.org",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.04,
+      "score": 4
+    },
+    {
+      "headline": "Study reveals JcmiR156's role in regulating plant architecture and seed yield in 'promising biodiesel feedstock'",
+      "url": "https://phys.org/news/2026-12-reveals-jcmir156-role-architecture-seed.html",
+      "source": "Biotechnology News - Latest Research | Phys.org",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 1.71,
+      "score": 4
+    },
+    {
+      "headline": "Advanced cell cultures model early brain development",
+      "url": "https://www.biotechniques.com/advanced-cell-culture/advanced-cell-cultures-model-early-brain-development/",
+      "source": "BioTechniques",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 27.99,
+      "score": 3
+    },
+    {
+      "headline": "Four CCUS Studies Show Trade-offs Across Capture, Conversion and Storage",
+      "url": "https://bioengineer.org/four-ccus-studies-show-trade-offs-across-capture-conversion-and-storage/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": false,
+      "low_value_notice": false,
+      "age_hours": 3.16,
+      "score": 2
+    }
+  ],
+  "selected_items": [
+    {
+      "headline": "Rewriting DNA: The European gene editing  toolbox",
+      "url": "https://european-biotechnology.com/background/rewriting-dna-the-european-gene-editing-toolbox/",
+      "source": "European Biotechnology Magazine",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 31.36,
+      "score": 37
+    },
+    {
+      "headline": "More Targeting Ligands Do Not Always Improve Alzheimer\u2019s Drug Delivery",
+      "url": "https://bioengineer.org/more-targeting-ligands-do-not-always-improve-alzheimers-drug-delivery/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 1.37,
+      "score": 13
+    },
+    {
+      "headline": "Iberian Checklist Counts 479 Decapod Species Across Marine and Inland Waters",
+      "url": "https://bioengineer.org/iberian-checklist-counts-479-decapod-species-across-marine-and-inland-waters/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.27,
+      "score": 10
+    },
+    {
+      "headline": "New technology enables gut bacteria to record environmental changes in their DNA",
+      "url": "https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html",
+      "source": "Biotechnology News - Latest Research | Phys.org",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 21.37,
+      "score": 9
+    },
+    {
+      "headline": "New bioink balances printing stability and cellular dynamics",
+      "url": "https://phys.org/news/2026-12-bioink-stability-cellular-dynamics.html",
+      "source": "Biotechnology News - Latest Research | Phys.org",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 19.04,
+      "score": 6
+    }
+  ]
+}
