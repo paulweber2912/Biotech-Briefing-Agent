@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-30",
+  "items": [
+    {
+      "id": "1",
+      "headline": "Review Finds Early Stroke Evidence for Paired Motor-Circuit Stimulation",
+      "preview": "A mini review highlights early clinical evidence that motor circuit stimulation may aid stroke recovery.",
+      "article": "A mini review of paired brain-stimulation research finds early clinical evidence that stimulating a motor circuit may help after stroke, while concluding that the measurements needed to personalize treatment remain unvalidated.\nThe review focuses on cortico-cortical paired associative stimulation, or ccPAS, which repeatedly delivers timed magnetic pulses to two connected brain areas. Its authors examined whether differences in how those circuits respond could eventually help tailor stimulation.\nWhy this matters: The findings suggest that while there is potential for personalized treatment in stroke recovery, further independent studies are necessary to validate the effectiveness of these approaches.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/review-finds-early-stroke-evidence-for-paired-motor-circuit-stimulation/",
+          "type": "news",
+          "verified_date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "headline": "PET/CT Outperformed Ultrasound in Intermediate-Risk Thyroid Cancer",
+      "preview": "A study shows that PET/CT is more effective than ultrasound in detecting persistent thyroid cancer.",
+      "article": "A prospective study of 264 people with intermediate-risk differentiated thyroid cancer found that 18F-FAA PET/CT detected persistent disease more sensitively and accurately than cervical ultrasound before radioactive iodine treatment.\nAt the patient level, PET/CT sensitivity was 82%, compared with 45% for ultrasound, while accuracy was 93% versus 80%. The findings indicate that PET/CT may be a superior imaging modality for assessing postoperative disease status in this patient group.\nWhy this matters: These results could influence future imaging protocols and treatment strategies for patients with thyroid cancer, although further validation in larger cohorts is needed.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/pet-ct-outperformed-ultrasound-in-intermediate-risk-thyroid-cancer/",
+          "type": "news",
+          "verified_date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "headline": "New technology enables gut bacteria to record environmental changes in their DNA",
+      "preview": "Researchers developed a CRISPR-based system that allows gut bacteria to log dietary changes in DNA.",
+      "article": "An engineered CRISPR-based DNA recorder increased the fraction of bacteria that recorded information from 12% to 62%. In mice, fecal samples revealed distinct bacterial responses to different diets and tracked the rise and disappearance of bacterial lineages over 100 days.\nThis technology could open new avenues for research into personalized nutrition and the early signs of disease. The system allows researchers to track bacterial responses and evolution over time, providing insights into gut health.\nWhy this matters: This advancement could significantly enhance our understanding of gut microbiome dynamics and their implications for human health, although it has yet to be tested in humans.",
+      "sources": [
+        {
+          "name": "Biotechnology News - Latest Research | Phys.org",
+          "url": "https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html",
+          "type": "news",
+          "verified_date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "headline": "Europe\u2019s test of nerve: stopping cancer before it starts",
+      "preview": "A call for increased investment in cancer prevention strategies in Europe highlights the need for innovation.",
+      "article": "Europe needs to support biotechs in developing preventive cancer treatments, as demonstrated by Nouscom's efforts to advance immunotherapy targeting Lynch syndrome-related cancers. The company has raised significant funding and is preparing for pivotal trials.\nThe article emphasizes that the best cancer treatment is prevention, and that Europe has the potential to lead in this area by fostering innovation and supporting long-term clinical trials.\nWhy this matters: Investing in cancer interception could transform healthcare by reducing the incidence of cancer and the associated societal costs, but it requires a shift in how value is perceived by payers.",
+      "sources": [
+        {
+          "name": "European Biotechnology Magazine",
+          "url": "https://european-biotechnology.com/opinion/europes-test-of-nerve-stopping-cancer-before-it-starts/",
+          "type": "news",
+          "verified_date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "headline": "Imaging inside cells in 3D with nanometer precision",
+      "preview": "A new microscopy technique allows for high-precision 3D imaging of cellular structures.",
+      "article": "Researchers have developed MIET-PAINT, a microscopy technique that enables highly precise, three-dimensional imaging of multiple structures within the same cell. This technique combines Metal-Induced Energy Transfer and DNA-PAINT to achieve nanometer precision.\nUsing MIET-PAINT, the team successfully imaged the cytoskeleton and focal adhesions of cells with unprecedented accuracy. The method is versatile and can be implemented on commercial microscopes, making it accessible for broader research applications.\nWhy this matters: This advancement in imaging technology could significantly enhance our understanding of cellular architecture and dynamics, paving the way for new discoveries in cell biology.",
+      "sources": [
+        {
+          "name": "BioTechniques",
+          "url": "https://www.biotechniques.com/cell-and-tissue-biology/imaging-inside-cells-in-3d-with-nanometer-precision/",
+          "type": "news",
+          "verified_date": "2026-12-30"
+        }
+      ]
+    }
+  ]
+}
