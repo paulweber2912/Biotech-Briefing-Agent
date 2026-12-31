@@ -1,53 +1,39 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "items": [
     {
       "id": "1",
-      "headline": "Review Finds Early Stroke Evidence for Paired Motor-Circuit Stimulation",
-      "preview": "A mini review highlights early clinical evidence that motor circuit stimulation may aid stroke recovery.",
-      "article": "A mini review of paired brain-stimulation research finds early clinical evidence that stimulating a motor circuit may help after stroke, while concluding that the measurements needed to personalize treatment remain unvalidated.\nThe review focuses on cortico-cortical paired associative stimulation, or ccPAS, which repeatedly delivers timed magnetic pulses to two connected brain areas. Its authors examined whether differences in how those circuits respond could eventually help tailor stimulation.\nWhy this matters: The findings suggest that while there is potential for personalized treatment in stroke recovery, further independent studies are necessary to validate the effectiveness of these approaches.",
+      "headline": "Review Maps Haploidentical Transplant Evidence for Young People With Aplastic Anaemia",
+      "preview": "A review highlights the complexities of haploidentical transplantation for young patients with aplastic anaemia.",
+      "article": "A review of 63 sources finds that post-transplant cyclophosphamide-based haploidentical transplantation has become a practical option for children, adolescents, and young adults with severe aplastic anaemia who lack a matched sibling donor. However, reported survival varies widely, and the review states that outcomes cannot be attributed to the transplant platform alone. Differences in referral timing, prior treatment, conditioning, and graft source complicate comparisons.\nWhy this matters: The review emphasizes that graft rejection remains a key concern, and the evidence does not settle when haploidentical transplantation should be offered relative to a matched unrelated donor. The findings underscore the need for careful consideration of individual patient circumstances and treatment histories in this evolving field.",
       "sources": [
         {
           "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/review-finds-early-stroke-evidence-for-paired-motor-circuit-stimulation/",
+          "url": "https://bioengineer.org/review-maps-haploidentical-transplant-evidence-for-young-people-with-aplastic-anaemia/",
           "type": "news",
-          "verified_date": "2026-12-30"
+          "verified_date": "2026-12-31"
         }
       ]
     },
     {
       "id": "2",
-      "headline": "PET/CT Outperformed Ultrasound in Intermediate-Risk Thyroid Cancer",
-      "preview": "A study shows that PET/CT is more effective than ultrasound in detecting persistent thyroid cancer.",
-      "article": "A prospective study of 264 people with intermediate-risk differentiated thyroid cancer found that 18F-FAA PET/CT detected persistent disease more sensitively and accurately than cervical ultrasound before radioactive iodine treatment.\nAt the patient level, PET/CT sensitivity was 82%, compared with 45% for ultrasound, while accuracy was 93% versus 80%. The findings indicate that PET/CT may be a superior imaging modality for assessing postoperative disease status in this patient group.\nWhy this matters: These results could influence future imaging protocols and treatment strategies for patients with thyroid cancer, although further validation in larger cohorts is needed.",
+      "headline": "Review Finds Ovarian piRNA Marker Promising but Unvalidated",
+      "preview": "A narrative review discusses the potential of a piRNA marker in ovarian cancer diagnosis but calls for validation.",
+      "article": "A circulating RNA candidate distinguished malignant from benign ovarian masses in studies reviewed by a new narrative review, but the authors say the result needs prospective, independent validation before clinical use. The serum piR-hsa-8111406 had an area under the receiver operating characteristic curve (AUC) of 0.892, and a model combining it with conventional biomarkers reached 0.949.\nWhy this matters: The review highlights that while the piRNA marker shows promise, its diagnostic performance in early-stage disease is lower, and the findings underscore the need for rigorous validation before it can be applied in clinical settings.",
       "sources": [
         {
           "name": "BIOENGINEER.ORG",
-          "url": "https://bioengineer.org/pet-ct-outperformed-ultrasound-in-intermediate-risk-thyroid-cancer/",
+          "url": "https://bioengineer.org/review-finds-ovarian-pirna-marker-promising-but-unvalidated/",
           "type": "news",
-          "verified_date": "2026-12-30"
+          "verified_date": "2026-12-31"
         }
       ]
     },
     {
       "id": "3",
-      "headline": "New technology enables gut bacteria to record environmental changes in their DNA",
-      "preview": "Researchers developed a CRISPR-based system that allows gut bacteria to log dietary changes in DNA.",
-      "article": "An engineered CRISPR-based DNA recorder increased the fraction of bacteria that recorded information from 12% to 62%. In mice, fecal samples revealed distinct bacterial responses to different diets and tracked the rise and disappearance of bacterial lineages over 100 days.\nThis technology could open new avenues for research into personalized nutrition and the early signs of disease. The system allows researchers to track bacterial responses and evolution over time, providing insights into gut health.\nWhy this matters: This advancement could significantly enhance our understanding of gut microbiome dynamics and their implications for human health, although it has yet to be tested in humans.",
-      "sources": [
-        {
-          "name": "Biotechnology News - Latest Research | Phys.org",
-          "url": "https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html",
-          "type": "news",
-          "verified_date": "2026-12-28"
-        }
-      ]
-    },
-    {
-      "id": "4",
       "headline": "Europe\u2019s test of nerve: stopping cancer before it starts",
-      "preview": "A call for increased investment in cancer prevention strategies in Europe highlights the need for innovation.",
-      "article": "Europe needs to support biotechs in developing preventive cancer treatments, as demonstrated by Nouscom's efforts to advance immunotherapy targeting Lynch syndrome-related cancers. The company has raised significant funding and is preparing for pivotal trials.\nThe article emphasizes that the best cancer treatment is prevention, and that Europe has the potential to lead in this area by fostering innovation and supporting long-term clinical trials.\nWhy this matters: Investing in cancer interception could transform healthcare by reducing the incidence of cancer and the associated societal costs, but it requires a shift in how value is perceived by payers.",
+      "preview": "An opinion piece discusses the challenges and potential of cancer interception in Europe.",
+      "article": "Europe\u2019s test of nerve: stopping cancer before it starts. Science is rarely Europe\u2019s bottleneck; capital is. The goal justifies the nerve: the best cancer treatment is the one nobody ever needs. NOUS-209, an off-the-shelf immunotherapy targeting Lynch Syndrome-related cancers, shows promise in early trials.\nWhy this matters: The piece argues that Europe has the scientific and clinical capabilities to lead in cancer interception but needs the conviction to fund innovative ideas that can prevent cancer, highlighting the importance of long-term investment in healthcare innovation.",
       "sources": [
         {
           "name": "European Biotechnology Magazine",
@@ -58,16 +44,30 @@
       ]
     },
     {
-      "id": "5",
+      "id": "4",
       "headline": "Imaging inside cells in 3D with nanometer precision",
-      "preview": "A new microscopy technique allows for high-precision 3D imaging of cellular structures.",
-      "article": "Researchers have developed MIET-PAINT, a microscopy technique that enables highly precise, three-dimensional imaging of multiple structures within the same cell. This technique combines Metal-Induced Energy Transfer and DNA-PAINT to achieve nanometer precision.\nUsing MIET-PAINT, the team successfully imaged the cytoskeleton and focal adhesions of cells with unprecedented accuracy. The method is versatile and can be implemented on commercial microscopes, making it accessible for broader research applications.\nWhy this matters: This advancement in imaging technology could significantly enhance our understanding of cellular architecture and dynamics, paving the way for new discoveries in cell biology.",
+      "preview": "Researchers develop a new microscopy technique for precise 3D imaging of cellular structures.",
+      "article": "Researchers have developed a versatile microscope technology to image multiple cellular structures at the nanoscale. The new technique, MIET-PAINT, combines Metal-Induced Energy Transfer and DNA-PAINT to achieve high precision in three-dimensional imaging of cellular components.\nWhy this matters: This advancement allows for detailed studies of cellular architecture, which is crucial for understanding cell function and disease mechanisms, potentially leading to new insights in cellular biology and therapeutic strategies.",
       "sources": [
         {
           "name": "BioTechniques",
           "url": "https://www.biotechniques.com/cell-and-tissue-biology/imaging-inside-cells-in-3d-with-nanometer-precision/",
           "type": "news",
           "verified_date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "headline": "STAT+: The top medical advances of 2026",
+      "preview": "A retrospective look at significant medical innovations and drug approvals in 2026.",
+      "article": "By any measure, 2026 was a banner year for medical innovation. It saw the highest number of new drug approvals ever, marking a significant milestone in the fight against various diseases.\nWhy this matters: The article emphasizes the importance of ongoing innovation in medicine and highlights key advancements that could shape future healthcare practices and patient outcomes.",
+      "sources": [
+        {
+          "name": "STAT Biotech news: Market-moving coverage of drug development",
+          "url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss",
+          "type": "news",
+          "verified_date": "2026-12-31"
         }
       ]
     }
