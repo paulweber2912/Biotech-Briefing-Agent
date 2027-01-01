@@ -1,0 +1,548 @@
+{
+  "date": "2027-01-01",
+  "window_hours": 48,
+  "max_items": 5,
+  "max_per_source": 2,
+  "require_at_least_one_paper": true,
+  "rss_items_collected": 34,
+  "search_items_collected": 0,
+  "deduped_candidates": 34,
+  "fetched_ok": 22,
+  "fetched_dropped": 12,
+  "drop_reasons": {
+    "fetch_failed": 12
+  },
+  "paper_guarantee_applied": false,
+  "rss_feeds_count": 43,
+  "rss_per_feed": [
+    {
+      "feed_url": "https://www.nature.com/subjects/biotechnology.rss",
+      "feed_title": "Biotechnology : nature.com subject feeds",
+      "items_total": 30,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.nature.com/subjects/gene-therapy.rss",
+      "feed_title": "Gene therapy : nature.com subject feeds",
+      "items_total": 30,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.nature.com/subjects/cell-therapies.rss",
+      "feed_title": "Cell therapies : nature.com subject feeds",
+      "items_total": 30,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.nature.com/subjects/cancer-therapy.rss",
+      "feed_title": "Cancer therapy : nature.com subject feeds",
+      "items_total": 30,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.nature.com/nm.rss.xml",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.science.org/rss/news_current.xml",
+      "feed_title": "Latest News from Science Magazine",
+      "items_total": 10,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.cell.com/cell/current.rss?code=cell-site",
+      "feed_title": "Cell",
+      "items_total": 30,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.cell.com/cell/inpress.rss?code=cell-site",
+      "feed_title": "Cell",
+      "items_total": 55,
+      "items_in_window": 1
+    },
+    {
+      "feed_url": "https://www.cell.com/immunity/current.rss?code=cell-site",
+      "feed_title": "Immunity",
+      "items_total": 20,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.cell.com/cancer-cell/current.rss?code=cell-site",
+      "feed_title": "Cancer Cell",
+      "items_total": 11,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.cell.com/rssfeed/molecular-therapy-family",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://rupress.org/rss/site_1000001.xml",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://journals.plos.org/plosbiology/feed/atom",
+      "feed_title": "PLOS Biology",
+      "items_total": 30,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.biorxiv.org/rss/latest.xml",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://connect.biorxiv.org/medrxiv/rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.tctjournal.org/current.rss?code=ybmt-site",
+      "feed_title": "Transplantation and Cellular Therapy, Official Publication of the American Society for Transplantation and Cellular Therapy",
+      "items_total": 234,
+      "items_in_window": 11
+    },
+    {
+      "feed_url": "https://www.stemcellsciencenews.com/feed/",
+      "feed_title": "Science News",
+      "items_total": 11,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://globalstemcelltherapy.com/blog/feed/",
+      "feed_title": "Blog \u2013 Global Stem Cell Therapy",
+      "items_total": 12,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.fiercebiotech.com/rss/biotech",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.biopharmadive.com/feeds/news/",
+      "feed_title": "BioPharma Dive - Latest News",
+      "items_total": 10,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://endpts.com/feed/",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.statnews.com/category/biotech/feed/",
+      "feed_title": "STAT Biotech news: Market-moving coverage of drug development",
+      "items_total": 20,
+      "items_in_window": 1
+    },
+    {
+      "feed_url": "https://feeds.feedburner.com/GenGengNews",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "http://rss.biospace.com/news.rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://bio.news/feed",
+      "feed_title": "Bio.News",
+      "items_total": 10,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://labiotech.eu/feed",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://european-biotechnology.com/feed",
+      "feed_title": "European Biotechnology Magazine",
+      "items_total": 10,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://bioengineer.org/feed",
+      "feed_title": "BIOENGINEER.ORG",
+      "items_total": 20,
+      "items_in_window": 20
+    },
+    {
+      "feed_url": "https://biotechexpressmag.com/feed",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://biotecnika.org/category/biotech/rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://lifescivc.com/feed",
+      "feed_title": "LifeSciVC",
+      "items_total": 20,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://decodingbio.substack.com/feed",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://sarahconstantin.substack.com/feed",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://biocentury.com/rss/BioCentury",
+      "feed_title": "BioCentury",
+      "items_total": 50,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://biotechniques.com/feed",
+      "feed_title": "BioTechniques",
+      "items_total": 10,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.ema.europa.eu/en/news-events/rss-feeds?feed=press-releases",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.fda.gov/about-fda/what-we-do/rss-feeds",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://clinicaltrials.gov/ct2/rss/news.xml",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.vfa.de/vfa.rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.bvmed.de/rss",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://www.sciencedaily.com/rss/feeds/biotechnology_and_bioengineering.xml",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    },
+    {
+      "feed_url": "https://phys.org/rss-feed/biology-news/biotechnology/",
+      "feed_title": "Biotechnology News - Latest Research | Phys.org",
+      "items_total": 30,
+      "items_in_window": 1
+    },
+    {
+      "feed_url": "https://www.biologynews.net/rss.php",
+      "feed_title": "RSS",
+      "items_total": 0,
+      "items_in_window": 0
+    }
+  ],
+  "search_errors": [],
+  "selection_source_counts": {
+    "BIOENGINEER.ORG": 2,
+    "Biotechnology News - Latest Research | Phys.org": 1,
+    "STAT Biotech news: Market-moving coverage of drug development": 1
+  },
+  "selected_count": 4,
+  "scored_preview_top50": [
+    {
+      "headline": "Communication Gaps Constrain International Nursing Placements, Study Finds",
+      "url": "https://bioengineer.org/communication-gaps-constrain-international-nursing-placements-study-finds/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 3.02,
+      "score": 12
+    },
+    {
+      "headline": "Four Breast Cancer Cases Show Bone Changes That Mimicked Progression",
+      "url": "https://bioengineer.org/four-breast-cancer-cases-show-bone-changes-that-mimicked-progression/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 2.54,
+      "score": 11
+    },
+    {
+      "headline": "Among RECOVER Women, Carry-Forward Had Lowest Symptom-Score Forecast Error",
+      "url": "https://bioengineer.org/among-recover-women-carry-forward-had-lowest-symptom-score-forecast-error/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 2.59,
+      "score": 11
+    },
+    {
+      "headline": "Gut Bacteria and Metabolites Track BMI in Older Adults",
+      "url": "https://bioengineer.org/gut-bacteria-and-metabolites-track-bmi-in-older-adults/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 1.59,
+      "score": 10
+    },
+    {
+      "headline": "Study 2 Found Higher Compensation Scores Among Women",
+      "url": "https://bioengineer.org/study-2-found-higher-compensation-scores-among-women/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 2.05,
+      "score": 10
+    },
+    {
+      "headline": "Survey Links Migrant Adolescents\u2019 Care Gaps to Discrimination and Family Information",
+      "url": "https://bioengineer.org/survey-links-migrant-adolescents-care-gaps-to-discrimination-and-family-information/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 2.54,
+      "score": 10
+    },
+    {
+      "headline": "ResNet-152 Leads Celeb-DF Test, but Transfer to FaceForensics++ Falls",
+      "url": "https://bioengineer.org/resnet-152-leads-celeb-df-test-but-transfer-to-faceforensics-falls/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 3.16,
+      "score": 10
+    },
+    {
+      "headline": "Second-Trimester Trial Reported Higher Completion With Pretreatment Than Misoprostol Alone",
+      "url": "https://bioengineer.org/second-trimester-trial-reported-higher-completion-with-pretreatment-than-misoprostol-alone/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 1.4,
+      "score": 8
+    },
+    {
+      "headline": "Cloud AI Classifies Vessels Recovered From Mosul\u2019s al-Nuri Mosque",
+      "url": "https://bioengineer.org/cloud-ai-classifies-vessels-recovered-from-mosuls-al-nuri-mosque/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 0.47,
+      "score": 7
+    },
+    {
+      "headline": "Two Tarball Fungi Outperformed SDS in Surface-Tension Tests",
+      "url": "https://bioengineer.org/two-tarball-fungi-outperformed-sds-in-surface-tension-tests/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 1.28,
+      "score": 7
+    },
+    {
+      "headline": "Leaf Disease Model Reports 99.21% Accuracy Across Three Crop Datasets",
+      "url": "https://bioengineer.org/leaf-disease-model-reports-99-21-accuracy-across-three-crop-datasets/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 1.52,
+      "score": 7
+    },
+    {
+      "headline": "Two Historical Otter Paws Offer Limited Genetic Clues",
+      "url": "https://bioengineer.org/two-historical-otter-paws-offer-limited-genetic-clues/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 1.55,
+      "score": 7
+    },
+    {
+      "headline": "One AVM Case: Vein Grafting Restored Flow, but Finger Necrosis Followed",
+      "url": "https://bioengineer.org/one-avm-case-vein-grafting-restored-flow-but-finger-necrosis-followed/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 1.57,
+      "score": 7
+    },
+    {
+      "headline": "Fly Ash Helps Sol\u2013Gel Coatings Withstand Heat and Wear",
+      "url": "https://bioengineer.org/fly-ash-helps-sol-gel-coatings-withstand-heat-and-wear/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 1.86,
+      "score": 7
+    },
+    {
+      "headline": "Selected Bacteria Raise Ryegrass Chlorophyll in Early Seedling Tests",
+      "url": "https://bioengineer.org/selected-bacteria-raise-ryegrass-chlorophyll-in-early-seedling-tests/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 2.01,
+      "score": 7
+    },
+    {
+      "headline": "Camel Tail Study Maps Vertebrae, Muscles and Radiographic Features",
+      "url": "https://bioengineer.org/camel-tail-study-maps-vertebrae-muscles-and-radiographic-features/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 2.07,
+      "score": 7
+    },
+    {
+      "headline": "Lookup Tables Speed CPU Inference for a Fixed KAN Classifier",
+      "url": "https://bioengineer.org/lookup-tables-speed-cpu-inference-for-a-fixed-kan-classifier/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 2.09,
+      "score": 7
+    },
+    {
+      "headline": "Turning plants into efficient biofactories",
+      "url": "https://phys.org/news/2026-12-efficient-biofactories.html",
+      "source": "Biotechnology News - Latest Research | Phys.org",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 20.33,
+      "score": 7
+    },
+    {
+      "headline": "Radiologist-Led Sedation Had Few Recorded Complications During High-Dose-Rate Liver Brachytherapy",
+      "url": "https://bioengineer.org/radiologist-led-sedation-had-few-recorded-complications-during-high-dose-rate-liver-brachytherapy/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 2.07,
+      "score": 6
+    },
+    {
+      "headline": "Phosphorus and Nitrogen Doping Boosts Light Emission in Bismuth Vanadate",
+      "url": "https://bioengineer.org/phosphorus-and-nitrogen-doping-boosts-light-emission-in-bismuth-vanadate/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 2.59,
+      "score": 4
+    },
+    {
+      "headline": "Firefly-Optimized AI Classifies Space Debris in Synthetic Telescope Images",
+      "url": "https://bioengineer.org/firefly-optimized-ai-classifies-space-debris-in-synthetic-telescope-images/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 2.61,
+      "score": 4
+    },
+    {
+      "headline": "STAT+: The top medical advances of 2026",
+      "url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss",
+      "source": "STAT Biotech news: Market-moving coverage of drug development",
+      "kind": "news",
+      "topical": false,
+      "low_value_notice": false,
+      "age_hours": 28.83,
+      "score": 0
+    }
+  ],
+  "selected_items": [
+    {
+      "headline": "Communication Gaps Constrain International Nursing Placements, Study Finds",
+      "url": "https://bioengineer.org/communication-gaps-constrain-international-nursing-placements-study-finds/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 3.02,
+      "score": 12
+    },
+    {
+      "headline": "Four Breast Cancer Cases Show Bone Changes That Mimicked Progression",
+      "url": "https://bioengineer.org/four-breast-cancer-cases-show-bone-changes-that-mimicked-progression/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 2.54,
+      "score": 11
+    },
+    {
+      "headline": "Turning plants into efficient biofactories",
+      "url": "https://phys.org/news/2026-12-efficient-biofactories.html",
+      "source": "Biotechnology News - Latest Research | Phys.org",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 20.33,
+      "score": 7
+    },
+    {
+      "headline": "STAT+: The top medical advances of 2026",
+      "url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss",
+      "source": "STAT Biotech news: Market-moving coverage of drug development",
+      "kind": "news",
+      "topical": false,
+      "low_value_notice": false,
+      "age_hours": 28.83,
+      "score": 0
+    }
+  ]
+}

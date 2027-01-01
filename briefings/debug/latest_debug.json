@@ -1,17 +1,16 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "window_hours": 48,
   "max_items": 5,
   "max_per_source": 2,
   "require_at_least_one_paper": true,
-  "rss_items_collected": 36,
+  "rss_items_collected": 34,
   "search_items_collected": 0,
-  "deduped_candidates": 36,
-  "fetched_ok": 24,
+  "deduped_candidates": 34,
+  "fetched_ok": 22,
   "fetched_dropped": 12,
   "drop_reasons": {
-    "fetch_failed": 11,
-    "text_too_short_or_teaser": 1
+    "fetch_failed": 12
   },
   "paper_guarantee_applied": false,
   "rss_feeds_count": 43,
@@ -50,7 +49,7 @@
       "feed_url": "https://www.science.org/rss/news_current.xml",
       "feed_title": "Latest News from Science Magazine",
       "items_total": 10,
-      "items_in_window": 2
+      "items_in_window": 0
     },
     {
       "feed_url": "https://www.cell.com/cell/current.rss?code=cell-site",
@@ -61,7 +60,7 @@
     {
       "feed_url": "https://www.cell.com/cell/inpress.rss?code=cell-site",
       "feed_title": "Cell",
-      "items_total": 54,
+      "items_total": 55,
       "items_in_window": 1
     },
     {
@@ -109,8 +108,8 @@
     {
       "feed_url": "https://www.tctjournal.org/current.rss?code=ybmt-site",
       "feed_title": "Transplantation and Cellular Therapy, Official Publication of the American Society for Transplantation and Cellular Therapy",
-      "items_total": 231,
-      "items_in_window": 8
+      "items_total": 234,
+      "items_in_window": 11
     },
     {
       "feed_url": "https://www.stemcellsciencenews.com/feed/",
@@ -146,7 +145,7 @@
       "feed_url": "https://www.statnews.com/category/biotech/feed/",
       "feed_title": "STAT Biotech news: Market-moving coverage of drug development",
       "items_total": 20,
-      "items_in_window": 2
+      "items_in_window": 1
     },
     {
       "feed_url": "https://feeds.feedburner.com/GenGengNews",
@@ -176,7 +175,7 @@
       "feed_url": "https://european-biotechnology.com/feed",
       "feed_title": "European Biotechnology Magazine",
       "items_total": 10,
-      "items_in_window": 1
+      "items_in_window": 0
     },
     {
       "feed_url": "https://bioengineer.org/feed",
@@ -224,7 +223,7 @@
       "feed_url": "https://biotechniques.com/feed",
       "feed_title": "BioTechniques",
       "items_total": 10,
-      "items_in_window": 1
+      "items_in_window": 0
     },
     {
       "feed_url": "https://www.ema.europa.eu/en/news-events/rss-feeds?feed=press-releases",
@@ -278,293 +277,220 @@
   "search_errors": [],
   "selection_source_counts": {
     "BIOENGINEER.ORG": 2,
-    "European Biotechnology Magazine": 1,
-    "BioTechniques": 1,
+    "Biotechnology News - Latest Research | Phys.org": 1,
     "STAT Biotech news: Market-moving coverage of drug development": 1
   },
-  "selected_count": 5,
+  "selected_count": 4,
   "scored_preview_top50": [
     {
-      "headline": "Review Maps Haploidentical Transplant Evidence for Young People With Aplastic Anaemia",
-      "url": "https://bioengineer.org/review-maps-haploidentical-transplant-evidence-for-young-people-with-aplastic-anaemia/",
+      "headline": "Communication Gaps Constrain International Nursing Placements, Study Finds",
+      "url": "https://bioengineer.org/communication-gaps-constrain-international-nursing-placements-study-finds/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.3,
-      "score": 14
-    },
-    {
-      "headline": "Review Finds Ovarian piRNA Marker Promising but Unvalidated",
-      "url": "https://bioengineer.org/review-finds-ovarian-pirna-marker-promising-but-unvalidated/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.28,
+      "age_hours": 3.02,
       "score": 12
     },
     {
-      "headline": "High-Dose Aspartame Altered F10 and Cell Behavior in Lab Co-Cultures",
-      "url": "https://bioengineer.org/high-dose-aspartame-altered-f10-and-cell-behavior-in-lab-co-cultures/",
+      "headline": "Four Breast Cancer Cases Show Bone Changes That Mimicked Progression",
+      "url": "https://bioengineer.org/four-breast-cancer-cases-show-bone-changes-that-mimicked-progression/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.45,
-      "score": 12
+      "age_hours": 2.54,
+      "score": 11
     },
     {
-      "headline": "Case report identifies MYO15A variant explaining deafness, with ocular findings partly unresolved",
-      "url": "https://bioengineer.org/case-report-identifies-myo15a-variant-explaining-deafness-with-ocular-findings-partly-unresolved/",
+      "headline": "Among RECOVER Women, Carry-Forward Had Lowest Symptom-Score Forecast Error",
+      "url": "https://bioengineer.org/among-recover-women-carry-forward-had-lowest-symptom-score-forecast-error/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.49,
-      "score": 12
+      "age_hours": 2.59,
+      "score": 11
     },
     {
-      "headline": "Machine Learning Predicts Dielectric Performance in Barium Titanate Ceramics",
-      "url": "https://bioengineer.org/machine-learning-predicts-dielectric-performance-in-barium-titanate-ceramics/",
+      "headline": "Gut Bacteria and Metabolites Track BMI in Older Adults",
+      "url": "https://bioengineer.org/gut-bacteria-and-metabolites-track-bmi-in-older-adults/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.4,
+      "age_hours": 1.59,
       "score": 10
     },
     {
-      "headline": "Rice OsEamA3 Promotes Germination; Hap2 Is Linked to Faster Seeds",
-      "url": "https://bioengineer.org/rice-oseama3-promotes-germination-hap2-is-linked-to-faster-seeds/",
+      "headline": "Study 2 Found Higher Compensation Scores Among Women",
+      "url": "https://bioengineer.org/study-2-found-higher-compensation-scores-among-women/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.71,
+      "age_hours": 2.05,
       "score": 10
     },
     {
-      "headline": "miR-199a-5p Overexpression Alters Lung Cancer Cell Growth and Signaling",
-      "url": "https://bioengineer.org/mir-199a-5p-overexpression-alters-lung-cancer-cell-growth-and-signaling/",
+      "headline": "Survey Links Migrant Adolescents\u2019 Care Gaps to Discrimination and Family Information",
+      "url": "https://bioengineer.org/survey-links-migrant-adolescents-care-gaps-to-discrimination-and-family-information/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.74,
+      "age_hours": 2.54,
       "score": 10
     },
     {
-      "headline": "Teenager Recovers After Severe CCHF and Extensive Gastrointestinal Bleeding",
-      "url": "https://bioengineer.org/teenager-recovers-after-severe-cchf-and-extensive-gastrointestinal-bleeding/",
+      "headline": "ResNet-152 Leads Celeb-DF Test, but Transfer to FaceForensics++ Falls",
+      "url": "https://bioengineer.org/resnet-152-leads-celeb-df-test-but-transfer-to-faceforensics-falls/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.02,
-      "score": 9
+      "age_hours": 3.16,
+      "score": 10
     },
     {
-      "headline": "MRI Series Describes Radiation Effects in Eight Children With ATRT or ETMR",
-      "url": "https://bioengineer.org/mri-series-describes-radiation-effects-in-eight-children-with-atrt-or-etmr/",
+      "headline": "Second-Trimester Trial Reported Higher Completion With Pretreatment Than Misoprostol Alone",
+      "url": "https://bioengineer.org/second-trimester-trial-reported-higher-completion-with-pretreatment-than-misoprostol-alone/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.31,
-      "score": 9
-    },
-    {
-      "headline": "GALNT3 Silencing Reduced Kidney Injury in Mouse and Cell Models",
-      "url": "https://bioengineer.org/galnt3-silencing-reduced-kidney-injury-in-mouse-and-cell-models/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.79,
-      "score": 9
-    },
-    {
-      "headline": "Carbon Architecture Shapes Lithium Titanate Battery Performance, Review Finds",
-      "url": "https://bioengineer.org/carbon-architecture-shapes-lithium-titanate-battery-performance-review-finds/",
-      "source": "BIOENGINEER.ORG",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 0.99,
+      "age_hours": 1.4,
       "score": 8
     },
     {
-      "headline": "Equation Estimates Discharge from Inclined Drains Within a Limited Model Range",
-      "url": "https://bioengineer.org/equation-estimates-discharge-from-inclined-drains-within-a-limited-model-range/",
+      "headline": "Cloud AI Classifies Vessels Recovered From Mosul\u2019s al-Nuri Mosque",
+      "url": "https://bioengineer.org/cloud-ai-classifies-vessels-recovered-from-mosuls-al-nuri-mosque/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.04,
+      "age_hours": 0.47,
       "score": 7
     },
     {
-      "headline": "PET-MRI Links Higher Marrow Fat With Lower Bone Tracer Uptake",
-      "url": "https://bioengineer.org/pet-mri-links-higher-marrow-fat-with-lower-bone-tracer-uptake/",
+      "headline": "Two Tarball Fungi Outperformed SDS in Surface-Tension Tests",
+      "url": "https://bioengineer.org/two-tarball-fungi-outperformed-sds-in-surface-tension-tests/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.09,
+      "age_hours": 1.28,
       "score": 7
     },
     {
-      "headline": "FOIS-P Shows Strong Reliability in a Single-Center Preterm Infant Study",
-      "url": "https://bioengineer.org/fois-p-shows-strong-reliability-in-a-single-center-preterm-infant-study/",
+      "headline": "Leaf Disease Model Reports 99.21% Accuracy Across Three Crop Datasets",
+      "url": "https://bioengineer.org/leaf-disease-model-reports-99-21-accuracy-across-three-crop-datasets/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.94,
+      "age_hours": 1.52,
       "score": 7
     },
     {
-      "headline": "Heat Treatment Strengthens Ti2AlNb Welds Through O-Phase Control",
-      "url": "https://bioengineer.org/heat-treatment-strengthens-ti2alnb-welds-through-o-phase-control/",
+      "headline": "Two Historical Otter Paws Offer Limited Genetic Clues",
+      "url": "https://bioengineer.org/two-historical-otter-paws-offer-limited-genetic-clues/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 1.11,
+      "age_hours": 1.55,
       "score": 7
     },
     {
-      "headline": "Europe\u2019s test of nerve: stopping cancer before it starts",
-      "url": "https://european-biotechnology.com/opinion/europes-test-of-nerve-stopping-cancer-before-it-starts/",
-      "source": "European Biotechnology Magazine",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 30.77,
-      "score": 5
-    },
-    {
-      "headline": "Nitrate-Doped Polymer Electrolyte Reaches High Conductivity in Lab Tests",
-      "url": "https://bioengineer.org/nitrate-doped-polymer-electrolyte-reaches-high-conductivity-in-lab-tests/",
+      "headline": "One AVM Case: Vein Grafting Restored Flow, but Finger Necrosis Followed",
+      "url": "https://bioengineer.org/one-avm-case-vein-grafting-restored-flow-but-finger-necrosis-followed/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.53,
-      "score": 5
+      "age_hours": 1.57,
+      "score": 7
     },
     {
-      "headline": "Imaging inside cells in 3D with nanometer precision",
-      "url": "https://www.biotechniques.com/cell-and-tissue-biology/imaging-inside-cells-in-3d-with-nanometer-precision/",
-      "source": "BioTechniques",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 28.77,
-      "score": 5
-    },
-    {
-      "headline": "Hot-Spring Cyanobacteria Show Laboratory Potential to Remove Triclosan",
-      "url": "https://bioengineer.org/hot-spring-cyanobacteria-show-laboratory-potential-to-remove-triclosan/",
+      "headline": "Fly Ash Helps Sol\u2013Gel Coatings Withstand Heat and Wear",
+      "url": "https://bioengineer.org/fly-ash-helps-sol-gel-coatings-withstand-heat-and-wear/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.01,
-      "score": 4
+      "age_hours": 1.86,
+      "score": 7
     },
     {
-      "headline": "Point-Cloud Pretraining Reaches 84.8% on Part Segmentation",
-      "url": "https://bioengineer.org/point-cloud-pretraining-reaches-84-8-on-part-segmentation/",
+      "headline": "Selected Bacteria Raise Ryegrass Chlorophyll in Early Seedling Tests",
+      "url": "https://bioengineer.org/selected-bacteria-raise-ryegrass-chlorophyll-in-early-seedling-tests/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.21,
-      "score": 4
+      "age_hours": 2.01,
+      "score": 7
     },
     {
-      "headline": "Maize Genotyping Array Matches 40K Predictions With Fewer Markers",
-      "url": "https://bioengineer.org/maize-genotyping-array-matches-40k-predictions-with-fewer-markers/",
+      "headline": "Camel Tail Study Maps Vertebrae, Muscles and Radiographic Features",
+      "url": "https://bioengineer.org/camel-tail-study-maps-vertebrae-muscles-and-radiographic-features/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.63,
-      "score": 4
+      "age_hours": 2.07,
+      "score": 7
     },
     {
-      "headline": "STAT+: The top medical advances of 2026",
-      "url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss",
-      "source": "STAT Biotech news: Market-moving coverage of drug development",
-      "kind": "news",
-      "topical": false,
-      "low_value_notice": false,
-      "age_hours": 4.28,
-      "score": 2
-    },
-    {
-      "headline": "Zinc-Doped Vanadium Oxide Electrodes Show Different Capacitance and Stability",
-      "url": "https://bioengineer.org/zinc-doped-vanadium-oxide-electrodes-show-different-capacitance-and-stability/",
+      "headline": "Lookup Tables Speed CPU Inference for a Fixed KAN Classifier",
+      "url": "https://bioengineer.org/lookup-tables-speed-cpu-inference-for-a-fixed-kan-classifier/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
-      "topical": false,
+      "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.1,
-      "score": 2
+      "age_hours": 2.09,
+      "score": 7
     },
     {
-      "headline": "Corncob waste can produce valuable industrial chemicals",
-      "url": "https://phys.org/news/2026-12-corncob-valuable-industrial-chemicals.html",
+      "headline": "Turning plants into efficient biofactories",
+      "url": "https://phys.org/news/2026-12-efficient-biofactories.html",
       "source": "Biotechnology News - Latest Research | Phys.org",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 47.45,
-      "score": 2
-    }
-  ],
-  "selected_items": [
+      "age_hours": 20.33,
+      "score": 7
+    },
     {
-      "headline": "Review Maps Haploidentical Transplant Evidence for Young People With Aplastic Anaemia",
-      "url": "https://bioengineer.org/review-maps-haploidentical-transplant-evidence-for-young-people-with-aplastic-anaemia/",
+      "headline": "Radiologist-Led Sedation Had Few Recorded Complications During High-Dose-Rate Liver Brachytherapy",
+      "url": "https://bioengineer.org/radiologist-led-sedation-had-few-recorded-complications-during-high-dose-rate-liver-brachytherapy/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.3,
-      "score": 14
+      "age_hours": 2.07,
+      "score": 6
     },
     {
-      "headline": "Review Finds Ovarian piRNA Marker Promising but Unvalidated",
-      "url": "https://bioengineer.org/review-finds-ovarian-pirna-marker-promising-but-unvalidated/",
+      "headline": "Phosphorus and Nitrogen Doping Boosts Light Emission in Bismuth Vanadate",
+      "url": "https://bioengineer.org/phosphorus-and-nitrogen-doping-boosts-light-emission-in-bismuth-vanadate/",
       "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 0.28,
-      "score": 12
+      "age_hours": 2.59,
+      "score": 4
     },
     {
-      "headline": "Europe\u2019s test of nerve: stopping cancer before it starts",
-      "url": "https://european-biotechnology.com/opinion/europes-test-of-nerve-stopping-cancer-before-it-starts/",
-      "source": "European Biotechnology Magazine",
+      "headline": "Firefly-Optimized AI Classifies Space Debris in Synthetic Telescope Images",
+      "url": "https://bioengineer.org/firefly-optimized-ai-classifies-space-debris-in-synthetic-telescope-images/",
+      "source": "BIOENGINEER.ORG",
       "kind": "news",
       "topical": true,
       "low_value_notice": false,
-      "age_hours": 30.77,
-      "score": 5
-    },
-    {
-      "headline": "Imaging inside cells in 3D with nanometer precision",
-      "url": "https://www.biotechniques.com/cell-and-tissue-biology/imaging-inside-cells-in-3d-with-nanometer-precision/",
-      "source": "BioTechniques",
-      "kind": "news",
-      "topical": true,
-      "low_value_notice": false,
-      "age_hours": 28.77,
-      "score": 5
+      "age_hours": 2.61,
+      "score": 4
     },
     {
       "headline": "STAT+: The top medical advances of 2026",
@@ -573,8 +499,50 @@
       "kind": "news",
       "topical": false,
       "low_value_notice": false,
-      "age_hours": 4.28,
-      "score": 2
+      "age_hours": 28.83,
+      "score": 0
+    }
+  ],
+  "selected_items": [
+    {
+      "headline": "Communication Gaps Constrain International Nursing Placements, Study Finds",
+      "url": "https://bioengineer.org/communication-gaps-constrain-international-nursing-placements-study-finds/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 3.02,
+      "score": 12
+    },
+    {
+      "headline": "Four Breast Cancer Cases Show Bone Changes That Mimicked Progression",
+      "url": "https://bioengineer.org/four-breast-cancer-cases-show-bone-changes-that-mimicked-progression/",
+      "source": "BIOENGINEER.ORG",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 2.54,
+      "score": 11
+    },
+    {
+      "headline": "Turning plants into efficient biofactories",
+      "url": "https://phys.org/news/2026-12-efficient-biofactories.html",
+      "source": "Biotechnology News - Latest Research | Phys.org",
+      "kind": "news",
+      "topical": true,
+      "low_value_notice": false,
+      "age_hours": 20.33,
+      "score": 7
+    },
+    {
+      "headline": "STAT+: The top medical advances of 2026",
+      "url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss",
+      "source": "STAT Biotech news: Market-moving coverage of drug development",
+      "kind": "news",
+      "topical": false,
+      "low_value_notice": false,
+      "age_hours": 28.83,
+      "score": 0
     }
   ]
 }

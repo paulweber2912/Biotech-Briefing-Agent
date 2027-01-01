@@ -1,0 +1,61 @@
+{
+  "date": "2027-01-01",
+  "items": [
+    {
+      "id": "1",
+      "headline": "Communication Gaps Constrain International Nursing Placements, Study Finds",
+      "preview": "A study highlights communication barriers in international nursing placements.",
+      "article": "In a qualitative study at a South Asian mental health institution, nursing faculty and clinical staff identified communication gaps as significant barriers in international student placements. Participants valued the cultural exchange but noted a lack of clear information regarding students' learning objectives, which hindered their involvement in clinical work.\n\nWhy this matters: The findings underscore the need for improved communication and preparation in international nursing placements to enhance the quality of supervision and intercultural learning. The study suggests that addressing these gaps could lead to better integration of international students into clinical settings.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/communication-gaps-constrain-international-nursing-placements-study-finds/",
+          "type": "news",
+          "verified_date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "headline": "Four Breast Cancer Cases Show Bone Changes That Mimicked Progression",
+      "preview": "A report discusses imaging changes in breast cancer that may indicate pseudoprogression.",
+      "article": "A report on four patients with hormone receptor-positive metastatic breast cancer reveals imaging changes that suggested disease progression, despite clinical improvements. The authors propose these changes may represent bone pseudoprogression, complicating treatment decisions.\n\nWhy this matters: The cases highlight the diagnostic challenges in interpreting imaging results during treatment with CDK4/6 inhibitors, emphasizing the need for careful evaluation of clinical and imaging data to avoid unnecessary treatment modifications.",
+      "sources": [
+        {
+          "name": "BIOENGINEER.ORG",
+          "url": "https://bioengineer.org/four-breast-cancer-cases-show-bone-changes-that-mimicked-progression/",
+          "type": "news",
+          "verified_date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "headline": "Turning plants into efficient biofactories",
+      "preview": "Research explores using ribozymes for efficient RNA processing in plants.",
+      "article": "Researchers have developed self-cleaving ribozymes that process RNA from synthetic multigene constructs in tobacco chloroplasts without hindering plant growth. This method significantly enhances protein accumulation, reaching about 10% of total leaf protein.\n\nWhy this matters: The findings present ribozymes as a promising tool for improving chloroplast genetic engineering, potentially expanding the use of plants as sustainable production platforms for valuable biomaterials and pharmaceuticals.",
+      "sources": [
+        {
+          "name": "Biotechnology News - Latest Research | Phys.org",
+          "url": "https://phys.org/news/2026-12-efficient-biofactories.html",
+          "type": "news",
+          "verified_date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "headline": "STAT+: The top medical advances of 2026",
+      "preview": "A retrospective look at significant medical innovations from 2026.",
+      "article": "The year 2026 witnessed remarkable medical innovations, including the highest number of new drug approvals. While not the best year in cancer treatment history, it marked significant progress in various medical fields.\n\nWhy this matters: This retrospective highlights the ongoing advancements in medical science and the importance of continuous innovation in improving patient care and treatment outcomes.",
+      "sources": [
+        {
+          "name": "STAT Biotech news: Market-moving coverage of drug development",
+          "url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss",
+          "type": "news",
+          "verified_date": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}
